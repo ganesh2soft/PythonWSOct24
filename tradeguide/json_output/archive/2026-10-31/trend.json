@@ -1,0 +1,30 @@
+{
+  "vix_set": [
+    {
+      "vixts": "2026-10-31 01:05:01",
+      "ivix": 15.3,
+      "nifty50": 23053,
+      "nifty_futures": 23101
+    }
+  ],
+  "pcr_set": [
+    {
+      "expiry": "2026-11-03",
+      "recdate": "2026-10-31 01:05:09",
+      "tpcr": 1.5969,
+      "pcrtrend": "Bullish"
+    },
+    {
+      "expiry": "2026-11-09",
+      "recdate": "2026-10-31 01:05:09",
+      "tpcr": 1.1326,
+      "pcrtrend": "SW-to-Bull"
+    },
+    {
+      "expiry": "2026-11-17",
+      "recdate": "2026-10-31 01:05:10",
+      "tpcr": 1.0907,
+      "pcrtrend": "SW-to-Bull"
+    }
+  ]
+}

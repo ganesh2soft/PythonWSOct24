@@ -1,0 +1,88 @@
+[
+  {
+    "timestamp": "2026-10-31T01:05:08.200563",
+    "quickdata": [
+      {
+        "strike_price": 22700.0,
+        "call_oi": 1867645.0,
+        "put_oi": 10730980.0,
+        "call_volume": 13328250,
+        "put_volume": 191833720,
+        "call_ltp": 348.85,
+        "put_ltp": 28.9
+      },
+      {
+        "strike_price": 22800.0,
+        "call_oi": 2411175.0,
+        "put_oi": 10595715.0,
+        "call_volume": 51343240,
+        "put_volume": 275908815,
+        "call_ltp": 264.6,
+        "put_ltp": 44.0
+      },
+      {
+        "strike_price": 22900.0,
+        "call_oi": 2703545.0,
+        "put_oi": 9321520.0,
+        "call_volume": 183004185,
+        "put_volume": 382244005,
+        "call_ltp": 191.55,
+        "put_ltp": 68.4
+      },
+      {
+        "strike_price": 23000.0,
+        "call_oi": 7458360.0,
+        "put_oi": 9308390.0,
+        "call_volume": 517900760,
+        "put_volume": 452290475,
+        "call_ltp": 126.4,
+        "put_ltp": 105.7
+      },
+      {
+        "strike_price": 23100.0,
+        "call_oi": 6900140.0,
+        "put_oi": 2748850.0,
+        "call_volume": 461262035,
+        "put_volume": 197935725,
+        "call_ltp": 79.3,
+        "put_ltp": 157.1
+      },
+      {
+        "strike_price": 23200.0,
+        "call_oi": 7708480.0,
+        "put_oi": 852930.0,
+        "call_volume": 326402050,
+        "put_volume": 46573020,
+        "call_ltp": 45.3,
+        "put_ltp": 218.2
+      },
+      {
+        "strike_price": 23300.0,
+        "call_oi": 6733415.0,
+        "put_oi": 371475.0,
+        "call_volume": 221311090,
+        "put_volume": 12583935,
+        "call_ltp": 24.45,
+        "put_ltp": 301.0
+      },
+      {
+        "strike_price": 23400.0,
+        "call_oi": 10247055.0,
+        "put_oi": 228085.0,
+        "call_volume": 165468810,
+        "put_volume": 2442830,
+        "call_ltp": 12.4,
+        "put_ltp": 391.2
+      },
+      {
+        "strike_price": 23500.0,
+        "call_oi": 13279760.0,
+        "put_oi": 532870.0,
+        "call_volume": 165065745,
+        "put_volume": 2526615,
+        "call_ltp": 6.9,
+        "put_ltp": 485.9
+      }
+    ]
+  }
+]
