@@ -1,0 +1,1380 @@
+{
+  "_note": "market-cues history (Method 2 v2). One entry per date; 'actual' filled from news on a later run. Written only by the market-cues skill; not read by tradeguide; not moved by archive_json.py. 'validation' per entry = cross-source checks; 'source_stats' = running reliability per site.",
+  "entries": [
+    {
+      "date": "2026-10-09",
+      "run_time_ist": "09:35",
+      "method": "v2",
+      "expected_open": {
+        "gift_nifty": 22355,
+        "gift_chg_pts": 80,
+        "gift_chg_pct": 0.36,
+        "gift_vs_nifty_close_pts": 123.2,
+        "gift_vs_nifty_close_pct": 0.55,
+        "call": "Mild gap-up (+0.36% vs own close; +0.55% vs Nifty spot close)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P 500 -0.47%, Nasdaq -1.25% (avg -0.86%); Dow +0.10%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei -1.07%, Hang Seng -1.43%, KOSPI -2.62% (avg -1.71%)",
+            "score": -10,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y yield",
+            "value": "5.231%, -0.4 bp (level >= 5% => -5)",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent crude",
+            "value": "$103.62, -0.48%",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "96.78 close 8 Oct; opened 96.74 (+4 paise, +0.04%) at 09:01",
+            "score": 0,
+            "weight": 1
+          }
+        ],
+        "composite": -6.36,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-5x1 -10x0.5 -5x1 -10x2 +0x1)/5.5 = -35/5.5"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII cash (prev day)",
+            "value": "DSIJ: FII -12,943.58 cr, DII +10,703.11 cr (\"latest\", date unstated; likely 8 Oct). 7 Oct (HDFC Sky): FII -6,121 cr, DII +4,597 cr. 8 Oct not confirmed by a 2nd site as of 09:35",
+            "score": -15,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials",
+            "value": "no bank-specific news found (BS live blog, HDFC Sky) as of 09:35",
+            "score": null,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Heavyweights",
+            "value": "TCS Q2 strong (+15% YoY profit, Rs12 dividend) vs US PERM suspension for TCS/Infosys/Wipro (details limited); net balanced",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "RBI repo 5.50% (+25 bp), inflation forecast 5.2%; Rs1.5 lakh cr VRRR 09:30-10:00 drains surplus liquidity",
+            "score": -10,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum (prev session)",
+            "value": "Nifty -1.64% to 22,231.80 (8 Oct)",
+            "score": -5,
+            "weight": 0.5
+          }
+        ],
+        "composite": -9.44,
+        "band": "Bearish",
+        "arithmetic": "(-15x2 +0x1 -10x1 -5x0.5)/4.5 = -42.5/4.5"
+      },
+      "driving_harder": "B",
+      "events": [
+        "TCS post-results + PERM suspension news (IT)",
+        "RBI Rs1.5 lakh cr VRRR 09:30-10:00",
+        "Crude/Iran headlines",
+        "Weekly expiry 13 Oct (Tue)"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-100-point-firm-start-after-sell-off-it-earnings-crude-oil-and-rbi-liquidity-in-focus-59923",
+        "https://www.business-standard.com/markets/news/stock-market-live-october-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-it-stocks-today-126100900099_1.html",
+        "https://hdfcsky.com/news/market-close-report-today-october-8-2026-sensex-nifty-melt-down-as-rbi-oil-weigh"
+      ],
+      "v1_scores": {
+        "bucket_a": -3.6,
+        "bucket_b": -6.0,
+        "note": "same morning, old Method 2 (plain average)"
+      },
+      "actual": {
+        "nifty_prev_close": 22231.8,
+        "open": 22314,
+        "high": 22580.75,
+        "low": 22294.75,
+        "close": 22520.45,
+        "chg_pct": 1.3,
+        "filled": true,
+        "open_note": "Nifty pre-open equilibrium 09:11 (+83, +0.37%), Business Standard live blog",
+        "source": "DSIJ pre-market 12 Oct (close, range); HDFC Sky close report 22,520 +1.30%"
+      },
+      "revisions": [
+        "08:00 first v2 run: A -8.89, B -3.89 (FII estimated, rupee n/a, Asia partial)",
+        "08:15 re-run with DSIJ all-in-one page: FII figure, rupee, US10Y change found",
+        "09:25 re-run: no new driver data (FII 8 Oct still not found on BS); rupee opening added; Nifty open 22,314 (+0.37%) filled; scores unchanged",
+        "09:35 Bucket B re-check: B3 -5 -> 0 (TCS results vs PERM judged balanced; PERM details limited); B composite -10.56 -> -9.44; FII 8 Oct still single-source; no bank news"
+      ],
+      "validation": {
+        "type": "daily+deep (first run)",
+        "checks": [
+          {
+            "item": "Nifty prev close",
+            "primary": "DSIJ 22231.80",
+            "other": "BS 22231.80; HDFC Sky 22231.80",
+            "tol": "1 pt",
+            "ok": true
+          },
+          {
+            "item": "GIFT Nifty",
+            "primary": "DSIJ 22355 @06:59",
+            "other": "BS 22374 @07:54",
+            "tol": "0.3%",
+            "ok": true,
+            "diff": "0.08% (time gap)"
+          },
+          {
+            "item": "Brent",
+            "primary": "DSIJ 103.62 @07:00",
+            "other": "BS 103.85 @07:54",
+            "tol": "1.5%",
+            "ok": true,
+            "diff": "0.2%"
+          },
+          {
+            "item": "S&P 500 / Nasdaq",
+            "primary": "DSIJ -0.47% / -1.25%",
+            "other": "BS -0.47% / -1.25%",
+            "tol": "0.1 pt",
+            "ok": true
+          },
+          {
+            "item": "Asia",
+            "primary": "DSIJ Nikkei -1.07%",
+            "other": "BS Nikkei -0.6%",
+            "tol": "same sign",
+            "ok": true,
+            "diff": "different snapshot times"
+          },
+          {
+            "item": "US 10Y",
+            "primary": "DSIJ 5.231% (-0.4 bp)",
+            "other": "BS 5.2%; Mortgage News Daily 7 Oct close 5.306%, live ticker 5.352% (+6.1 bp)",
+            "tol": "5 bp",
+            "ok": false,
+            "note": "MISMATCH ~12 bp; DSIJ may quote an earlier tick. A3 score -5 kept (would be -10 if +6 bp is right)"
+          },
+          {
+            "item": "FII cash",
+            "primary": "DSIJ -12943.58 cr (date not stated)",
+            "other": "HDFC Sky -6121 cr for 7 Oct (different date)",
+            "tol": "exact, same date",
+            "ok": null,
+            "note": "UNVERIFIED - no second source for the same date"
+          },
+          {
+            "item": "GIFT Nifty (re-run)",
+            "primary": "DSIJ 22355 @06:59",
+            "other": "BS 22370 @08:25",
+            "tol": "0.3%",
+            "ok": true,
+            "diff": "0.07%"
+          },
+          {
+            "item": "Rupee",
+            "primary": "DSIJ ~96.78 unchanged",
+            "other": "BS close 96.78, open 96.74",
+            "tol": "0.1",
+            "ok": true
+          },
+          {
+            "item": "FII 8 Oct (re-check)",
+            "primary": "DSIJ -12943.58 cr (date unstated)",
+            "other": "HDFC Sky VIX article: -6121 cr is 7 Oct; HDFC Prime Daily 9 Oct not published yet",
+            "tol": "exact, same date",
+            "ok": null,
+            "note": "still UNVERIFIED"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "run_time_ist": "11:50",
+      "method": "v2",
+      "expected_open": {
+        "gift_nifty": 22645,
+        "gift_time": "06:58",
+        "gift_chg_pts": 57,
+        "gift_chg_pct": 0.25,
+        "gift_prev_close": 22588,
+        "gift_vs_nifty_close_pts": 124.55,
+        "gift_vs_nifty_close_pct": 0.55,
+        "call": "Mild gap-up (+0.25% vs own close; +0.55% vs Nifty spot close)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P +0.59%, Nasdaq +0.64% (avg +0.62%)",
+            "score": 5,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei -0.02%, Hang Seng +1.79% (Friday close; KOSPI n/a)",
+            "score": 5,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "5.237% unchanged; level >= 5%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "$103.20, -1.27%",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "96.72 vs 96.88 (rupee +0.17%, 9 Oct close)",
+            "score": 5,
+            "weight": 1
+          }
+        ],
+        "composite": -2.27,
+        "band": "Neutral",
+        "arithmetic": "(5*1+5*0.5-5*1-10*2+5*1)/5.5 = -12.5/5.5 = -2.27"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net (9 Oct)",
+            "value": "FII -3,568.90 cr, DII +4,743.26 cr; week >30,000 cr sold",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks news",
+            "value": "no specific bank news (RBL Q2 today only)",
+            "score": null,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Heavyweights news",
+            "value": "no heavyweight news; HCLTech Q2 due today",
+            "score": null,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro",
+            "value": "RBI OMO sale 25,000 cr on 13 Oct (liquidity absorb), CPI today 17:30",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum",
+            "value": "Nifty 9 Oct +1.30%",
+            "score": 5,
+            "weight": 0.5
+          }
+        ],
+        "composite": -3.57,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-5*2-5*1+5*0.5)/3.5 = -12.5/3.5 = -3.57"
+      },
+      "driving_harder": "B",
+      "events": [
+        "Sept CPI 17:30 IST",
+        "HCLTech, RBL Bank Q2",
+        "Zetwerk IPO price band",
+        "RBI OMO sale 13 Oct",
+        "Weekly expiry 13 Oct"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-on-october-12-cpi-inflation-fii-selling-and-rbi-omo-sale-in-focus",
+        "https://www.business-standard.com/markets/news/stock-market-live-october-12-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-q2-results-today-126101200057_1.html",
+        "https://hdfcsky.com/news/gift-nifty-points-to-modestly-higher-opening-for-sensex-nifty-on-monday",
+        "https://hdfcsky.com/news/market-close-report-today-sensex-nifty-post-sharp-rebound-as-investors-snap-up-stocks-after-selloff",
+        "https://upstox.com/news/market-news/latest-updates/rupee-check-domestic-currency-jumps-16-paise-to-close-at-96-72-against-the-us-dollar/article-201619/"
+      ],
+      "validation": {
+        "type": "deep (first run of week)",
+        "checks": [
+          {
+            "item": "Nifty prev close",
+            "primary": 22520.45,
+            "other": "22520.45 (BS implied) / 22520 (HDFC)",
+            "tol": "1 pt",
+            "ok": true
+          },
+          {
+            "item": "Brent",
+            "primary": 103.2,
+            "other": 103.09,
+            "tol": "1.5%",
+            "ok": true,
+            "diff": "0.1%"
+          },
+          {
+            "item": "Asia (HSI, Nikkei)",
+            "primary": "+1.79 / -0.02",
+            "other": "+1.79 / -0.02 (HDFC)",
+            "tol": "same sign",
+            "ok": true
+          },
+          {
+            "item": "Rupee close 9 Oct",
+            "primary": "96.78 'unchanged' (DSIJ)",
+            "other": "96.72 (+16 paise, Upstox/PTI)",
+            "tol": 0.1,
+            "ok": true,
+            "diff": 0.06,
+            "note": "direction differs; used official close"
+          },
+          {
+            "item": "FII net 9 Oct",
+            "primary": -3568.9,
+            "other": "HDFC gives only 8 Oct (-12,944)",
+            "tol": "exact",
+            "ok": null
+          },
+          {
+            "item": "US 10Y",
+            "primary": 5.237,
+            "other": "not in BS/HDFC",
+            "tol": "5 bp",
+            "ok": null
+          },
+          {
+            "item": "Actual 9 Oct close (history)",
+            "primary": 22520.45,
+            "other": 22520,
+            "tol": "1 pt",
+            "ok": true
+          },
+          {
+            "item": "GIFT level",
+            "primary": "22645 @06:58",
+            "other": "22588 Friday close (HDFC)",
+            "tol": "0.3%",
+            "ok": null,
+            "note": "different times, used as own previous close"
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 22520.45,
+        "open": null,
+        "high": 22651.1,
+        "low": 22304.45,
+        "close": 22363.35,
+        "chg_pct": -0.7,
+        "filled": true,
+        "intraday_note": "11:00 Nifty 22,429.25 -0.40% (Business Standard live)",
+        "source": "DSIJ pre-market 13 Oct (close, range); HDFC Sky close report 22,363.35 -0.70%"
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "run_time_ist": "08:38",
+      "method": "v2",
+      "expected_open": {
+        "gift_nifty": 22433,
+        "gift_time": "08:27",
+        "gift_chg_pts": 46,
+        "gift_chg_pct": 0.21,
+        "gift_vs_nifty_close_pts": 69.65,
+        "gift_vs_nifty_close_pct": 0.31,
+        "call": "Mild gap-up (+0.21% vs own close, borderline flat; DSIJ 06:59 22,418 = +54.65 vs Nifty close)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P -0.06%, Nasdaq -0.44% (avg -0.25%)",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia (run time)",
+            "value": "KOSPI -6%+, Nikkei -2.7%, Hang Seng -0.82% (BS 08:27)",
+            "score": -15,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "5.214%, -2.3 bp; level >= 5%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "$105.4-105.6, -0.5 to -1.2%",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "~95.76 vs 96.72 (rupee ~+1.0%) after RBI rupee measures",
+            "score": 10,
+            "weight": 1
+          }
+        ],
+        "composite": -4.09,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(0*1-15*0.5-5*1-10*2+10*1)/5.5 = -22.5/5.5 = -4.09"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net (12 Oct)",
+            "value": "FII -1,708.48 cr, DII +3,045.02 cr",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks news",
+            "value": "no news for HDFC/ICICI/SBI/Axis/Kotak (RBL Q2 strong, not a heavyweight)",
+            "score": null,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Heavyweights news",
+            "value": "HCLTech Q2 profit +11% QoQ, revenue +3% QoQ, Rs12 dividend",
+            "score": 5,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro",
+            "value": "Sept CPI 5.54% (Aug 4.83%), food 7.74% - above RBI target, tightening risk; RBI OMO sale 25,000 cr today; RBI rupee measures (A5)",
+            "score": -10,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum",
+            "value": "Nifty 12 Oct -0.70%",
+            "score": 0,
+            "weight": 0.5
+          }
+        ],
+        "composite": -3.33,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-5*2+5*1-10*1+0*0.5)/4.5 = -15/4.5 = -3.33"
+      },
+      "driving_harder": "A",
+      "events": [
+        "Weekly Nifty expiry (13 Oct)",
+        "RBI OMO sale 25,000 cr",
+        "Q2: ICICI Pru Life, Hero Motors, Anand Rathi",
+        "IPOs: HD Fire Protect, Vaibhav Vyapaar, Ravita"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-5-stocks-to-watch-on-october-13-59967",
+        "https://www.business-standard.com/amp/markets/news/stock-market-live-october-13-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-q2-results-ipo-today-126101300081_1.html",
+        "https://hdfcsky.com/news/market-close-report-today-sensex-nifty-slide-as-rbis-rupee-rescue-fails-to-convince",
+        "https://hdfcsky.com/news/gift-nifty-signals-flat-open-for-sensex-nifty-on-tuesday"
+      ],
+      "validation": {
+        "type": "light",
+        "checks": [
+          {
+            "item": "Nifty prev close",
+            "primary": 22363.35,
+            "other": 22363.35,
+            "tol": "1 pt",
+            "ok": true
+          },
+          {
+            "item": "GIFT level",
+            "primary": "22418 @06:59",
+            "other": "22433 @08:27 (BS)",
+            "tol": "0.3%",
+            "ok": true,
+            "diff": "0.07%"
+          },
+          {
+            "item": "Brent",
+            "primary": 105.6,
+            "other": 105.4,
+            "tol": "1.5%",
+            "ok": true
+          },
+          {
+            "item": "S&P / Nasdaq %",
+            "primary": "-0.06 / -0.44",
+            "other": "-0.06 / -0.44",
+            "tol": "0.1 pt",
+            "ok": true
+          },
+          {
+            "item": "Nikkei",
+            "primary": -2.27,
+            "other": -2.7,
+            "tol": "same sign",
+            "ok": true
+          },
+          {
+            "item": "Hang Seng",
+            "primary": "+0.25 (Mon close)",
+            "other": "-0.82 (Tue live)",
+            "tol": "same sign",
+            "ok": null,
+            "note": "different sessions"
+          },
+          {
+            "item": "US 10Y",
+            "primary": 5.214,
+            "other": "n/a",
+            "tol": "5 bp",
+            "ok": null
+          },
+          {
+            "item": "FII 12 Oct",
+            "primary": -1708.48,
+            "other": "n/a",
+            "tol": "exact",
+            "ok": null
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 22363.35,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 22721.95,
+        "chg_pct": 1.6,
+        "filled": true,
+        "source": "HDFC Sky close report 13 Oct: 22,721.95 +358.60 (+1.60%); consistent with DSIJ 15 Oct (14 Oct close 22,622.70 -99.25)"
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "run_time_ist": "12:05",
+      "method": "v2",
+      "note": "run after market open (12:05 IST); pre-open sources used for scoring",
+      "expected_open": {
+        "gift_nifty": 22607.5,
+        "gift_chg_pts": null,
+        "gift_chg_pct": null,
+        "gift_vs_nifty_close_pts": -15.2,
+        "gift_vs_nifty_close_pct": -0.07,
+        "call": "Flat (GIFT -0.07% vs Nifty spot close at 06:59; own-close change not given)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities avg S&P/Nasdaq",
+            "value": "S&P -1.11%, Nasdaq -1.88% (avg -1.50%), US inflation data revived Fed-hike fears",
+            "score": -10,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia avg",
+            "value": "Nikkei -3.90%, Hang Seng -0.13% early trade (avg -2.02%); KOSPI n/a",
+            "score": -15,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "5.123%, -6.3 bp (+5) but level >= 5% (-5)",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "$104.66, -1.36%",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "~95.14 trading, rupee +0.15% (level inconsistent with 96.78 on 13 Oct - unverified)",
+            "score": 5,
+            "weight": 1
+          }
+        ],
+        "composite": -5.91,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-10x1 + -15x0.5 + 0x1 + -10x2 + 5x1)/5.5 = -32.5/5.5 = -5.91; without A5: -37.5/4.5 = -8.33 (Bearish)"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net cash",
+            "value": "FII -1,857.44 cr, DII +2,670.44 cr (latest session, date unstated)",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials news",
+            "value": "mixed: HDB Fin Q2 +34% profit, UPI MDR 0.4% fee from today vs Canara Bank -7% on Q2, IDBI -6%, PSU banks weakest; no HDFC/ICICI/SBI news",
+            "score": 0,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Other heavyweights news",
+            "value": "Jio Platforms IPO price band set (Reliance positive); IT strong after HCLTech, Wipro results today",
+            "score": 10,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "UPI MDR on >Rs 2,000 merchant payments from today; no RBI action",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum prev session",
+            "value": "14 Oct Nifty -0.44%",
+            "score": 0,
+            "weight": 0.5
+          }
+        ],
+        "composite": 0.0,
+        "band": "Neutral",
+        "arithmetic": "(-5x2 + 0x2 + 10x1 + 0x1 + 0x0.5)/6.5 = 0/6.5 = 0.00"
+      },
+      "driving_harder": "A",
+      "events": [
+        "Wipro Q2 results today",
+        "IPOs open: Zetwerk, Tonbo Imaging, Bonfiglioli Transmissions",
+        "Jio Platforms IPO 21-23 Oct",
+        "UPI MDR 0.4% effective today",
+        "Nifty weekly expiry Mon 19 Oct (20 Oct holiday)"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/gift-nifty-signals-weak-start-us-inflation-asian-sell-off-and-3-ipos-in-focus-on-october-15-60016",
+        "https://www.business-standard.com/markets/news/stock-market-live-october-15-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-q2-results-ipo-today-126101500089_1.html",
+        "https://hdfcsky.com/news/market-close-report-today-october-14-2026-sensex-nifty-decline-as-crude-oil-fii-selling-weigh-it-shines",
+        "https://hdfcsky.com/news/market-close-report-today-october-13-2026-nifty-sensex-stage-sharp-recovery-as-it-stocks-rally"
+      ],
+      "validation": {
+        "type": "light",
+        "checks": [
+          {
+            "item": "Nifty prev close 14 Oct",
+            "primary": 22622.7,
+            "other": 22622.7,
+            "tol": 1,
+            "ok": true,
+            "note": "DSIJ vs HDFC Sky"
+          },
+          {
+            "item": "Nifty close 13 Oct",
+            "primary": 22721.95,
+            "other": "22,622.70+99.25",
+            "tol": 1,
+            "ok": true,
+            "note": "HDFC Sky vs DSIJ-derived"
+          },
+          {
+            "item": "FII net",
+            "primary": "-1,857.44 cr (date unstated)",
+            "other": "-1,305 cr (13 Oct, HDFC Sky)",
+            "tol": 0,
+            "ok": null,
+            "note": "different dates - unverified"
+          },
+          {
+            "item": "Rupee",
+            "primary": "~95.14 +0.15%",
+            "other": "96.78 (DSIJ 13 Oct)",
+            "tol": 0.1,
+            "ok": null,
+            "note": "level jump implausible without news; change scored, flagged"
+          },
+          {
+            "item": "Brent/GIFT/US",
+            "primary": "DSIJ",
+            "other": "BS live had no pre-open data",
+            "tol": null,
+            "ok": null,
+            "note": "cross-check unavailable"
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 22622.7,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 22997,
+        "chg_pct": 1.65,
+        "filled": true,
+        "intraday_note": "11:00 Nifty 22,932.80 +1.37% (Business Standard live)",
+        "source": "Business Standard close report 15 Oct headline: Nifty at 22,997 (rounded), Sensex +1,534; chg vs 14 Oct close 22,622.70; open/high/low not captured"
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "run_time_ist": "09:25",
+      "method": "v2",
+      "note": "Run after the 09:15 open (market already open); used pre-open news and the 19 Oct close as setup. 20 Oct was a market holiday (Dussehra), so previous session = 19 Oct.",
+      "expected_open": {
+        "gift_nifty": 23021.5,
+        "gift_chg_pts": 132.55,
+        "gift_chg_pct": 0.58,
+        "gift_vs_nifty_close_pts": 132.55,
+        "gift_vs_nifty_close_pct": 0.58,
+        "call": "Gap-up (+0.58%; BS 08:37 23,012, +116 pts ~ +0.51%)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P +0.28%, Nasdaq -0.02% (avg +0.13%); Dow +1.02%",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei +1.3%, KOSPI +3.7% (BS; DSIJ text garbled 5.35%), HSI n/a; avg +2.5%",
+            "score": 15,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "5.134% (+1.9bp, DSIJ); level >= 5.0% extra -5",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "~$110 (+0.7% DSIJ / +1.3% BS)",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "94.78 vs 94.92 close (+0.15% stronger, BS)",
+            "score": 5,
+            "weight": 1
+          }
+        ],
+        "composite": -2.27,
+        "band": "Neutral",
+        "arithmetic": "(0*1 + 15*0.5 + -5*1 + -10*2 + 5*1) / 5.5 = -12.5/5.5 = -2.27"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net cash (prev session)",
+            "value": "-Rs1,148.64 cr on 19 Oct (DSIJ), DII +Rs3,201.19 cr; unverified",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials news",
+            "value": "Private banks sold on Q2: Axis -4.2% (narrow miss), ICICI -1.15%, HDFC Bank -2.3%; PSU banks PNB/Union +5%; YES Bank -3.5% on AT1 SC ruling; Bajaj Fin in focus",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Other heavyweights news",
+            "value": "Infosys -2.6%, LTIMindtree/UltraTech profit misses; offset by trade-deal hopes for IT/pharma",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "India-US trade deal near (Trump 'close to signing', Rubio 'weeks'); US sanctions waiver on Russian oil; Jio Rs30,213 cr IPO opens",
+            "score": 10,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum (prev session)",
+            "value": "19 Oct Nifty -1.11% to 22,888.95",
+            "score": -5,
+            "weight": 0.5
+          }
+        ],
+        "composite": -1.92,
+        "band": "Neutral",
+        "arithmetic": "(-5*2 + -5*2 + 0*1 + 10*1 + -5*0.5) / 6.5 = -12.5/6.5 = -1.92"
+      },
+      "driving_harder": "A",
+      "events": [
+        "Jio Platforms IPO opens (Rs30,213 cr, closes 23 Oct)",
+        "Paras Healthcare IPO opens; HD Fire Protect lists",
+        "Q2 results: Eternal, Adani Green, Indian Hotels, SRF, M&M Fin, KEI, Vishal Mega Mart, ABSL AMC",
+        "India-US trade-deal headlines",
+        "US-Iran diplomacy / crude above $110, Red Sea risk",
+        "Next weekly expiry 27 Oct"
+      ],
+      "sources": [
+        "https://www.business-standard.com/markets/news/stock-market-live-october-21-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-platforms-ipo-today-hd-fire-protect-share-price-126102100078_1.html",
+        "https://insights.dsij.in/dsijarticledetail/gift-nifty-signals-opening-above-23000-for-nifty-jios-mega-ipo-opens-today-60089",
+        "https://hdfcsky.com/news/market-close-report-today-october-19-2026-sensex-nifty-crash-snapping-two-day-winning-streak",
+        "https://hdfcsky.com/news/rupee-falls-3-paise-to-close-at-94-92-against-us-dollar",
+        "https://www.mortgagenewsdaily.com/treasury"
+      ],
+      "validation": {
+        "type": "deep",
+        "checks": [
+          {
+            "item": "Nifty prev close (19 Oct)",
+            "primary": 22888.95,
+            "other": "HDFC Sky 22,888.95; BS headline 22,889",
+            "tol": "1pt",
+            "ok": true
+          },
+          {
+            "item": "GIFT Nifty",
+            "primary": 23021.5,
+            "other": "BS 23,012 (08:37)",
+            "tol": "0.3%",
+            "ok": true,
+            "note": "0.04% apart; times differ"
+          },
+          {
+            "item": "Brent",
+            "primary": ">110",
+            "other": "BS 110.02",
+            "tol": "1.5%",
+            "ok": true
+          },
+          {
+            "item": "Nikkei",
+            "primary": "+1.33%",
+            "other": "BS +1.3%",
+            "tol": "same sign",
+            "ok": true
+          },
+          {
+            "item": "S&P/Nasdaq",
+            "primary": "+0.28/-0.02",
+            "other": "BS +0.28/-0.02",
+            "tol": "0.1pt",
+            "ok": true,
+            "note": "likely same wire"
+          },
+          {
+            "item": "Rupee close 19 Oct",
+            "primary": "BS 94.93",
+            "other": "HDFC Sky 94.92 (provisional)",
+            "tol": "0.1",
+            "ok": true
+          },
+          {
+            "item": "FII net",
+            "primary": "DSIJ -1,148.64 cr (19 Oct)",
+            "other": "HDFC Sky/BS +1,165.92 cr (16 Oct)",
+            "tol": "exact",
+            "ok": null,
+            "note": "different dates; 19 Oct not confirmed elsewhere"
+          },
+          {
+            "item": "US 10Y",
+            "primary": "DSIJ 5.134%",
+            "other": "MND 5.126% (19 Oct); no 20 Oct row; odd 'Oct 18' (Sunday) row",
+            "tol": "5bp",
+            "ok": null,
+            "note": "different days"
+          },
+          {
+            "item": "KOSPI",
+            "primary": "BS +3.7%",
+            "other": "DSIJ text garbled (5.35%)",
+            "tol": "same sign",
+            "ok": null
+          },
+          {
+            "item": "Stale check",
+            "primary": "DSIJ article 60075 is dated 19 Oct -> rejected; 60089 used (metadata time odd, body = 21 Oct pre-market)",
+            "other": "",
+            "tol": "",
+            "ok": true
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 22888.95,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 22811.35,
+        "chg_pct": -0.34,
+        "filled": true,
+        "source": "HDFC Sky close report 21 Oct: 22,811.35 -77.60 (-0.34%); consistent with 22 Oct close 22,687.65 -123.70 (HDFC Sky, DSIJ). Open/high/low not captured"
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "run_time_ist": "11:40",
+      "method": "v2",
+      "note": "Run after the open (11:40 IST); scored from the 23 Oct pre-open news and the 22 Oct close. No entry exists for 22 Oct (no run that day).",
+      "expected_open": {
+        "gift_nifty": 22839.5,
+        "gift_chg_pts": null,
+        "gift_chg_pct": null,
+        "gift_vs_nifty_close_pts": 151.85,
+        "gift_vs_nifty_close_pct": 0.67,
+        "call": "Gap-up (GIFT +0.67% vs Nifty spot close at 06:59; own-close change not given)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P -1.21%, Nasdaq -2.60% (avg -1.91%); Dow +0.02%",
+            "score": -10,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei -1.81%, Hang Seng -3.03%, KOSPI n/a; avg -2.42%",
+            "score": -15,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "4.97% (+1.2bp); below 5.0%",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "$113.78 (+0.77%)",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "94.81, unchanged",
+            "score": 0,
+            "weight": 1
+          }
+        ],
+        "composite": -6.82,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-10*1 + -15*0.5 + 0*1 + -10*2 + 0*1) / 5.5 = -37.5/5.5 = -6.82"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net cash (prev session)",
+            "value": "-Rs3,458.70 cr on 21 Oct (latest given; 22 Oct figure n/a), DII +Rs2,891.32 cr",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials news",
+            "value": "n/a - no heavyweight bank news (only Yes Bank -2.2% on SC AT1 ruling; BoI/DCB results today)",
+            "score": null,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Other heavyweights news",
+            "value": "Nestle -2.8% on FSSAI notice; Infosys Q2 due today",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "RBI MPC members hint at further rate hikes; oil above $110 lifts inflation worry; Middle East escalation (Houthi attacks in Saudi Arabia)",
+            "score": -10,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum (prev session)",
+            "value": "22 Oct Nifty -0.54% to 22,687.65",
+            "score": 0,
+            "weight": 0.5
+          }
+        ],
+        "composite": -5.56,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-5*2 + -5*1 + -10*1 + 0*0.5) / 4.5 = -25/4.5 = -5.56 (B2 n/a excluded)"
+      },
+      "driving_harder": "A",
+      "events": [
+        "Q2 results: Infosys, Dr Reddy's, BPCL, Bank of India, DCB Bank, Tata Motors, Adani Power (75 firms)",
+        "Jio Platforms IPO closes today",
+        "Zetwerk and Bonfiglioli list today",
+        "Middle East / oil headlines",
+        "Next weekly expiry 27 Oct"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/gift-nifty-signals-positive-start-above-22800-crude-oil-us-tech-sell-off-in-focus-60127",
+        "https://www.business-standard.com/markets/news/stock-market-live-october-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-ipo-q2-results-today-126102300078_1.html",
+        "https://hdfcsky.com/news/market-close-report-today-nifty-sensex-fall-for-third-straight-session-as-oil-tops-110",
+        "https://hdfcsky.com/news/market-close-report-today-nifty-sensex-end-lower-for-second-day"
+      ],
+      "validation": {
+        "type": "light",
+        "checks": [
+          {
+            "item": "Nifty prev close (22 Oct)",
+            "primary": 22687.65,
+            "other": "HDFC Sky 22,687.65; BS implied 22,687.65",
+            "tol": "1pt",
+            "ok": true
+          },
+          {
+            "item": "Brent",
+            "primary": 113.78,
+            "other": "BS 113.9 (10:50)",
+            "tol": "1.5%",
+            "ok": true
+          },
+          {
+            "item": "21 Oct close consistency",
+            "primary": "22 Oct 22,687.65 +123.70",
+            "other": "HDFC Sky 21 Oct 22,811.35",
+            "tol": "1pt",
+            "ok": true
+          },
+          {
+            "item": "US/Asia indices",
+            "primary": "DSIJ only",
+            "other": "BS live page had no global cues",
+            "tol": "",
+            "ok": null
+          },
+          {
+            "item": "FII net",
+            "primary": "DSIJ -3,458.70 cr (21 Oct)",
+            "other": "none",
+            "tol": "exact",
+            "ok": null,
+            "note": "date is 21 Oct, not the 22 Oct session"
+          },
+          {
+            "item": "GIFT Nifty / rupee",
+            "primary": "DSIJ only",
+            "other": "none",
+            "tol": "",
+            "ok": null
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 22687.65,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 22600.0,
+        "chg_pct": -0.39,
+        "filled": true,
+        "intraday_note": "11:00 Nifty 22,448.15 -1.06% (Business Standard live)",
+        "source": "HDFC Sky close report 23 Oct: 22,600 -87.65 (-0.39%); DSIJ 26 Oct pre-market same. Open/high/low not captured"
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "run_time_ist": "09:25",
+      "method": "v2",
+      "note": "Run at 09:25 IST, just after the open; scored from 26 Oct pre-open news and the 23 Oct close. Monday = deep validation.",
+      "expected_open": {
+        "gift_nifty": 22583.5,
+        "gift_chg_pts": null,
+        "gift_chg_pct": null,
+        "gift_vs_nifty_close_pts": -16.5,
+        "gift_vs_nifty_close_pct": -0.07,
+        "call": "Flat (GIFT -0.07% vs Nifty spot close at 06:58; BS 07:45 22,601.5, -6.5)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P -0.52%, Nasdaq -0.21% (avg -0.37%); Dow -1.23%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei -0.76%, KOSPI -1.55% (BS 08:13), Hang Seng +0.69% (DSIJ); avg -0.54%",
+            "score": -5,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "Friday close 4.997% (+3.2bp vs 4.965%, Mortgage News Daily); DSIJ live 4.974% (-2.7bp); below 5.0%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "~$115.1 (-1.39%, BS 08:23); DSIJ 110.15 (-6.17%) = MISMATCH, later value used",
+            "score": -10,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "94.93 open vs 94.94 close (1 paise stronger)",
+            "score": 0,
+            "weight": 1
+          }
+        ],
+        "composite": -5.91,
+        "band": "Bearish to Neutral",
+        "arithmetic": "(-5*1 + -5*0.5 + -5*1 + -10*2 + 0*1) / 5.5 = -32.5/5.5 = -5.91"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net cash (prev session)",
+            "value": "+Rs887.65 cr (undated, presumably 23 Oct), DII +Rs3,235.36 cr; October FPI outflow Rs48,056 cr",
+            "score": 0,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials news",
+            "value": "Kotak Q2 profit +29.5%, GNPA 1.04%; IndusInd back to profit Rs1,176 cr; Bank of India +25.4%",
+            "score": 10,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Other heavyweights news",
+            "value": "Infosys Q2 profit +6.2%, revenue +10.7%, guidance kept; Dr Reddy's profit -36%",
+            "score": 5,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "n/a - no policy action reported (West Asia risk counted in Brent)",
+            "score": null,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum (prev session)",
+            "value": "23 Oct Nifty -0.39% to 22,600 (week -2.4%)",
+            "score": 0,
+            "weight": 0.5
+          }
+        ],
+        "composite": 4.55,
+        "band": "Neutral to Bullish",
+        "arithmetic": "(0*2 + 10*2 + 5*1 + 0*0.5) / 5.5 = 25/5.5 = 4.55 (B4 n/a excluded)"
+      },
+      "driving_harder": "A",
+      "events": [
+        "Nifty weekly expiry tomorrow 27 Oct",
+        "US Fed policy meeting 27-28 Oct",
+        "India September IIP 28 Oct",
+        "Jio Platforms listing 28 Oct",
+        "Q2 results today: Tata Consumer, ITC Hotels, Paytm, Mankind Pharma, REC",
+        "West Asia / oil headlines"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/gift-nifty-signals-muted-start-near-22580-q2-earnings-and-crude-oil-in-focus-60151",
+        "https://www.business-standard.com/markets/news/stock-market-live-october-26-nse-bse-sensex-today-nifty50-gift-nifty-brent-crude-oil-prices-eaa-india-ipo-126102600053_1.html",
+        "https://hdfcsky.com/news/market-close-report-today-sensex-nifty-decline-for-fourth-day-as-oil-continues-climb",
+        "https://www.mortgagenewsdaily.com/treasury"
+      ],
+      "validation": {
+        "type": "deep",
+        "checks": [
+          {
+            "item": "Nifty prev close (23 Oct)",
+            "primary": 22600,
+            "other": "HDFC Sky 22,600",
+            "tol": "1pt",
+            "ok": true
+          },
+          {
+            "item": "GIFT Nifty",
+            "primary": 22583.5,
+            "other": "BS 22,601.5 (07:45)",
+            "tol": "0.3%",
+            "ok": true,
+            "diff": "0.08%"
+          },
+          {
+            "item": "Brent",
+            "primary": 110.15,
+            "other": "BS 115.1 (08:23); HDFC Sky headline 'crude near $115'",
+            "tol": "1.5%",
+            "ok": false,
+            "diff": "4.4%",
+            "note": "later BS value used; level score same (-10); DSIJ -6.17% change would have added +5"
+          },
+          {
+            "item": "S&P/Nasdaq",
+            "primary": "-0.52/-0.21",
+            "other": "BS -0.52/-0.21",
+            "tol": "0.1pt",
+            "ok": true,
+            "note": "same wire"
+          },
+          {
+            "item": "Nikkei",
+            "primary": "-0.44%",
+            "other": "BS -0.34/-0.76%",
+            "tol": "same sign",
+            "ok": true
+          },
+          {
+            "item": "Rupee",
+            "primary": "DSIJ 94.93",
+            "other": "BS open 94.93, prev close 94.94",
+            "tol": "0.1",
+            "ok": true
+          },
+          {
+            "item": "US 10Y",
+            "primary": "DSIJ 4.974%",
+            "other": "MND 23 Oct close 4.997%",
+            "tol": "5bp",
+            "ok": true,
+            "note": "DSIJ looks like a live Monday quote; MND change column +0.044 vs computed +0.032"
+          },
+          {
+            "item": "FII net",
+            "primary": "DSIJ +887.65 cr (undated)",
+            "other": "none",
+            "tol": "exact",
+            "ok": null
+          },
+          {
+            "item": "23 Oct actual close",
+            "primary": "HDFC Sky 22,600",
+            "other": "DSIJ 22,600",
+            "tol": "1pt",
+            "ok": true
+          },
+          {
+            "item": "Stale check",
+            "primary": "HDFC Sky 'rupee closes 95.70' page is dated 20 Aug 2026 -> rejected",
+            "other": "",
+            "tol": "",
+            "ok": true
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 22600.0,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": null,
+        "chg_pct": null,
+        "filled": false,
+        "open_note": "Pre-open 09:11 22,494.90 (-0.47%), 09:13 22,524 (-0.33%) per Business Standard live"
+      }
+    }
+  ],
+  "source_stats": {
+    "insights.dsij.in": {
+      "checks": 43,
+      "mismatches": 2,
+      "unverified": 15,
+      "last_checked": "2026-10-26",
+      "notes": "26 Oct: Brent 110.15 (-6.17%) vs BS 115.1 = mismatch; FII undated; metadata time conflicts with body"
+    },
+    "business-standard.com": {
+      "checks": 26,
+      "mismatches": 0,
+      "unverified": 0,
+      "last_checked": "2026-10-26",
+      "notes": "26 Oct live: global cues + rupee open; says 'Friday, Oct 26' (date typo)"
+    },
+    "hdfcsky.com": {
+      "checks": 16,
+      "mismatches": 0,
+      "unverified": 3,
+      "last_checked": "2026-10-26",
+      "notes": "26 Oct: 23 Oct close ok; 'rupee closes 95.70' search hit was a 20 Aug page (stale, rejected)"
+    },
+    "mortgagenewsdaily.com": {
+      "checks": 3,
+      "mismatches": 1,
+      "unverified": 1,
+      "last_checked": "2026-10-26",
+      "notes": "26 Oct: 23 Oct close 4.997; change column (+0.044) differs from computed (+0.032)"
+    },
+    "upstox.com/news": {
+      "checks": 1,
+      "mismatches": 0,
+      "unverified": 0,
+      "last_checked": "2026-10-12",
+      "notes": "rupee close (PTI)"
+    }
+  }
+}

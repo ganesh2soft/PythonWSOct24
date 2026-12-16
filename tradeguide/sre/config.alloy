@@ -1,0 +1,46 @@
+// Grafana Alloy: tail tradeguide logs (read-only) and ship them to Loki.
+// Mounted at /tradeguide by docker-compose.yml.
+
+local.file_match "tg" {
+  path_targets = [
+    {"__path__" = "/tradeguide/tradelogger.log", "job" = "tradelogger"},
+    {"__path__" = "/tradeguide/asgboom.log",     "job" = "asgboom"},
+  ]
+  sync_period = "10s"   // polling: Windows bind mounts may not send file-change events
+}
+
+loki.source.file "tg" {
+  targets       = local.file_match.tg.targets
+  forward_to    = [loki.process.tg.receiver]
+  tail_from_end = true  // start from the current end; do not load months of old lines
+}
+
+loki.process "tg" {
+  // Both logs start with "YYYY-MM-DD HH:MM:SS" (tradelogger adds ",ms").
+  stage.regex {
+    expression = "^(?P<ts>\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2})"
+  }
+  stage.timestamp {
+    source   = "ts"
+    format   = "2006-01-02 15:04:05"
+    location = "Asia/Kolkata"
+  }
+  // tradelogger: "... - <logger> - <LEVEL> - msg" -> label level=INFO/ERROR/...
+  stage.regex {
+    expression = " - [^ ]+ - (?P<level>DEBUG|INFO|WARNING|ERROR|CRITICAL) - "
+  }
+  stage.labels {
+    values = { level = "" }
+  }
+  // Drop multi-line DEBUG dumps (raw API responses) that have no timestamp.
+  stage.drop {
+    expression = "^\\s*[{}\\[\\]'\"]"
+  }
+  forward_to = [loki.write.local.receiver]
+}
+
+loki.write "local" {
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}

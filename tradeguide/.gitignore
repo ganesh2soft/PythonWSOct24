@@ -1,0 +1,37 @@
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Flask instance folder (if used)
+instance/
+
+# SQLite database files
+*.db
+
+# Log files
+*.log
+
+# Configuration files
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Files kept only until deleted (not for GitHub)
+_to_delete/
+
+# Claude backups (restore point, delete later; not for GitHub)
+claude_bak_del_later/
+
+# Upstox API app credentials (one per PC, never on GitHub)
+upstox.env
+
+# Telegram bot token for ASGBOOM (never on GitHub)
+asgboom.env

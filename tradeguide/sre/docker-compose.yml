@@ -1,0 +1,48 @@
+# tradeguide SRE stack: log monitoring only (Loki + Alloy + Grafana).
+# Run from this folder:  docker compose up -d      Grafana: http://localhost:3000
+# Reads tradeguide's logs READ-ONLY; tradeguide itself is never changed.
+# Data (logs, dashboards) lives in Docker volumes, not in this folder.
+name: tradeguide-sre
+
+services:
+  loki:
+    image: grafana/loki:3.1.1
+    command: -config.file=/etc/loki/local-config.yaml
+    ports:
+      - "3100:3100"
+    volumes:
+      - loki-data:/loki
+    restart: unless-stopped
+
+  alloy:
+    image: grafana/alloy:v1.4.2
+    command: run --server.http.listen-addr=0.0.0.0:12345 --storage.path=/var/lib/alloy/data /etc/alloy/config.alloy
+    environment:
+      - TZ=Asia/Kolkata
+    ports:
+      - "12345:12345"            # Alloy's own status page (optional)
+    volumes:
+      - ./config.alloy:/etc/alloy/config.alloy:ro
+      - ..:/tradeguide:ro          # parent folder = tradeguide, read-only
+      - alloy-data:/var/lib/alloy/data
+    depends_on:
+      - loki
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:11.2.2
+    environment:
+      - TZ=Asia/Kolkata
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+    depends_on:
+      - loki
+    restart: unless-stopped
+
+volumes:
+  loki-data: {}
+  alloy-data: {}
+  grafana-data: {}
