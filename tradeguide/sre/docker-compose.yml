@@ -33,6 +33,7 @@ services:
     image: grafana/grafana:11.2.2
     environment:
       - TZ=Asia/Kolkata
+      - GF_INSTALL_PLUGINS=grafana-clock-panel   # clock panel for date/day (top-right of dashboard)
     ports:
       - "3000:3000"
     volumes:

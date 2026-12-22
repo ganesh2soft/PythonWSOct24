@@ -23,3 +23,10 @@ Not needed on Senthil's PC.
 - Only new log lines are collected (tail_from_end), starting from first start.
 - Times are IST (log timestamps parsed as Asia/Kolkata).
 - prometheus.yml / metrics will be added later, only if /metrics is added to app.py.
+
+## Dashboard (added 19 Dec 2026)
+- grafana/provisioning/dashboards/tradeguide-market-day.json is loaded automatically
+  (Dashboards -> folder "tradeguide" -> "tradeguide – Market Day").
+- Clock (day, date, IST time) top-right uses the grafana-clock-panel plugin,
+  installed by GF_INSTALL_PLUGINS in docker-compose.yml.
+- After changing docker-compose.yml run:  docker compose up -d

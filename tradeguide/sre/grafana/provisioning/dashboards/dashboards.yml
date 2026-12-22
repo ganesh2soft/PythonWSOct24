@@ -1,0 +1,10 @@
+# Loads every dashboard JSON in this folder into Grafana on start (folder "tradeguide").
+apiVersion: 1
+providers:
+  - name: tradeguide
+    folder: tradeguide
+    type: file
+    allowUiUpdates: true
+    updateIntervalSeconds: 30
+    options:
+      path: /etc/grafana/provisioning/dashboards
