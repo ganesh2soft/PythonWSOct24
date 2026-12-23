@@ -1330,51 +1330,250 @@
       "revisions": [],
       "actual": {
         "nifty_prev_close": 22600.0,
+        "open": 22499.3,
+        "high": null,
+        "low": null,
+        "close": 22753.2,
+        "chg_pct": 0.68,
+        "filled": true,
+        "open_note": "Pre-open 09:11 22,494.90 (-0.47%), 09:13 22,524 (-0.33%) per Business Standard live",
+        "source": "HDFC Sky close report 26 Oct: 22,753.20 +153.20 (+0.68%); open from HDFC Sky VIX report; HDFC Sky Prime Daily 27 Oct same close. High/low not captured"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "run_time_ist": "09:07",
+      "method": "v2",
+      "expected_open": {
+        "gift_nifty": 25495.5,
+        "gift_chg_pts": 0,
+        "gift_chg_pct": 0.0,
+        "gift_vs_nifty_close_pts": 30.3,
+        "gift_vs_nifty_close_pct": 0.12,
+        "call": "Flat (BS 08:30 flat vs own close; DSIJ 07:01 25,507.50, +0.17% vs Nifty close)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P -0.42%, Nasdaq -1.08% (avg -0.75%); Dow -0.04%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei -0.57%, KOSPI +1.53% (BS 08:10), Hang Seng +0.07% (DSIJ); avg +0.34%",
+            "score": 5,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "5.022%, +0.7bp (Mortgage News Daily 22 Dec); DSIJ 5.03%; above 5.0%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "$91.18 (BS 08:20); DSIJ 07:02 $91.06, -2.91%",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "open 92.89 vs 92.79 close (10 paise, 0.11% weaker); 22 Dec -39 paise, 5th fall in a row",
+            "score": -5,
+            "weight": 1
+          }
+        ],
+        "composite": -4.09,
+        "band": "Bearish to Neutral",
+        "arithmetic": "-22.5/5.5 = -4.09"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net cash (prev session)",
+            "value": "-Rs2,534.31 cr on 22 Dec; DII +Rs3,331.44 cr",
+            "score": -5,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials news",
+            "value": "n/a - no separate bank-specific news; liquidity squeeze scored once, in B4",
+            "score": null,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Other heavyweights news",
+            "value": "BEL Rs440 cr Navy order, Grasim arm completes Sprng Energy buy (EV Rs17,200 cr): small for the index",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "Bank liquidity deficit Rs3.4-3.76 trn, highest since 2010; core sector growth 4.5% vs 11.6%",
+            "score": -10,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum (prev session)",
+            "value": "22 Dec Nifty -0.38% to 25,465.20",
+            "score": 0,
+            "weight": 0.5
+          }
+        ],
+        "composite": -4.44,
+        "band": "Bearish to Neutral",
+        "arithmetic": "-20.0/4.5 = -4.44 (B2 n/a excluded)"
+      },
+      "driving_harder": "B",
+      "events": [
+        "US inflation data later this week",
+        "Christmas holiday 25 Dec",
+        "Sagar Defence IPO (closing date differs between DSIJ and BS)"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-sebi-ipo-rules-crude-oil-and-global-tech-weakness-in-focus",
+        "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html",
+        "https://www.mortgagenewsdaily.com/markets/mbs-recap-12222026",
+        "https://www.business-standard.com/economy/news/banking-system-liquidity-deficit-hits-over-16-year-high-amid-tax-outflows-126122201146_1.html",
+        "https://upstox.com/news/market-news/latest-updates/rupee-vs-dollar-dec-22-domestic-currency-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79/article-205466/",
+        "https://www.quantsapp.com/fii-dii"
+      ],
+      "validation": {
+        "type": "deep",
+        "checks": [
+          {
+            "item": "Nifty prev close",
+            "primary": "25,465.20",
+            "other": "BS 25,465.20",
+            "tol": "1pt",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "GIFT Nifty",
+            "primary": 25507.5,
+            "other": "BS 25,495.5 (08:30)",
+            "tol": "0.3%",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "Brent level",
+            "primary": 91.06,
+            "other": "BS 91.18 (08:20)",
+            "tol": "1.5%",
+            "ok": true,
+            "note": "day-change differs: DSIJ -2.91%, BS -0.36%"
+          },
+          {
+            "item": "S&P/Nasdaq",
+            "primary": "-0.42/-1.08",
+            "other": "BS same",
+            "tol": "0.1pt",
+            "ok": true,
+            "note": "same wire"
+          },
+          {
+            "item": "Nikkei",
+            "primary": "-0.43%",
+            "other": "BS -0.57%",
+            "tol": "same sign",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "US 10Y",
+            "primary": "5.03%",
+            "other": "MND 5.022%",
+            "tol": "5bp",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "Rupee",
+            "primary": "92.78",
+            "other": "BS/Upstox news 92.79",
+            "tol": "0.1",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "FII net 22 Dec",
+            "primary": "-2,534.31",
+            "other": "quantsapp -2,534",
+            "tol": "exact",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "26 Oct actual close",
+            "primary": "HDFC Sky report 22,753.20",
+            "other": "HDFC Prime Daily 22,753",
+            "tol": "1pt",
+            "ok": true,
+            "note": "same publisher"
+          }
+        ]
+      },
+      "revisions": [],
+      "actual": {
+        "nifty_prev_close": 25465.2,
         "open": null,
         "high": null,
         "low": null,
         "close": null,
         "chg_pct": null,
-        "filled": false,
-        "open_note": "Pre-open 09:11 22,494.90 (-0.47%), 09:13 22,524 (-0.33%) per Business Standard live"
+        "filled": false
       }
     }
   ],
   "source_stats": {
     "insights.dsij.in": {
-      "checks": 43,
+      "checks": 51,
       "mismatches": 2,
       "unverified": 15,
-      "last_checked": "2026-10-26",
-      "notes": "26 Oct: Brent 110.15 (-6.17%) vs BS 115.1 = mismatch; FII undated; metadata time conflicts with body"
+      "last_checked": "2026-12-23",
+      "notes": "23 Dec: all ok"
     },
     "business-standard.com": {
-      "checks": 26,
+      "checks": 32,
       "mismatches": 0,
       "unverified": 0,
-      "last_checked": "2026-10-26",
-      "notes": "26 Oct live: global cues + rupee open; says 'Friday, Oct 26' (date typo)"
+      "last_checked": "2026-12-23",
+      "notes": "23 Dec: all ok"
     },
     "hdfcsky.com": {
-      "checks": 16,
+      "checks": 17,
       "mismatches": 0,
       "unverified": 3,
-      "last_checked": "2026-10-26",
-      "notes": "26 Oct: 23 Oct close ok; 'rupee closes 95.70' search hit was a 20 Aug page (stale, rejected)"
+      "last_checked": "2026-12-23",
+      "notes": "23 Dec: used for 26 Oct close"
     },
     "mortgagenewsdaily.com": {
-      "checks": 3,
+      "checks": 4,
       "mismatches": 1,
       "unverified": 1,
-      "last_checked": "2026-10-26",
-      "notes": "26 Oct: 23 Oct close 4.997; change column (+0.044) differs from computed (+0.032)"
+      "last_checked": "2026-12-23",
+      "notes": "23 Dec: 22 Dec 5.022% ok"
     },
     "upstox.com/news": {
-      "checks": 1,
+      "checks": 2,
       "mismatches": 0,
       "unverified": 0,
-      "last_checked": "2026-10-12",
-      "notes": "rupee close (PTI)"
+      "last_checked": "2026-12-23",
+      "notes": "23 Dec: rupee close ok"
     }
   }
 }

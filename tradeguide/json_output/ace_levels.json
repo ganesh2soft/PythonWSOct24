@@ -264,5 +264,24 @@
    "src": "upstox sdk v2 1min"
   },
   "fetched_at": "09:21:06"
+ },
+ "2026-12-23": {
+  "first5": {
+   "o": 25409.6,
+   "h": 25432.35,
+   "l": 25354.6,
+   "c": 25412.3,
+   "src": "upstox sdk v2 1min x5"
+  },
+  "prev": {
+   "date": "2026-12-22",
+   "close1515": 25433.15,
+   "last_o": 25427.2,
+   "last_c": 25446.3,
+   "high": 25609.55,
+   "low": 25247.85,
+   "src": "upstox sdk v2 1min"
+  },
+  "fetched_at": "09:21:06"
  }
 }

@@ -6,7 +6,8 @@ Signals (evaluated on every 5-min optvwap snapshot, entries only 09:21-14:45):
   PE SETUP   : mirror (PUT ok, BN below 09:16, VIX >= 09:16, call writing >= MIN_WRITE at strikes >= spot-50)
   LATE VIX   : (12 Oct 2026) if CALL ok / PUT ok was confirmed but only VIX blocked it, alert the setup as soon as
                VIX >= its 09:16 value while CALL ok / PUT ok is still on (once per streak).
-  REVERSAL   : optvwap verdict turns "REVERSAL UP/DOWN - confirmed"
+  REVERSAL   : optvwap verdict turns "REVERSAL UP/DOWN - confirmed"; the message adds a warning line when the opposite
+               signal (PUT ok for UP, CALL ok for DOWN) is still on (23 Dec 2026, user)
   NEAR WALL  : after a CE (PE) alert, spot within WALL_NEAR pts of a call (put) wall that is still growing -> book/trail
   PULLBACK / BOUNCE WARNING (22 Oct 2026): while a CE (PE) alert is still open, optvwap verdict turns
                "Pullback - NOT confirmed" ("Bounce - NOT confirmed") -> yellow warning (watch the stop, no new entry)
@@ -20,6 +21,12 @@ Signals (evaluated on every 5-min optvwap snapshot, entries only 09:21-14:45):
                of today's low (only when that high / low was made TODAY_HL_AGE=15+ min earlier, so a fresh breakout is not blocked;
                set TODAY_HL_AGE 0 for the strict rule). An already-open CE / PE is never stopped: instead a yellow
                'CAUTION! NEAR TODAY HIGH. QUIT CE' / 'CAUTION! NEAR TODAY LOW. QUIT PE' is sent (re-arms after 40 pts away).
+  CANCELLED (23 Dec 2026, user): CALL ok (PUT ok) switches off within CANCEL_MIN minutes of a sent CE (PE) SETUP ->
+               yellow 'CE SETUP CANCELLED' / 'PE SETUP CANCELLED', once per setup. It does not change which setups are sent;
+               after it, no PULLBACK / BOUNCE / CAUTION / NEAR WALL messages for that setup. If CALL ok (PUT ok) returns while the
+               setup is still open (stop / target not hit), 'CE SETUP BACK ON' / 'PE SETUP BACK ON' is sent once and those resume.
+  CHOPPY DAY (23 Dec 2026, user): at CHOP_AT (10:16) a yellow note, once a day, if OptVWAP swapped between the CE and PE side
+               CHOP_SWAPS (2) or more times since 09:21. Late start or gap: checked after 55 min of runs, at CHOP_LATEST (11:16) the latest. Warning only; no other alert is blocked or changed.
   LEVEL GATE (26 Oct 2026, user rule): no CE SETUP while Nifty is within PREV_NEAR pts of yesterday's high, and no
                PE SETUP within PREV_NEAR pts of yesterday's low, unless that level is already broken. If only the level
                blocked it, the setup is sent once the level breaks (one 5-min close 12+ pts beyond) while CALL ok / PUT ok is still on.
@@ -59,6 +66,10 @@ CFG = {'MIN_WRITE': 40.0, 'WALL_NEAR': 15, 'COOLDOWN': 30, 'ENTRY_FROM': '09:21'
        'TODAY_NEAR': 25,          # 28 Oct 2026 (user): no fresh CE within 25 pts of today's high / PE within 25 pts of today's low (15 tested, user kept 25)
        'TODAY_REARM': 40,         # re-arm the CAUTION once Nifty is 40+ pts away from today's high / low again
        'TODAY_HL_AGE': 15,        # today's high / low counts as 'nearby' only if it was made 15+ min ago (a fresh breakout to a new high is not blocked); 0 = always
+       'CANCEL_MIN': 15,          # 23 Dec 2026: send SETUP CANCELLED only if CALL ok / PUT ok goes off within 15 min of the setup; 0 = off
+       'CHOP_AT': '10:16',        # 23 Dec 2026 (user): choppy-day check on the first run at / after this time; '' = off
+       'CHOP_SWAPS': 2,           # ... warn if OptVWAP swapped between the CE and PE side at least this many times since 09:21
+       'CHOP_LATEST': '11:16',    # late start / gap: the check may move later, but never after this time
        'PREV_HL_OVERRIDE': None}  # optional (high, low) to use instead of tradeguide's own previous-day data        # wall broken = 2 consecutive 5-min closes beyond the wall         # a failed covering within the last 45 min
 BAD = re.compile(r'token|secret|authoriz|bearer|code=', re.I)
 
@@ -207,6 +218,7 @@ def evaluate_day(day):
     prev = None
     wall_warned = set()
     sz_run, sz_sent = 0, False           # 22 Oct 2026: seller-zone streak
+    chop_side, chop_n, chop_done, chop_from = '', 0, not CFG['CHOP_AT'], None   # 23 Dec 2026: choppy-day check
     phl = prev_day_hl(day)               # 26 Oct 2026: previous session high / low
     lvl_state = {'H': {'armed': True, 'out': 0, 'broken': False}, 'L': {'armed': True, 'out': 0, 'broken': False}}
     pending_lvl = {'CE': None, 'PE': None}   # 26 Oct 2026: setup blocked only by yesterday's high / low
@@ -217,6 +229,13 @@ def evaluate_day(day):
         t = hm(x['timestamp'])
         sg = x['signal']
         spot = x['nifty']['ltp']
+        if not chop_done and t >= CFG['ENTRY_FROM']:   # side = 3+ strikes of one type above VWAP and none of the other; neutral runs are skipped
+            chop_from = chop_from or t   # first run of the day
+            c_n, p_n = x['scores'].get('ce_day') or 0, x['scores'].get('pe_day') or 0
+            side_now = 'CE' if c_n >= 3 and p_n == 0 else 'PE' if p_n >= 3 and c_n == 0 else ''
+            if side_now:
+                chop_n += 1 if chop_side and side_now != chop_side else 0
+                chop_side = side_now
         mi = at_or_before(MI, t, lambda r: hm(r['timestamp']))
         bn = idx(mi, 'BANK NIFTY')
         v = at_or_before(vs, t, lambda r: hm(r['vixts']))
@@ -260,7 +279,7 @@ def evaluate_day(day):
             if o['state'] != 'open':
                 continue
             if o['stop'] and ((sd == 'CE' and spot < o['stop']) or (sd == 'PE' and spot > o['stop'])):
-                o['state'] = 'stopped'
+                o['state'], o['t_stop'] = 'stopped', t
                 last_type.pop(o['kind'], None)   # allow a fresh setup right after a stop
             elif o['target'] and ((sd == 'CE' and spot >= o['target']) or (sd == 'PE' and spot <= o['target'])):
                 o['state'] = 'target'
@@ -285,11 +304,38 @@ def evaluate_day(day):
             if a['sent']:
                 last_type[kind] = t
                 if busy:
-                    open_side[side] = {'stop': stop, 'target': target, 'state': 'open', 'kind': kind, 'hi0': dh, 'lo0': dl}
+                    open_side[side] = {'stop': stop, 'target': target, 'state': 'open', 'kind': kind, 'hi0': dh, 'lo0': dl, 't0': t, 'spot0': spot}
                     other = 'PE' if side == 'CE' else 'CE'
                     if open_side.get(other, {}).get('state') == 'open':
                         open_side[other]['state'] = 'flipped'
             return a
+
+        # ---- 23 Dec 2026 (user): the signal behind a recent CE / PE SETUP has switched off -> tell the trader ----
+        for sd, okkey, word in (('CE', 'call_ok', 'CALL ok'), ('PE', 'put_ok', 'PUT ok')):
+            o = open_side.get(sd, {})
+            if not o or not str(o.get('kind', '')).endswith('SETUP') or o.get('cancelled') or sg[okkey] or t <= o['t0']:
+                continue
+            if mins(t) - mins(o['t0']) > CFG['CANCEL_MIN'] or not (o['state'] == 'open' or (o['state'] == 'stopped' and o.get('t_stop') == t)):
+                continue
+            o['cancelled'] = True
+            last_type.pop('%s SETUP CANCELLED' % sd, None)   # one message per setup, no cooldown between two setups
+            emit('%s SETUP CANCELLED' % sd, 'WARN', [('%s off' % word, True)], None, None,
+                 extra='%s switched off %d min after the %s %s SETUP. Nifty %.0f -> %.0f (%+.0f).%s The setup has lost its signal. If %s returns and the checks still pass, a new message follows.'
+                 % (word, mins(t) - mins(o['t0']), o['t0'], sd, o['spot0'], spot, spot - o['spot0'],
+                    ' Stop %s is also broken.' % o['stop'] if o['state'] == 'stopped' else '', word))
+        # the cancelled setup is still open, so no fresh SETUP can be sent: say so when its signal returns (same BN / VIX / level checks)
+        for sd, okkey, word in (('CE', 'call_ok', 'CALL ok'), ('PE', 'put_ok', 'PUT ok')):
+            o = open_side.get(sd, {})
+            if not (o.get('cancelled') and o.get('state') == 'open' and sg[okkey] and in_window) or lvl_block[sd] or today_block[sd] or bn is None or bn0 is None:
+                continue
+            tol = CFG['BN_TOL_PCT'] / 100
+            if (sd == 'CE' and bn < bn0 * (1 - tol)) or (sd == 'PE' and (bn > bn0 * (1 + tol) or vix is None or vix0 is None or vix < vix0)):
+                continue
+            o['cancelled'] = False
+            last_type.pop('%s SETUP BACK ON' % sd, None)
+            emit('%s SETUP BACK ON' % sd, sd, [('%s on again' % word, True)], None, None,
+                 extra='%s is on again after the %s %s SETUP was cancelled. Nifty %.0f -> %.0f (%+.0f). Stop: Nifty %s %s | Target: %s'
+                 % (word, o['t0'], sd, o['spot0'], spot, spot - o['spot0'], '<' if sd == 'CE' else '>', o['stop'], o['target']))
 
         # CE / PE setups (on the run CALL ok / PUT ok first becomes true)
         if in_window and sg['call_ok'] and not p_sg['call_ok']:
@@ -340,14 +386,16 @@ def evaluate_day(day):
             conds = [('BN %s 09:16' % ('above' if up else 'below'), bn is not None and bn0 is not None and ((bn > bn0) if up else (bn < bn0))),
                      ('VIX >= 09:16', vix is not None and vix0 is not None and vix >= vix0)]
             vgate = CFG['VIX_FILTER_CE'] if up else CFG['VIX_FILTER_PE']
+            opp = 'PUT ok' if (up and sg.get('put_ok')) else 'CALL ok' if (not up and sg.get('call_ok')) else ''   # 23 Dec 2026 (user): say so when the opposite signal is still on
             a = emit('REVERSAL ' + ('UP' if up else 'DOWN'), 'CE' if up else 'PE', [('verdict confirmed', True), ('VIX >= 09:16', (not vgate) or conds[1][1])],
                      (pw[0] if pw else None) if up else (cw[0] if cw else None), (cw[0] if cw else None) if up else (pw[0] if pw else None),
-                     extra='; '.join('%s %s' % (c, 'yes' if ok else 'NO') for c, ok in conds))
+                     extra='; '.join('%s %s' % (c, 'yes' if ok else 'NO') for c, ok in conds)
+                     + ('\n\u26A0\uFE0F %s still on: not confirmed by premiums.' % opp if opp else ''))
             if a['sent']:
                 active = a
         # near-wall warnings for the active alert
         # near-wall warning only while the alert is still open AND in profit (bug fix 9 Oct: fired on a stopped PE)
-        if active and active['sent'] and open_side.get(active['side'], {}).get('state') in ('open', 'target') \
+        if active and active['sent'] and not open_side.get(active['side'], {}).get('cancelled') and open_side.get(active['side'], {}).get('state') in ('open', 'target') \
                 and ((active['side'] == 'CE' and spot > active['spot']) or (active['side'] == 'PE' and spot < active['spot'])):
             if active['side'] == 'CE' and cw:
                 w = cw[0]
@@ -365,7 +413,7 @@ def evaluate_day(day):
         v_now2, v_prev2 = sg.get('verdict', ''), p_sg.get('verdict', '')
         for sd, lbl, kind in (('CE', 'Pullback - NOT confirmed', 'PULLBACK WARNING'), ('PE', 'Bounce - NOT confirmed', 'BOUNCE WARNING')):
             o = open_side.get(sd, {})
-            if t <= CFG['WARN_TO'] and v_now2.startswith(lbl) and not v_prev2.startswith(lbl) and o.get('state') == 'open':
+            if t <= CFG['WARN_TO'] and v_now2.startswith(lbl) and not v_prev2.startswith(lbl) and o.get('state') == 'open' and not o.get('cancelled'):
                 emit(kind, 'WARN', [('%s alert open' % sd, True)], None, None,
                      extra='%s alert still open (stop Nifty %s %s). OptVWAP: %s. Watch the stop; no new %s entry until the trend resumes.'
                      % (sd, '<' if sd == 'CE' else '>', o.get('stop'), lbl, sd))
@@ -414,7 +462,7 @@ def evaluate_day(day):
                 tcau[sd] = True
             o = open_side.get(sd, {})
             old = old_h if sd == 'CE' else old_l
-            if o.get('state') == 'open' and tcau[sd] and old and 0 <= dist <= CFG['TODAY_NEAR'] and t <= CFG['WARN_TO']:
+            if o.get('state') == 'open' and not o.get('cancelled') and tcau[sd] and old and 0 <= dist <= CFG['TODAY_NEAR'] and t <= CFG['WARN_TO']:
                 tcau[sd] = False
                 emit('CAUTION! NEAR TODAY %s. QUIT %s' % (word, sd), 'WARN', [('%s alert open' % sd, True)], None, None,
                      extra="Nifty %.0f is %.0f pts from today's %s %.0f (made %s) while the %s alert is open (stop Nifty %s %s). Today's %s often turns price; a 5-min close %s it is needed for more."
@@ -431,6 +479,15 @@ def evaluate_day(day):
                  extra='\n'.join(['\u2022 CE and PE premiums are both below their VWAP: time decay is working against option buyers on both sides.',
                                    '\u2022 For a buyer: no fresh CE/PE entry here; wait for CALL ok or PUT ok to come back.',
                                    '\u2022 Range now %s: wait for a 5-min close beyond one side with OptVWAP confirming.' % rng]))
+        # ---- 23 Dec 2026 (user): choppy-day warning, once a day; it never blocks or changes another alert ----
+        # late start (first run after 09:31): wait until 55 min of runs are in, as on a normal day (09:21-10:16)
+        chop_due = CFG['CHOP_AT'] if not chop_from or chop_from <= '09:31' else max(CFG['CHOP_AT'], tstr(mins(chop_from) + 55))
+        if not chop_done and t >= chop_due:
+            chop_done = True
+            if chop_n >= CFG['CHOP_SWAPS'] and t <= CFG['CHOP_LATEST']:
+                emit('CHOPPY DAY', 'WARN', [('%d+ side swaps by %s' % (CFG['CHOP_SWAPS'], t), True)], None, None,
+                     extra='Signal swapped CE \u2194 PE %d times since %s.\nTrade only on a CE / PE SETUP alert.'
+                     % (chop_n, chop_from))
         # ---- sideways from failed covering ----
         spots.append((t, spot))
         oi5 = at_or_before(OI, tstr(mins(t) - 5), lambda r: r['t'])
@@ -485,7 +542,8 @@ def message(a):
     em = {'CE': '\U0001F7E2', 'PE': '\U0001F534', 'SW': '\u26AA', 'WARN': '\U0001F7E1', 'SZ': '\u26AB', 'LVL': '\U0001F535'}.get(a['side'], '')
     if a['kind'].startswith('REVERSAL'):
         em += '\u21A9'   # 22 Oct 2026: return arrow marks a confirmed reversal
-    shown = {'REVERSAL UP': 'REVERSED! NOW TO NORTH', 'REVERSAL DOWN': 'REVERSED! NOW TO SOUTH'}.get(a['kind'], a['kind'])   # 26 Oct 2026: user's wording
+    shown = {'REVERSAL UP': 'REVERSED! NOW TO NORTH', 'REVERSAL DOWN': 'REVERSED! NOW TO SOUTH',
+             'CHOPPY DAY': 'CHOPPY DAY! BE CAREFUL WITH FRESH CE / PE'}.get(a['kind'], a['kind'])   # 26 Oct 2026: user's wording
     lines = ['%s %s %s | Nifty %.0f' % (em, shown, a['t'], a['spot'])]
     if a['kind'].endswith('SETUP') or a['kind'].startswith('REVERSAL'):
         lines.append('BN %s (09:16 %s) | VIX %s (09:16 %s) | put wr %.0fL, call wr %.0fL /30m' % (
