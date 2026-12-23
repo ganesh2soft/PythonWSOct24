@@ -11,7 +11,7 @@
   },
   "refresh": "1m",
   "schemaVersion": 39,
-  "version": 5,
+  "version": 6,
   "editable": true,
   "templating": {
     "list": [
@@ -29,12 +29,12 @@
     {
       "id": 1,
       "type": "stat",
-      "title": "Run health – live (runs in last 11 min)",
+      "title": "Run health",
       "gridPos": {
         "x": 0,
         "y": 0,
         "w": 9,
-        "h": 5
+        "h": 3
       },
       "datasource": {
         "type": "loki",
@@ -47,7 +47,7 @@
             "type": "loki",
             "uid": "${ds}"
           },
-          "expr": "sum(count_over_time({job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" [11m]))",
+          "expr": "(sum(count_over_time({job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" [11m])) or vector(0)) + (((vector(1${__to:date:HHmm}) >= bool 10921) * (vector(1${__to:date:HHmm}) <= bool 11546) * (vector(${__to:date:E}) <= bool 5)) - 1) * ((sum(count_over_time({job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" [11m])) or vector(0)) == bool 0)",
           "queryType": "instant",
           "legendFormat": ""
         }
@@ -66,14 +66,32 @@
       },
       "fieldConfig": {
         "defaults": {
-          "noValue": "STALE",
+          "noValue": "NO DATA",
           "mappings": [
             {
               "type": "value",
               "options": {
+                "-1": {
+                  "text": "NO LIVE RUNS",
+                  "color": "#808080",
+                  "index": 0
+                },
                 "0": {
                   "text": "STALE",
-                  "color": "red"
+                  "color": "red",
+                  "index": 1
+                }
+              }
+            },
+            {
+              "type": "range",
+              "options": {
+                "from": 1,
+                "to": 9999,
+                "result": {
+                  "text": "ACTIVE",
+                  "color": "green",
+                  "index": 2
                 }
               }
             }
@@ -95,7 +113,8 @@
         "overrides": []
       },
       "timeFrom": "15m",
-      "hideTimeOverride": false
+      "hideTimeOverride": false,
+      "description": "ACTIVE = a run in the last 11 min. STALE = no run in market hours (Mon-Fri 09:21-15:46). NO LIVE RUNS = no run, outside market hours. Market holidays show STALE."
     },
     {
       "id": 6,
@@ -105,7 +124,7 @@
         "x": 9,
         "y": 0,
         "w": 9,
-        "h": 5
+        "h": 3
       },
       "datasource": {
         "type": "loki",
@@ -163,7 +182,7 @@
         "x": 18,
         "y": 0,
         "w": 6,
-        "h": 5
+        "h": 3
       },
       "options": {
         "mode": "time",
@@ -175,12 +194,12 @@
         "dateSettings": {
           "showDate": true,
           "dateFormat": "dddd, DD MMM YYYY",
-          "fontSize": "20px",
+          "fontSize": "14px",
           "fontWeight": "bold",
           "locale": ""
         },
         "timeSettings": {
-          "fontSize": "30px",
+          "fontSize": "20px",
           "fontWeight": "normal",
           "customFormat": "HH:mm:ss"
         },
@@ -194,7 +213,7 @@
       "title": "Nifty spot",
       "gridPos": {
         "x": 0,
-        "y": 5,
+        "y": 3,
         "w": 24,
         "h": 9
       },
@@ -245,7 +264,7 @@
       "title": "Runs per 5 min (a gap = missed run)",
       "gridPos": {
         "x": 0,
-        "y": 14,
+        "y": 12,
         "w": 24,
         "h": 4
       },
@@ -294,10 +313,10 @@
     {
       "id": 4,
       "type": "logs",
-      "title": "OptVWAP signals (every run)",
+      "title": "OptVWAP signals: action first (every run)",
       "gridPos": {
         "x": 0,
-        "y": 18,
+        "y": 16,
         "w": 12,
         "h": 12
       },
@@ -312,7 +331,7 @@
             "type": "loki",
             "uid": "${ds}"
           },
-          "expr": "{job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" | regexp `call_ok=(?P<call>\\w+) put_ok=(?P<put>\\w+) verdict=(?P<verdict>[^\\r]*)` | line_format \"CALL {{.call}} · PUT {{.put}} · {{.verdict}}\"",
+          "expr": "{job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" | regexp `call_ok=(?P<call>\\w+) put_ok=(?P<put>\\w+) verdict=(?P<verdict>[^\\r]*)` | line_format `{{ if contains \"Pre-open\" .verdict }}⚪ PRE-OPEN{{ else if contains \"Pullback\" .verdict }}🟡 NO FRESH CE{{ else if contains \"Bounce\" .verdict }}🟡 NO FRESH PE{{ else if contains \"REVERSAL DOWN\" .verdict }}🔴↩ {{ if eq .put \"True\" }}PE SIDE ON{{ else if eq .call \"True\" }}NO FRESH CE{{ else }}NO CE OR PE SIGNAL YET{{ end }}{{ else if contains \"REVERSAL UP\" .verdict }}🟢↩ {{ if eq .call \"True\" }}CE SIDE ON{{ else if eq .put \"True\" }}NO FRESH PE{{ else }}NO CE OR PE SIGNAL YET{{ end }}{{ else if contains \"Both sides below\" .verdict }}⚫ NO FRESH CE / PE{{ else if eq .call \"True\" }}🟢 CE SIDE ON{{ else if eq .put \"True\" }}🔴 PE SIDE ON{{ else }}⚪ NO FRESH CE / PE{{ end }} | {{ .verdict | replace \"REVERSAL DOWN - confirmed\" \"REVERSED! NOW TO SOUTH\" | replace \"REVERSAL UP - confirmed\" \"REVERSED! NOW TO NORTH\" }}`",
           "queryType": "range",
           "legendFormat": ""
         }
@@ -332,7 +351,7 @@
       "title": "Telegram alerts sent (ASGBOOM / tg_alerts)",
       "gridPos": {
         "x": 12,
-        "y": 18,
+        "y": 16,
         "w": 12,
         "h": 12
       },
@@ -367,7 +386,7 @@
       "title": "Error lines",
       "gridPos": {
         "x": 0,
-        "y": 30,
+        "y": 28,
         "w": 24,
         "h": 6
       },
