@@ -11,7 +11,7 @@
   },
   "refresh": "1m",
   "schemaVersion": 39,
-  "version": 6,
+  "version": 7,
   "editable": true,
   "templating": {
     "list": [
@@ -331,7 +331,7 @@
             "type": "loki",
             "uid": "${ds}"
           },
-          "expr": "{job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" | regexp `call_ok=(?P<call>\\w+) put_ok=(?P<put>\\w+) verdict=(?P<verdict>[^\\r]*)` | line_format `{{ if contains \"Pre-open\" .verdict }}⚪ PRE-OPEN{{ else if contains \"Pullback\" .verdict }}🟡 NO FRESH CE{{ else if contains \"Bounce\" .verdict }}🟡 NO FRESH PE{{ else if contains \"REVERSAL DOWN\" .verdict }}🔴↩ {{ if eq .put \"True\" }}PE SIDE ON{{ else if eq .call \"True\" }}NO FRESH CE{{ else }}NO CE OR PE SIGNAL YET{{ end }}{{ else if contains \"REVERSAL UP\" .verdict }}🟢↩ {{ if eq .call \"True\" }}CE SIDE ON{{ else if eq .put \"True\" }}NO FRESH PE{{ else }}NO CE OR PE SIGNAL YET{{ end }}{{ else if contains \"Both sides below\" .verdict }}⚫ NO FRESH CE / PE{{ else if eq .call \"True\" }}🟢 CE SIDE ON{{ else if eq .put \"True\" }}🔴 PE SIDE ON{{ else }}⚪ NO FRESH CE / PE{{ end }} | {{ .verdict | replace \"REVERSAL DOWN - confirmed\" \"REVERSED! NOW TO SOUTH\" | replace \"REVERSAL UP - confirmed\" \"REVERSED! NOW TO NORTH\" }}`",
+          "expr": "{job=\"tradelogger\"} |= \"OptVWAP (tg-opt-vwap) completed\" | regexp `call_ok=(?P<call>\\w+) put_ok=(?P<put>\\w+) verdict=(?P<verdict>[^\\r]*)` | line_format `{{ if contains \"Pre-open\" .verdict }}⚪ PRE-OPEN{{ else if contains \"Pullback\" .verdict }}🟡 NO FRESH CE{{ else if contains \"Bounce\" .verdict }}🟡 NO FRESH PE{{ else if contains \"REVERSAL DOWN\" .verdict }}🔴↩ {{ if eq .put \"True\" }}PE SIDE ON (wait for SETUP){{ else if eq .call \"True\" }}NO FRESH CE{{ else }}NO CE OR PE SIGNAL YET{{ end }}{{ else if contains \"REVERSAL UP\" .verdict }}🟢↩ {{ if eq .call \"True\" }}CE SIDE ON (wait for SETUP){{ else if eq .put \"True\" }}NO FRESH PE{{ else }}NO CE OR PE SIGNAL YET{{ end }}{{ else if contains \"Both sides below\" .verdict }}⚫ NO FRESH CE / PE{{ else if eq .call \"True\" }}🟢 CE SIDE ON (wait for SETUP){{ else if eq .put \"True\" }}🔴 PE SIDE ON (wait for SETUP){{ else }}⚪ NO FRESH CE / PE{{ end }} | {{ .verdict | replace \"REVERSAL DOWN - confirmed\" \"REVERSED! NOW TO SOUTH\" | replace \"REVERSAL UP - confirmed\" \"REVERSED! NOW TO NORTH\" }}`",
           "queryType": "range",
           "legendFormat": ""
         }

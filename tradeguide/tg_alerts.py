@@ -27,6 +27,10 @@ Signals (evaluated on every 5-min optvwap snapshot, entries only 09:21-14:45):
                setup is still open (stop / target not hit), 'CE SETUP BACK ON' / 'PE SETUP BACK ON' is sent once and those resume.
   CHOPPY DAY (23 Dec 2026, user): at CHOP_AT (10:16) a yellow note, once a day, if OptVWAP swapped between the CE and PE side
                CHOP_SWAPS (2) or more times since 09:21. Late start or gap: checked after 55 min of runs, at CHOP_LATEST (11:16) the latest. Warning only; no other alert is blocked or changed.
+  NIFTY BOX (24 Dec 2026, user): yellow warning, once per box, when Nifty stayed within BOX_PTS (70) for BOX_MIN (45) minutes; gives the
+               upper / lower break points (box high + 10 / low - 10, on a 5-min close). BOX BROKEN UP (green) / DOWN (red) once when that happens.
+               Boxes are numbered (Box 1, Box 2, ...). CASCADING BOXES: half or more of a new box (BOX_OVERLAP) lies inside an earlier box of the day.
+               Information only; no other alert is blocked.
   LEVEL GATE (26 Oct 2026, user rule): no CE SETUP while Nifty is within PREV_NEAR pts of yesterday's high, and no
                PE SETUP within PREV_NEAR pts of yesterday's low, unless that level is already broken. If only the level
                blocked it, the setup is sent once the level breaks (one 5-min close 12+ pts beyond) while CALL ok / PUT ok is still on.
@@ -45,7 +49,9 @@ import json, os, re, sys, datetime
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, 'json_output')
 CFG = {'MIN_WRITE': 40.0, 'WALL_NEAR': 15, 'COOLDOWN': 30, 'ENTRY_FROM': '09:21', 'ENTRY_TO': '14:45',
-       'BN_TOL_PCT': 0.15,        # BN may be up to 0.15% against the trade vs its 09:16 value
+       'BN_TOL_PCT': 0.15,        # CE: BN may be up to 0.15% below its 09:16 value
+       'BN_TOL_PE': 0.25,         # PE: BN may be up to 0.25% above its 09:16 value (24 Dec 2026, user; was 0.15)
+       'SOUTH_NOTE': '\u26A0\uFE0F Weak so far: 0 of 4 worked (5 Oct - 23 Dec). Not an entry signal.',   # 24 Dec 2026 (user): added to REVERSED! NOW TO SOUTH; '' = off
        'VIX_FILTER_CE': '--vix-ce' in sys.argv,   # 15 Oct 2026 (user): VIX not required for CE (VIX stays flat/falls in rallies); --vix-ce turns it back on
        'VIX_FILTER_PE': True,
        # sideways (failed covering) settings
@@ -69,7 +75,13 @@ CFG = {'MIN_WRITE': 40.0, 'WALL_NEAR': 15, 'COOLDOWN': 30, 'ENTRY_FROM': '09:21'
        'CANCEL_MIN': 15,          # 23 Dec 2026: send SETUP CANCELLED only if CALL ok / PUT ok goes off within 15 min of the setup; 0 = off
        'CHOP_AT': '10:16',        # 23 Dec 2026 (user): choppy-day check on the first run at / after this time; '' = off
        'CHOP_SWAPS': 2,           # ... warn if OptVWAP swapped between the CE and PE side at least this many times since 09:21
+       'CHOP_STEADY': 30,         # 24 Dec 2026 (user): last swap 30+ min ago and that side still on -> 'CHOPPY START, NOW STEADY' wording
        'CHOP_LATEST': '11:16',    # late start / gap: the check may move later, but never after this time
+       'BOX_MIN': 45,             # 24 Dec 2026 (user): box = Nifty stayed within BOX_PTS for BOX_MIN minutes; 0 = off
+       'BOX_PTS': 70,             # 45 min / 70 pts chosen by the user after testing (first version: 60 min / 90 pts)
+       'BOX_BUFFER': 10,          # break = 5-min close more than 10 pts beyond the box high / low
+       'BOX_OVERLAP': 0.5,        # 24 Dec 2026 (user): CASCADING = half or more of the new box lies inside one earlier box of the day; 0 = off
+       'BOX_TO': '14:45',         # no box message after this time
        'PREV_HL_OVERRIDE': None}  # optional (high, low) to use instead of tradeguide's own previous-day data        # wall broken = 2 consecutive 5-min closes beyond the wall         # a failed covering within the last 45 min
 BAD = re.compile(r'token|secret|authoriz|bearer|code=', re.I)
 
@@ -218,7 +230,10 @@ def evaluate_day(day):
     prev = None
     wall_warned = set()
     sz_run, sz_sent = 0, False           # 22 Oct 2026: seller-zone streak
-    chop_side, chop_n, chop_done, chop_from = '', 0, not CFG['CHOP_AT'], None   # 23 Dec 2026: choppy-day check
+    n5hl = {hm(e['timestamp']): e['ohlc'] for e in load('nifty5min', day) if e.get('ohlc', {}).get('high') and e['ohlc'].get('low')}
+    boxes = []   # every box of the day: Box 1, Box 2, ... as [high, time, low, time]
+    box, box_pts, box_dh, box_dl = None, [], None, None   # 24 Dec 2026: box = [high, time, low, time]; box_pts = (time, high, low) since the last break
+    chop_side, chop_n, chop_done, chop_from, chop_last, side_now = '', 0, not CFG['CHOP_AT'], None, None, ''   # 23 Dec 2026: choppy-day check
     phl = prev_day_hl(day)               # 26 Oct 2026: previous session high / low
     lvl_state = {'H': {'armed': True, 'out': 0, 'broken': False}, 'L': {'armed': True, 'out': 0, 'broken': False}}
     pending_lvl = {'CE': None, 'PE': None}   # 26 Oct 2026: setup blocked only by yesterday's high / low
@@ -234,7 +249,8 @@ def evaluate_day(day):
             c_n, p_n = x['scores'].get('ce_day') or 0, x['scores'].get('pe_day') or 0
             side_now = 'CE' if c_n >= 3 and p_n == 0 else 'PE' if p_n >= 3 and c_n == 0 else ''
             if side_now:
-                chop_n += 1 if chop_side and side_now != chop_side else 0
+                if chop_side and side_now != chop_side:
+                    chop_n, chop_last = chop_n + 1, t
                 chop_side = side_now
         mi = at_or_before(MI, t, lambda r: hm(r['timestamp']))
         bn = idx(mi, 'BANK NIFTY')
@@ -329,7 +345,7 @@ def evaluate_day(day):
             if not (o.get('cancelled') and o.get('state') == 'open' and sg[okkey] and in_window) or lvl_block[sd] or today_block[sd] or bn is None or bn0 is None:
                 continue
             tol = CFG['BN_TOL_PCT'] / 100
-            if (sd == 'CE' and bn < bn0 * (1 - tol)) or (sd == 'PE' and (bn > bn0 * (1 + tol) or vix is None or vix0 is None or vix < vix0)):
+            if (sd == 'CE' and bn < bn0 * (1 - tol)) or (sd == 'PE' and (bn > bn0 * (1 + CFG['BN_TOL_PE'] / 100) or vix is None or vix0 is None or vix < vix0)):
                 continue
             o['cancelled'] = False
             last_type.pop('%s SETUP BACK ON' % sd, None)
@@ -352,7 +368,7 @@ def evaluate_day(day):
             elif not conds[1][1]:
                 pending['CE'] = t   # VIX blocked: alert later as soon as VIX >= 09:16 while CALL ok stays on
         if in_window and sg['put_ok'] and not p_sg['put_ok']:
-            conds = [('BN not above 09:16 by >%.2f%%' % CFG['BN_TOL_PCT'], bn is not None and bn0 is not None and bn <= bn0 * (1 + CFG['BN_TOL_PCT'] / 100)),
+            conds = [('BN not above 09:16 by >%.2f%%' % CFG['BN_TOL_PE'], bn is not None and bn0 is not None and bn <= bn0 * (1 + CFG['BN_TOL_PE'] / 100)),
                      ('VIX >= 09:16', (not CFG['VIX_FILTER_PE']) or (vix is not None and vix0 is not None and vix >= vix0)),
                      ('call writing >= %.0fL/30m' % CFG['MIN_WRITE'], dcall >= CFG['MIN_WRITE']),
                      ('not within %d pts of %s' % (CFG['PREV_NEAR'], lvl_block['PE'] or 'prev low'), lvl_block['PE'] is None),
@@ -390,7 +406,8 @@ def evaluate_day(day):
             a = emit('REVERSAL ' + ('UP' if up else 'DOWN'), 'CE' if up else 'PE', [('verdict confirmed', True), ('VIX >= 09:16', (not vgate) or conds[1][1])],
                      (pw[0] if pw else None) if up else (cw[0] if cw else None), (cw[0] if cw else None) if up else (pw[0] if pw else None),
                      extra='; '.join('%s %s' % (c, 'yes' if ok else 'NO') for c, ok in conds)
-                     + ('\n\u26A0\uFE0F %s still on: not confirmed by premiums.' % opp if opp else ''))
+                     + ('\n\u26A0\uFE0F %s still on: not confirmed by premiums.' % opp if opp else '')
+                     + ('\n' + CFG['SOUTH_NOTE'] if (not up and CFG['SOUTH_NOTE']) else ''))
             if a['sent']:
                 active = a
         # near-wall warnings for the active alert
@@ -485,9 +502,54 @@ def evaluate_day(day):
         if not chop_done and t >= chop_due:
             chop_done = True
             if chop_n >= CFG['CHOP_SWAPS'] and t <= CFG['CHOP_LATEST']:
-                emit('CHOPPY DAY', 'WARN', [('%d+ side swaps by %s' % (CFG['CHOP_SWAPS'], t), True)], None, None,
-                     extra='Signal swapped CE \u2194 PE %d times since %s.\nTrade only on a CE / PE SETUP alert.'
-                     % (chop_n, chop_from))
+                steady = side_now == chop_side and mins(t) - mins(chop_last) >= CFG['CHOP_STEADY']
+                a = emit('CHOPPY DAY', 'WARN', [('%d+ side swaps by %s' % (CFG['CHOP_SWAPS'], t), True)], None, None,
+                         extra='Signal swapped CE \u2194 PE %d times since %s%s.\nTrade only on a CE / PE SETUP alert.' % (chop_n, chop_from, ', last at %s' % chop_last if steady else ''))
+                if steady:
+                    a['shown'] = 'CHOPPY START, NOW STEADY ON %s SIDE' % side_now
+        # ---- 24 Dec 2026 (user): Nifty stuck in a box -> one message per box; it never blocks another alert ----
+        if CFG['BOX_MIN'] and t >= '09:16':
+            c5 = n5hl.get(t, {})
+            b_hi, b_lo = max(spot, c5.get('high', spot)), min(spot, c5.get('low', spot))
+            if box_dh is not None and dh is not None and dh > box_dh:   # a new day high / low since the last run belongs to this run
+                b_hi = max(b_hi, dh)
+            if box_dl is not None and dl is not None and dl < box_dl:
+                b_lo = min(b_lo, dl)
+            box_dh, box_dl = dh, dl
+            if box and (spot > box[0] + CFG['BOX_BUFFER'] or spot < box[2] - CFG['BOX_BUFFER']):
+                up = spot > box[0]
+                if t <= CFG['BOX_TO']:
+                    kind = 'BOX BROKEN %s' % ('UP' if up else 'DOWN')
+                    inside = ['Box %d (%.0f-%.0f)' % (n + 1, q[2], q[0]) for n, q in enumerate(boxes[:-1]) if q[2] <= spot <= q[0]]
+                    last_type.pop(kind, None)
+                    a = emit(kind, 'CE' if up else 'PE', [('5-min close beyond the box', True)], None, None,
+                         extra='5-min close %.0f pts %s the box %s %.0f (box %.0f-%.0f).%s\nNot an entry by itself: look for %s ok and a %s SETUP. In testing, 1 in 3 breaks went back into the box within 30 min.'
+                         % (abs(spot - (box[0] if up else box[2])), 'above' if up else 'below', 'high' if up else 'low', box[0] if up else box[2], box[2], box[0],
+                            '\nBUT Nifty is still inside %s.' % ' and '.join(inside) if inside else '',
+                            'CALL' if up else 'PUT', 'CE' if up else 'PE'))
+                    a['shown'] = 'BOX %d BROKEN %s' % (len(boxes), 'UP' if up else 'DOWN')
+                box, box_pts = None, []          # broken: a new box needs a fresh BOX_MIN minutes
+            box_pts.append((t, b_hi, b_lo))
+            if not box:
+                w = [q for q in box_pts if mins(t) - mins(q[0]) <= CFG['BOX_MIN'] + 1]
+                if mins(t) - mins(w[0][0]) >= CFG['BOX_MIN'] - 3 and len(w) >= CFG['BOX_MIN'] / 5 - 2:
+                    top, bot = max(w, key=lambda q: q[1]), min(w, key=lambda q: q[2])
+                    if top[1] - bot[2] <= CFG['BOX_PTS']:
+                        box = [top[1], top[0], bot[2], bot[0]]
+                        over = [n + 1 for n, q in enumerate(boxes) if min(box[0], q[0]) - max(box[2], q[2]) >= CFG['BOX_OVERLAP'] * (box[0] - box[2])] if CFG['BOX_OVERLAP'] else []
+                        boxes.append(box)
+                        if t <= CFG['BOX_TO']:
+                            last_type.pop('NIFTY BOX', None)   # one message per box, no cooldown between two boxes
+                            a = emit('NIFTY BOX', 'WARN', [('within %d pts for %d min' % (CFG['BOX_PTS'], CFG['BOX_MIN']), True)], None, None,
+                                 extra='Upper break point: %.0f (High %.0f at %s, +%d buffer)\nLower break point: %.0f (Low %.0f at %s, -%d buffer)\nBreak = 5-min close beyond one of these.'
+                                 % (box[0] + CFG['BOX_BUFFER'], box[0], box[1], CFG['BOX_BUFFER'], box[2] - CFG['BOX_BUFFER'], box[2], box[3], CFG['BOX_BUFFER']))
+                            a['shown'] = 'WARNING: NIFTY STUCK IN BOX %d. NO FRESH TRADE' % len(boxes)
+                            if over:
+                                last_type.pop('CASCADING BOXES', None)
+                                a = emit('CASCADING BOXES', 'WARN', [('new box overlaps an earlier box', True)], None, None,
+                                         extra='Box %d (%.0f-%.0f) lies mostly inside %s.' % (len(boxes), box[2], box[0],
+                                               ' and '.join('Box %d (%.0f-%.0f)' % (n, boxes[n - 1][2], boxes[n - 1][0]) for n in over)))
+                                a['shown'] = 'DANGER: CASCADING BOXES FOUND. CHK MANUAL'
         # ---- sideways from failed covering ----
         spots.append((t, spot))
         oi5 = at_or_before(OI, tstr(mins(t) - 5), lambda r: r['t'])
@@ -543,7 +605,9 @@ def message(a):
     if a['kind'].startswith('REVERSAL'):
         em += '\u21A9'   # 22 Oct 2026: return arrow marks a confirmed reversal
     shown = {'REVERSAL UP': 'REVERSED! NOW TO NORTH', 'REVERSAL DOWN': 'REVERSED! NOW TO SOUTH',
-             'CHOPPY DAY': 'CHOPPY DAY! BE CAREFUL WITH FRESH CE / PE'}.get(a['kind'], a['kind'])   # 26 Oct 2026: user's wording
+             'CHOPPY DAY': 'CHOPPY DAY! BE CAREFUL WITH FRESH CE / PE',
+             'NIFTY BOX': 'WARNING: NIFTY STUCK IN BOX. NO FRESH TRADE'}.get(a['kind'], a['kind'])   # 26 Oct 2026: user's wording
+    shown = a.get('shown') or shown
     lines = ['%s %s %s | Nifty %.0f' % (em, shown, a['t'], a['spot'])]
     if a['kind'].endswith('SETUP') or a['kind'].startswith('REVERSAL'):
         lines.append('BN %s (09:16 %s) | VIX %s (09:16 %s) | put wr %.0fL, call wr %.0fL /30m' % (

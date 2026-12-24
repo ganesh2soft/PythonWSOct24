@@ -1533,26 +1533,219 @@
         "open": null,
         "high": null,
         "low": null,
+        "close": 25526.0,
+        "chg_pct": 0.24,
+        "filled": true,
+        "source": "Kotak Neo closing bell / Upstox news / India TV 23 Dec: 25,526 +60.80 (+0.24%). Open/high/low not captured"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "run_time_ist": "13:14",
+      "method": "v2",
+      "expected_open": {
+        "gift_nifty": 25475.5,
+        "gift_chg_pts": -30,
+        "gift_chg_pct": -0.12,
+        "gift_vs_nifty_close_pts": -44,
+        "gift_vs_nifty_close_pct": -0.17,
+        "call": "Flat (BS -30 pts vs own close; DSIJ 07:01 25,482, -0.17% vs Nifty close)"
+      },
+      "bucket_a": {
+        "drivers": [
+          {
+            "id": "A1",
+            "name": "US equities",
+            "value": "S&P +0.82%, Nasdaq +1.14% (avg +0.98%); Dow +0.65%",
+            "score": 5,
+            "weight": 1
+          },
+          {
+            "id": "A2",
+            "name": "Asia",
+            "value": "Nikkei +0.53%, Hang Seng +0.27% (unp.me snapshot); DSIJ Nikkei +0.63%, its Hang Seng +1.63% is the previous session; KOSPI n/a",
+            "score": 5,
+            "weight": 0.5
+          },
+          {
+            "id": "A3",
+            "name": "US 10Y",
+            "value": "5.02%, +0.5bp; above 5.0%",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "A4",
+            "name": "Brent",
+            "value": "$88.45 +0.23% (DSIJ); about $88.1 later; fell ~3.5% on 23 Dec",
+            "score": 0,
+            "weight": 2
+          },
+          {
+            "id": "A5",
+            "name": "USD/INR",
+            "value": "open 92.81 vs 92.85 close (4 paise, 0.04% stronger); 92.71 early",
+            "score": 0,
+            "weight": 1
+          }
+        ],
+        "composite": 0.45,
+        "band": "Neutral",
+        "arithmetic": "2.5/5.5 = 0.45"
+      },
+      "bucket_b": {
+        "drivers": [
+          {
+            "id": "B1",
+            "name": "FII net cash (prev session)",
+            "value": "+Rs14.33 cr on 23 Dec; DII +Rs160.50 cr",
+            "score": 0,
+            "weight": 2
+          },
+          {
+            "id": "B2",
+            "name": "Banks/financials news",
+            "value": "n/a - no bank-specific news",
+            "score": null,
+            "weight": 2
+          },
+          {
+            "id": "B3",
+            "name": "Other heavyweights news",
+            "value": "BEL orders Rs1,035 cr; Network18 stake to Reliance is an inter-se transfer; TCS Q3 results 12 Jan: small",
+            "score": 0,
+            "weight": 1
+          },
+          {
+            "id": "B4",
+            "name": "Domestic macro/policy",
+            "value": "Bank liquidity deficit still weighing (22 Dec report), no new RBI step found; SEBI eases clearing-corp investments",
+            "score": -5,
+            "weight": 1
+          },
+          {
+            "id": "B5",
+            "name": "Momentum (prev session)",
+            "value": "23 Dec Nifty +0.24% to 25,526",
+            "score": 0,
+            "weight": 0.5
+          }
+        ],
+        "composite": -1.11,
+        "band": "Neutral",
+        "arithmetic": "-5.0/4.5 = -1.11"
+      },
+      "driving_harder": "B",
+      "events": [
+        "US core PCE 3.4%; ~85% odds of a Fed hike on 26-27 Jan",
+        "Sensex weekly expiry today",
+        "Market holiday 25 Dec"
+      ],
+      "sources": [
+        "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-us-inflation-crude-oil-and-global-technology-rally-in-focus-61167",
+        "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+        "https://business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+        "https://www.quantsapp.com/fii-dii",
+        "https://univest.in/blogs/rupee-opens-at-92-81-per-dollar-4-paise-higher-crude-dollar-index-reserves-levels-to-watch-december-24-2026",
+        "https://unp.me/threads/indian-stock-market-today-nifty-sensex-24-dec-2026.383878/"
+      ],
+      "validation": {
+        "type": "light",
+        "checks": [
+          {
+            "item": "Nifty prev close",
+            "primary": "25,526",
+            "other": "BS/Kotak Neo 25,526",
+            "tol": "1pt",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "GIFT Nifty",
+            "primary": 25482,
+            "other": "BS 25,475.5",
+            "tol": "0.3%",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "Brent",
+            "primary": 88.45,
+            "other": "unp.me 88.13",
+            "tol": "1.5%",
+            "ok": true,
+            "note": "weak source"
+          },
+          {
+            "item": "US 10Y",
+            "primary": "5.02%",
+            "other": "BS 5.01%",
+            "tol": "5bp",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "FII net 23 Dec",
+            "primary": "+14.33",
+            "other": "quantsapp/CNBC TV18 +14.3",
+            "tol": "exact",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "Rupee close",
+            "primary": "92.84",
+            "other": "92.83-92.85",
+            "tol": "0.1",
+            "ok": true,
+            "note": ""
+          },
+          {
+            "item": "Hang Seng",
+            "primary": "+1.63%",
+            "other": "unp.me +0.27%",
+            "tol": "same sign",
+            "ok": true,
+            "note": "DSIJ level 22,593.49 is the previous close; using it would move A2 to +10"
+          },
+          {
+            "item": "S&P/Nasdaq",
+            "primary": "+0.82/+1.14",
+            "other": "not found on BS",
+            "tol": "0.1pt",
+            "ok": null,
+            "note": ""
+          }
+        ]
+      },
+      "revisions": [],
+      "run_note": "Run during the session (market already -0.87% at 13:00 per BS)",
+      "actual": {
+        "nifty_prev_close": 25526.0,
+        "open": null,
+        "high": null,
+        "low": null,
         "close": null,
         "chg_pct": null,
-        "filled": false
+        "filled": false,
+        "intraday_note": "13:00 Nifty 25,305.20 -0.87% (Business Standard live)"
       }
     }
   ],
   "source_stats": {
     "insights.dsij.in": {
-      "checks": 51,
+      "checks": 59,
       "mismatches": 2,
-      "unverified": 15,
-      "last_checked": "2026-12-23",
-      "notes": "23 Dec: all ok"
+      "unverified": 16,
+      "last_checked": "2026-12-24",
+      "notes": "24 Dec: ok; Hang Seng figure was the previous session"
     },
     "business-standard.com": {
-      "checks": 32,
+      "checks": 35,
       "mismatches": 0,
       "unverified": 0,
-      "last_checked": "2026-12-23",
-      "notes": "23 Dec: all ok"
+      "last_checked": "2026-12-24",
+      "notes": "24 Dec: all ok"
     },
     "hdfcsky.com": {
       "checks": 17,

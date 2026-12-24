@@ -1,86 +1,81 @@
-TRADEGUIDE STATUS - written 2026-12-23 16:36:09 IST (refreshed every 5 minutes, 09:11-15:41)
+TRADEGUIDE STATUS - written 2026-12-24 13:16:09 IST (refreshed every 5 minutes, 09:11-15:41)
 For ChatGPT: this is read-only market data from tradeguide (Upstox). Explain it for an intraday
 Nifty option buyer: trend, OI walls (support/resistance), sectors, option VWAP verdict, alerts.
 Information only, not financial advice.
 ==============================================================================
-== tg_status 2026-12-23 (as of 16:36) ==
-Health : last run 16:36 | OK | errors 0 | expiry1 2026-12-29 | ASGBOOM: 15:13:21 Reached 15:12 - ASGBOOM stopped for today.
-Price  : Nifty 25526 (+0.24% vs prev close, +0.46% vs 09:21) | day H 25526.0 L 25312.4 | 30m +0
-BN/MID : BN 62990 (above 09:16 62349, +641) | MID 14300
-VIX    : 13.07 (09:16 13.52, below open; 30m +0.03)
-OptVWAP: Uptrend continues | CALL ok | day +5 (CE 5/PE 0) | anchor high@15:41 score +1 hold 4 | verdict since 15:41
-OI 16:36 : PCR(9 strikes) 09:21 1.20 -> 0.92 | call wall 25700 (94L) | put wall 25500 (120L) | 30m: 25400P -4L, 25800C -3L, 25600C -2L
-PCR    : expiry 2026-12-29 0.83 Bearish
-Sectors: 84% weight with Nifty (broad), +93 pts since base | drivers NIFTY FIN SERVICE +44, NIFTY AUTO +19 | resister NIFTY IT -9
-ACE    : C1 | first5 O 25409.6 H 25432.3 L 25354.6 C 25412.3 | ref close 25433.15 || UP 50% 25372.8 75% 25403.0 ET 25433.2 | DN 50% 25456.0 75% 25421.0 ET 25386.0 || EET liquidity not set (if body: UP 25418 / DN 25404; if full: UP 25568 / DN 25254) | spot 25526
-Alerts : 14:21 BN BIG move +245 ; 14:26 NIFTY BIG move +81 ; 14:26 DIVERGENCE: BN stronger
+== tg_status 2026-12-24 (as of 13:16) ==
+Health : last run 13:16 | -330 min ago | errors 0 | expiry1 2026-12-29 | ASGBOOM: 06:49:08 ASGBOOM started (LIVE), window 09:17-15:12
+Price  : Nifty 25309 (-0.85% vs prev close, -0.47% vs 09:21) | day H 25496.25 L 25285.25 | 30m -13
+BN/MID : BN 63107 (above 09:16 62749, +358) | MID 14213
+VIX    : 13.16 (09:16 12.94, ABOVE open; 30m -0.05)
+OptVWAP: Downtrend continues | Neither CE nor PE | day -5 (CE 0/PE 5) | anchor low@11:01 score -3 hold 4 | verdict since 12:51
+OI 13:16 : PCR(9 strikes) 09:21 1.12 -> 0.85 | call wall 25500 (213L) | put wall 25000 (108L) | 30m: 25700C -4L, 25400C +4L, 25500P -3L
+PCR    : expiry 2026-12-29 0.66 Bearish
+Sectors: 55% weight with Nifty (mixed), -117 pts since base | drivers NIFTY IT -39, Bharti Airtel -17 | resister NIFTY FIN SERVICE +1
+ACE    : C2 | first5 O 25490.5 H 25496.2 L 25422.5 C 25436.2 | ref close 25432.35 || UP 50% n/a 75% n/a ET n/a | DN 50% n/a 75% n/a ET n/a || EET liquidity not set (if body: UP 25599 / DN 25328; if full: UP 25638 / DN 25289) | spot 25310
+Alerts : 11:01 ðŸ”´ NEAR PUT WALL 11:01 | Nifty 25301 ; 11:26 ðŸŸ¢â†© REVERSED! NOW TO NORTH 11:26 | Nifty 25353 ; 12:46 ðŸ”´ BOX BROKEN DOWN 12:41 | Nifty 25294
 
-== OI (lakh) base 09:21 | 30m ref 15:41 | now 16:36 | spot 25526.0 VIX 13.07 (base spot 25420.5 VIX 13.45) ==
+== OI (lakh) base 09:21 | 30m ref 12:46 | now 13:16 | spot 25310.3 VIX 13.16 (base spot 25431.5 VIX 13.03) ==
  strike  callOI  dBase   d30m   putOI  dBase   d30m   C ltp   P ltp
-  25100     3.1   +0.6   -0.1    39.9   +6.7   -0.8   437.9    22.7
-  25200     8.5   +0.0   -0.1    55.1   +9.8   -1.3   347.0    35.6
-  25300    25.4   -2.1   -0.6    71.7   +3.3   -1.3   270.0    54.9
-  25400    67.4   +3.3   -1.3    96.6   +0.4   -4.0   197.5    82.6
-  25500   129.3  +34.3   -1.5   119.6  +15.6   -1.9   137.3   122.9
-  25600    72.0   +6.1   -2.4    36.5   -2.8   -0.7    90.2   173.4
-  25700    94.2   +5.3   +1.5    32.2   -1.8   -0.2    55.4   240.8
-  25800    76.8   +1.9   -2.6    35.3   -2.3   +0.0    32.2   317.9
-  25900    66.8    new   +0.3    14.0    new   +0.0    18.2   397.7
-net dOI since base (common strikes): calls +49.5L  puts +28.9L | PCR base 1.07 -> now 1.02 (all 9: 0.92)
-timeline (time spot/PCR): 09:16 25367/1.11  09:46 25453/0.89  10:16 25367/1.02  10:46 25352/0.96  11:16 25354/0.98  11:46 25383/0.98  12:16 25348/1.10  12:46 25447/1.15  13:16 25455/0.96  13:46 25425/1.14  14:16 25459/0.93  14:46 25471/1.02  15:16 25444/1.18  16:36 25526/0.92
+  24900     1.1    new   -0.0    47.2    new   +1.1   477.5    12.2
+  25000    26.1   -0.3   -0.2   107.7   +8.3   +0.4   387.0    20.2
+  25100     5.2   +1.9   +0.1    37.3   -5.7   +1.0   301.1    34.1
+  25200    17.9   +9.1   +0.4    71.9  +10.0   +2.1   224.6    56.6
+  25300    78.8  +51.8   +0.9    91.5  +15.5   +2.3   159.1    90.9
+  25400   163.7  +96.8   +3.8    97.5   -3.4   -0.2   106.2   138.6
+  25500   213.3  +59.7   +0.4   101.6  -29.8   -2.7    68.0   199.8
+  25600   120.1  +39.1   +1.8    34.6   -2.9   -0.5    41.9   273.5
+  25700   103.2   +2.1   -3.9    29.1   -3.5   -0.4    25.4   358.1
+net dOI since base (common strikes): calls +260.1L  puts -11.4L | PCR base 1.24 -> now 0.78 (all 9: 0.85)
+timeline (time spot/PCR): 09:16 25447/1.15  09:46 25401/1.08  10:16 25336/1.05  10:46 25329/0.92  11:16 25342/0.88  11:46 25331/0.92  12:16 25330/0.90  12:46 25322/0.85  13:16 25310/0.85
 
-== Sectors 16:36 | Nifty 25526.0 base 09:21 25409.15 (+0.46%), vs prev close +0.24% ==
+== Sectors 13:16 | Nifty 25309.8 base 09:21 25430.3 (-0.47%), vs prev close -0.85% ==
 sector                 tracked as            wt  %base  %prev    pts pts30m  dir
-Information Technology NIFTY IT            7.52  -0.49  -1.28   -9.4   +0.0  AGAINST
-Metals & Mining        Tata Steel          1.38  -0.61  -0.18   -2.1   +0.0  AGAINST
-Capital Goods          BEL                 1.33  -0.31  -0.48   -1.1   +0.0  AGAINST
-Power                  NTPC                1.45  -0.02  +0.47   -0.1   +0.0  AGAINST
-Healthcare             Sun Pharma          1.83  +0.00  +0.19   +0.0   +0.0  AGAINST
-Services               Adani Ports         1.13  +0.07  +0.33   +0.2   +0.0  with
-FMCG                   ITC                 2.34  +0.45  +0.66   +2.7   +0.0  with
-Telecommunication      Bharti Airtel       5.10  +0.21  +0.00   +2.7   +0.0  with
-Construction Materials UltraTech Cement    1.23  +1.07  +0.73   +3.4   +0.0  with
-Oil, Gas & Fuels       Reliance            7.58  +0.23  +0.00   +4.5   +0.0  with
-Consumer Durables      Titan               1.90  +0.93  +0.94   +4.5   +0.0  with
-Construction           L&T                 4.20  +0.68  +0.62   +7.3   +0.0  with
-Consumer Services      Eternal             2.10  +3.27  +3.15  +17.5   +0.0  with
-Automobile             NIFTY AUTO          6.65  +1.13  +0.97  +19.2   +0.0  with
-Financial Services     NIFTY FIN SERVICE  37.45  +0.46  +0.45  +44.0   +0.0  with
-since_base: weight up 84% | with Nifty 84% | tracked pts +93.3
-since_prev_close: weight up 72% | with Nifty 72% | tracked pts +70.6
+Information Technology NIFTY IT            7.52  -2.06  -2.24  -39.2   -1.7  with
+Telecommunication      Bharti Airtel       5.10  -1.30  -2.80  -16.8   -0.1  with
+Automobile             NIFTY AUTO          6.65  -0.86  -1.35  -14.5   -2.5  with
+Oil, Gas & Fuels       Reliance            7.58  -0.46  -0.78   -8.8   +1.6  with
+Capital Goods          BEL                 1.33  -2.51  -2.45   -8.4   -0.5  with
+FMCG                   ITC                 2.34  -1.16  -1.89   -6.9   +0.0  with
+Construction           L&T                 4.20  -0.54  -1.24   -5.7   +0.6  with
+Consumer Durables      Titan               1.90  -1.01  -0.83   -4.9   -1.2  with
+Power                  NTPC                1.45  -1.18  -1.49   -4.3   +0.3  with
+Services               Adani Ports         1.13  -0.92  -1.11   -2.6   +0.2  with
+Healthcare             Sun Pharma          1.83  -0.54  -0.53   -2.5   +1.2  with
+Construction Materials UltraTech Cement    1.23  -0.43  -1.48   -1.3   -0.2  with
+Consumer Services      Eternal             2.10  -0.20  -0.86   -1.1   -0.5  with
+Metals & Mining        Tata Steel          1.38  -0.30  -0.45   -1.0   -0.4  with
+Financial Services     NIFTY FIN SERVICE  37.45  +0.01  -0.26   +0.9   -8.6  AGAINST
+since_base: weight up 45% | with Nifty 55% | tracked pts -117.1
+since_prev_close: weight up 0% | with Nifty 100% | tracked pts -199.6
 
-== OptVWAP 81 snapshots 09:16-16:36 ==
+== OptVWAP 50 snapshots 09:11-13:16 ==
  time    nifty    atm CE PE  day      anchor  anc hold ok    verdict
-09:16  25358.1  25450  0  0   +0 start@09:16   +0    1 -     Both sides below VWAP - premium decay (seller zone)
-09:21  25408.9  25450  5  0   +5  high@09:21   +0    1 -     Uptrend continues
-09:31  25426.1  25450  0  0   +0  high@09:31   +0    1 -     Both sides below VWAP - premium decay (seller zone)
-09:36  25379.0  25400  0  5   -5  high@09:31   -5    2 -     Downtrend continues
-09:46 25458.65  25500  5  0   +5  high@09:46   +0    1 -     Uptrend continues
-09:56 25410.25  25450  0  3   -3  high@09:51   -5    2 -     Downtrend continues
-10:16 25367.55  25400  0  5   -5  high@09:51   -5    4 PUT   Downtrend continues
-10:46  25351.6  25350  0  5   -5   low@10:31   +5    4 PUT   Bounce - NOT confirmed
-11:01 25366.65  25400  0  5   -5   low@10:31   +5    4 PUT   REVERSAL UP - confirmed (since 11:01)
-11:16 25353.75  25400  0  5   -5   low@10:31   -5    4 PUT   REVERSAL UP - confirmed (since 11:01)
-11:46  25383.7  25400  0  3   -3   low@10:31   +5    4 -     REVERSAL UP - confirmed (since 11:01)
-12:16  25348.8  25350  0  5   -5   low@10:31   -5    4 PUT   Downtrend continues
-12:21 25379.25  25400  0  3   -3   low@10:31   +5    4 -     Bounce - NOT confirmed
-12:26 25407.25  25450  2  0   +2   low@10:31   +5    4 -     Both sides below VWAP - premium decay (seller zone)
-12:31 25417.75  25450  4  0   +4   low@10:31   +5    4 -     Uptrend continues
-12:46 25446.95  25500  5  0   +5   low@10:31   +5    4 CALL  Uptrend continues
-13:16  25455.5  25500  5  0   +5   low@10:31   +5    4 CALL  Uptrend continues
-13:36 25410.05  25450  1  0   +1   low@10:31   +2    4 -     Both sides below VWAP - premium decay (seller zone)
-13:46 25426.05  25450  2  0   +2   low@10:31   +2    4 -     Both sides below VWAP - premium decay (seller zone)
-14:06  25448.1  25500  5  0   +5   low@10:31   +5    4 -     Uptrend continues
-14:11 25437.95  25450  2  0   +2   low@10:31   +5    4 -     Both sides below VWAP - premium decay (seller zone)
-14:16  25462.1  25500  5  0   +5   low@10:31   +5    4 -     Uptrend continues
-14:31  25503.7  25550  5  0   +5  high@14:26   -5    2 CALL  Pullback - NOT confirmed
-14:46 25471.75  25550  5  0   +5  high@14:26   -5    4 CALL  REVERSAL DOWN - confirmed (since 14:46)
-15:16  25443.1  25500  5  0   +5  high@14:26   -5    4 CALL  REVERSAL DOWN - confirmed (since 14:46)
-15:41  25526.0  25500  5  0   +5  high@15:41   +0    1 CALL  Uptrend continues
-16:36  25526.0  25500  5  0   +5  high@15:41   +1    4 CALL  Uptrend continues
-strikes at 16:36 (ltp / vwap / anchored vwap, ^ above vwap, vol5 vs avg):
-  25400 CE ITM2 197.5/168.79/201.11 ^ vol 0.0x | PE OTM2 82.6/123.34/82.83 v vol 0.0x
-  25450 CE ITM1 166.0/149.19/165.62 ^ vol 0.0x | PE OTM1 101.8/137.37/101.38 v vol 0.0x
-  25500 CE ATM  137.3/124.09/137.18 ^ vol 0.0x | PE ATM  122.9/160.67/124.14 v vol 0.0x
-  25550 CE OTM1 113.4/102.87/114.39 ^ vol 0.0x | PE ITM1 146.8/182.31/147.59 v vol 0.0x
-  25600 CE OTM2 90.15/83.12/91.25 ^ vol 0.0x | PE ITM2 173.45/217.42/173.79 v vol 0.0x
+09:11 25490.45  25500  5  0   +5 start@09:11   +0    1 -     Pre-open - data only  [preopen]
+09:16 25443.85  25450  0  5   -5 start@09:16   +0    1 -     Downtrend continues
+09:31 25473.55  25500  5  0   +5   low@09:31   +0    1 -     Uptrend continues
+09:36 25448.65  25450  0  0   +0   low@09:31   +5    2 -     Both sides below VWAP - premium decay (seller zone)
+09:41 25429.45  25450  0  5   -5   low@09:31   -5    3 -     Downtrend continues
+09:46 25399.35  25450  0  5   -5   low@09:46   +0    1 PUT   Downtrend continues
+10:16 25332.95  25350  0  5   -5   low@10:16   +0    1 PUT   Downtrend continues
+10:41  25333.8  25350  0  5   -5   low@10:26   +5    4 PUT   Bounce - NOT confirmed
+10:46 25327.95  25350  0  5   -5   low@10:26   +5    4 PUT   Bounce - NOT confirmed
+10:51 25324.05  25350  0  5   -5   low@10:26   +0    4 PUT   Downtrend continues
+11:11  25339.1  25350  0  5   -5   low@11:01   +5    3 PUT   Bounce - NOT confirmed
+11:16  25342.1  25400  0  5   -5   low@11:01   +5    4 PUT   Bounce - NOT confirmed
+11:26 25352.75  25400  2  3   -1   low@11:01   +5    4 -     REVERSAL UP - confirmed (since 11:26)
+11:46  25330.9  25400  0  4   -4   low@11:01   +1    4 -     REVERSAL UP - confirmed (since 11:26)
+12:01 25313.05  25350  0  5   -5   low@11:01   -5    4 PUT   Downtrend continues
+12:06  25331.5  25350  0  3   -3   low@11:01   +4    4 -     Bounce - NOT confirmed
+12:11 25328.25  25400  0  5   -5   low@11:01   +0    4 -     Downtrend continues
+12:16  25328.8  25400  0  5   -5   low@11:01   +0    4 PUT   Downtrend continues
+12:46  25322.2  25350  0  3   -3   low@11:01   +2    4 -     Bounce - NOT confirmed
+12:51 25302.15  25350  0  5   -5   low@11:01   -5    4 -     Downtrend continues
+13:16 25310.05  25350  0  5   -5   low@11:01   -3    4 -     Downtrend continues
+strikes at 13:16 (ltp / vwap / anchored vwap, ^ above vwap, vol5 vs avg):
+  25250 CE ITM2 189.1/200.05/194.85 v vol 0.5x | PE OTM2 73.05/71.46/74.6 ^ vol 0.6x
+  25300 CE ITM1 157.55/168.49/163.86 v vol 0.6x | PE OTM1 92.2/89.82/93.01 ^ vol 0.7x
+  25350 CE ATM  129.95/140.17/136.3 v vol 0.6x | PE ATM  114.35/109.34/114.09 ^ vol 0.6x
+  25400 CE OTM1 105.5/123.14/111.33 v vol 0.5x | PE ITM1 140.3/125.7/139.09 ^ vol 0.5x
+  25450 CE OTM2 85.0/105.72/89.96 v vol 0.6x | PE ITM2 169.45/143.41/168.42 ^ vol 0.7x
+reversal latch: {"dir": "up", "since": "11:26", "state": "failed", "wrong_runs": 2, "ended": "12:01"}
