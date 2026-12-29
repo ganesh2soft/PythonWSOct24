@@ -1,0 +1,6968 @@
+[
+  {
+    "timestamp": "2026-12-23T09:16:06.518708",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2617655.0,
+        "put_oi": 8076185.0,
+        "call_volume": 37895,
+        "put_volume": 1125410,
+        "call_ltp": 501.9,
+        "put_ltp": 27.1
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 238680.0,
+        "put_oi": 2871050.0,
+        "call_volume": 18720,
+        "put_volume": 747565,
+        "call_ltp": 412.45,
+        "put_ltp": 39.95
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 804895.0,
+        "put_oi": 3393780.0,
+        "call_volume": 98150,
+        "put_volume": 1113970,
+        "call_ltp": 333.65,
+        "put_ltp": 60.15
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2612220.0,
+        "put_oi": 4565730.0,
+        "call_volume": 437255,
+        "put_volume": 1763385,
+        "call_ltp": 260.4,
+        "put_ltp": 86.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 4996160.0,
+        "put_oi": 5875610.0,
+        "call_volume": 1657240,
+        "put_volume": 2984085,
+        "call_ltp": 195.65,
+        "put_ltp": 120.8
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 8624135.0,
+        "put_oi": 9827675.0,
+        "call_volume": 1871350,
+        "put_volume": 1571050,
+        "call_ltp": 139.5,
+        "put_ltp": 162.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 5903170.0,
+        "put_oi": 3778710.0,
+        "call_volume": 1267240,
+        "put_volume": 714415,
+        "call_ltp": 96.8,
+        "put_ltp": 221.35
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8533330.0,
+        "put_oi": 3534180.0,
+        "call_volume": 1105845,
+        "put_volume": 252135,
+        "call_ltp": 63.2,
+        "put_ltp": 286.05
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7018765.0,
+        "put_oi": 3807115.0,
+        "call_volume": 1110980,
+        "put_volume": 128895,
+        "call_ltp": 40.45,
+        "put_ltp": 360.25
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:21:06.251461",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2629355.0,
+        "put_oi": 8821945.0,
+        "call_volume": 131755,
+        "put_volume": 5623540,
+        "call_ltp": 496.3,
+        "put_ltp": 26.95
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 248950.0,
+        "put_oi": 3314480.0,
+        "call_volume": 82810,
+        "put_volume": 3149640,
+        "call_ltp": 408.35,
+        "put_ltp": 39.4
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 843310.0,
+        "put_oi": 4535830.0,
+        "call_volume": 453310,
+        "put_volume": 5408910,
+        "call_ltp": 329.0,
+        "put_ltp": 57.3
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2755155.0,
+        "put_oi": 6840340.0,
+        "call_volume": 1987635,
+        "put_volume": 9255350,
+        "call_ltp": 254.25,
+        "put_ltp": 82.7
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 6413875.0,
+        "put_oi": 9622340.0,
+        "call_volume": 9503195,
+        "put_volume": 15339155,
+        "call_ltp": 189.0,
+        "put_ltp": 117.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 9493770.0,
+        "put_oi": 10395710.0,
+        "call_volume": 9321130,
+        "put_volume": 7714590,
+        "call_ltp": 134.35,
+        "put_ltp": 162.7
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 6585085.0,
+        "put_oi": 3934710.0,
+        "call_volume": 6905145,
+        "put_volume": 2733250,
+        "call_ltp": 91.6,
+        "put_ltp": 218.25
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8880690.0,
+        "put_oi": 3399565.0,
+        "call_volume": 5329025,
+        "put_volume": 1018810,
+        "call_ltp": 58.55,
+        "put_ltp": 288.45
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7491640.0,
+        "put_oi": 3764215.0,
+        "call_volume": 5015270,
+        "put_volume": 600860,
+        "call_ltp": 35.85,
+        "put_ltp": 369.5
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:26:06.118727",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2647945.0,
+        "put_oi": 8799610.0,
+        "call_volume": 219375,
+        "put_volume": 7790965,
+        "call_ltp": 504.25,
+        "put_ltp": 24.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 252070.0,
+        "put_oi": 3345550.0,
+        "call_volume": 127920,
+        "put_volume": 4336865,
+        "call_ltp": 418.5,
+        "put_ltp": 36.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 822510.0,
+        "put_oi": 4890925.0,
+        "call_volume": 780130,
+        "put_volume": 7912840,
+        "call_ltp": 336.5,
+        "put_ltp": 54.1
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2870790.0,
+        "put_oi": 7034040.0,
+        "call_volume": 3148210,
+        "put_volume": 12694890,
+        "call_ltp": 259.9,
+        "put_ltp": 79.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7262840.0,
+        "put_oi": 10365875.0,
+        "call_volume": 15843620,
+        "put_volume": 22255675,
+        "call_ltp": 195.0,
+        "put_ltp": 114.3
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 10523695.0,
+        "put_oi": 10646480.0,
+        "call_volume": 15721875,
+        "put_volume": 11250785,
+        "call_ltp": 140.1,
+        "put_ltp": 157.95
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7077005.0,
+        "put_oi": 3905005.0,
+        "call_volume": 10862475,
+        "put_volume": 3777540,
+        "call_ltp": 95.95,
+        "put_ltp": 213.7
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8967985.0,
+        "put_oi": 3383770.0,
+        "call_volume": 7850245,
+        "put_volume": 1373385,
+        "call_ltp": 62.9,
+        "put_ltp": 281.15
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7613320.0,
+        "put_oi": 3703700.0,
+        "call_volume": 7500740,
+        "put_volume": 891865,
+        "call_ltp": 39.6,
+        "put_ltp": 357.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:31:06.682019",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2645670.0,
+        "put_oi": 8936995.0,
+        "call_volume": 274040,
+        "put_volume": 9069580,
+        "call_ltp": 498.65,
+        "put_ltp": 25.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 257920.0,
+        "put_oi": 3498365.0,
+        "call_volume": 169325,
+        "put_volume": 5294835,
+        "call_ltp": 412.0,
+        "put_ltp": 37.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 856765.0,
+        "put_oi": 5119270.0,
+        "call_volume": 938470,
+        "put_volume": 9507485,
+        "call_ltp": 328.95,
+        "put_ltp": 56.05
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2926560.0,
+        "put_oi": 7030400.0,
+        "call_volume": 3861975,
+        "put_volume": 15259790,
+        "call_ltp": 255.7,
+        "put_ltp": 81.65
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7852000.0,
+        "put_oi": 10856690.0,
+        "call_volume": 20078175,
+        "put_volume": 27960335,
+        "call_ltp": 190.25,
+        "put_ltp": 117.25
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 11562720.0,
+        "put_oi": 10749115.0,
+        "call_volume": 20488520,
+        "put_volume": 14335620,
+        "call_ltp": 136.1,
+        "put_ltp": 162.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7445555.0,
+        "put_oi": 3873415.0,
+        "call_volume": 13733005,
+        "put_volume": 4619875,
+        "call_ltp": 93.0,
+        "put_ltp": 220.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9154730.0,
+        "put_oi": 3387540.0,
+        "call_volume": 9803235,
+        "put_volume": 1556425,
+        "call_ltp": 60.3,
+        "put_ltp": 287.1
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7771140.0,
+        "put_oi": 3705975.0,
+        "call_volume": 9084465,
+        "put_volume": 988390,
+        "call_ltp": 38.2,
+        "put_ltp": 364.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:36:06.439582",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2649830.0,
+        "put_oi": 8995775.0,
+        "call_volume": 356655,
+        "put_volume": 11684400,
+        "call_ltp": 454.8,
+        "put_ltp": 33.25
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 268060.0,
+        "put_oi": 3586505.0,
+        "call_volume": 212875,
+        "put_volume": 7102030,
+        "call_ltp": 368.85,
+        "put_ltp": 48.9
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 892320.0,
+        "put_oi": 5131360.0,
+        "call_volume": 1189240,
+        "put_volume": 12823785,
+        "call_ltp": 292.1,
+        "put_ltp": 70.75
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2976090.0,
+        "put_oi": 7063550.0,
+        "call_volume": 4790565,
+        "put_volume": 20836985,
+        "call_ltp": 222.85,
+        "put_ltp": 101.35
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7836400.0,
+        "put_oi": 10929880.0,
+        "call_volume": 25088245,
+        "put_volume": 39759460,
+        "call_ltp": 163.45,
+        "put_ltp": 141.95
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 12146810.0,
+        "put_oi": 11044085.0,
+        "call_volume": 25349740,
+        "put_volume": 19456515,
+        "call_ltp": 114.4,
+        "put_ltp": 192.5
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7515495.0,
+        "put_oi": 3802955.0,
+        "call_volume": 16809325,
+        "put_volume": 5884710,
+        "call_ltp": 76.35,
+        "put_ltp": 254.55
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9554805.0,
+        "put_oi": 3403790.0,
+        "call_volume": 11925225,
+        "put_volume": 1891630,
+        "call_ltp": 48.85,
+        "put_ltp": 327.55
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7861035.0,
+        "put_oi": 3709810.0,
+        "call_volume": 10812035,
+        "put_volume": 1147510,
+        "call_ltp": 30.8,
+        "put_ltp": 408.9
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:41:06.646782",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2651845.0,
+        "put_oi": 9595620.0,
+        "call_volume": 420355,
+        "put_volume": 14962415,
+        "call_ltp": 472.8,
+        "put_ltp": 28.3
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 271050.0,
+        "put_oi": 3284645.0,
+        "call_volume": 267150,
+        "put_volume": 9054825,
+        "call_ltp": 385.0,
+        "put_ltp": 42.25
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 941330.0,
+        "put_oi": 4939415.0,
+        "call_volume": 1458535,
+        "put_volume": 15594995,
+        "call_ltp": 306.2,
+        "put_ltp": 62.45
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3098420.0,
+        "put_oi": 7357415.0,
+        "call_volume": 5816330,
+        "put_volume": 25773930,
+        "call_ltp": 234.4,
+        "put_ltp": 90.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8394295.0,
+        "put_oi": 11278150.0,
+        "call_volume": 29786185,
+        "put_volume": 49459995,
+        "call_ltp": 172.4,
+        "put_ltp": 129.25
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 12797460.0,
+        "put_oi": 11200995.0,
+        "call_volume": 29307785,
+        "put_volume": 23130055,
+        "call_ltp": 121.25,
+        "put_ltp": 177.95
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7843875.0,
+        "put_oi": 3729570.0,
+        "call_volume": 19273085,
+        "put_volume": 6866145,
+        "call_ltp": 81.55,
+        "put_ltp": 237.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9852895.0,
+        "put_oi": 3391245.0,
+        "call_volume": 13934180,
+        "put_volume": 2076230,
+        "call_ltp": 52.45,
+        "put_ltp": 308.85
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8006440.0,
+        "put_oi": 3711890.0,
+        "call_volume": 12410580,
+        "put_volume": 1252615,
+        "call_ltp": 32.8,
+        "put_ltp": 387.8
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:46:06.976490",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 276835.0,
+        "put_oi": 3366935.0,
+        "call_volume": 315185,
+        "put_volume": 10515505,
+        "call_ltp": 415.0,
+        "put_ltp": 35.05
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 953420.0,
+        "put_oi": 5146700.0,
+        "call_volume": 1750775,
+        "put_volume": 18096455,
+        "call_ltp": 332.55,
+        "put_ltp": 52.05
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3040180.0,
+        "put_oi": 7481435.0,
+        "call_volume": 7029360,
+        "put_volume": 30042870,
+        "call_ltp": 257.55,
+        "put_ltp": 76.65
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8235110.0,
+        "put_oi": 11671530.0,
+        "call_volume": 35962095,
+        "put_volume": 58250400,
+        "call_ltp": 191.4,
+        "put_ltp": 110.9
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 12889760.0,
+        "put_oi": 11461580.0,
+        "call_volume": 35004840,
+        "put_volume": 27043185,
+        "call_ltp": 136.5,
+        "put_ltp": 155.35
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7813780.0,
+        "put_oi": 3742505.0,
+        "call_volume": 22801480,
+        "put_volume": 7627360,
+        "call_ltp": 92.65,
+        "put_ltp": 211.1
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9978475.0,
+        "put_oi": 3405350.0,
+        "call_volume": 16233295,
+        "put_volume": 2295150,
+        "call_ltp": 59.4,
+        "put_ltp": 278.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8100235.0,
+        "put_oi": 3707275.0,
+        "call_volume": 14518985,
+        "put_volume": 1381575,
+        "call_ltp": 37.1,
+        "put_ltp": 356.65
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6801990.0,
+        "put_oi": 1465815.0,
+        "call_volume": 10476895,
+        "put_volume": 320060,
+        "call_ltp": 22.65,
+        "put_ltp": 441.7
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:51:06.352830",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 272285.0,
+        "put_oi": 3530605.0,
+        "call_volume": 357045,
+        "put_volume": 12345970,
+        "call_ltp": 439.35,
+        "put_ltp": 30.4
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 936585.0,
+        "put_oi": 5246995.0,
+        "call_volume": 2009280,
+        "put_volume": 20421310,
+        "call_ltp": 354.25,
+        "put_ltp": 45.7
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2980380.0,
+        "put_oi": 7497750.0,
+        "call_volume": 8270925,
+        "put_volume": 33805460,
+        "call_ltp": 275.9,
+        "put_ltp": 67.75
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8200790.0,
+        "put_oi": 11864450.0,
+        "call_volume": 42219970,
+        "put_volume": 65553865,
+        "call_ltp": 207.8,
+        "put_ltp": 98.4
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13262795.0,
+        "put_oi": 11854115.0,
+        "call_volume": 42712735,
+        "put_volume": 31515185,
+        "call_ltp": 148.3,
+        "put_ltp": 139.95
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7931495.0,
+        "put_oi": 3814850.0,
+        "call_volume": 27203800,
+        "put_volume": 8549970,
+        "call_ltp": 101.5,
+        "put_ltp": 192.9
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9905480.0,
+        "put_oi": 3411590.0,
+        "call_volume": 19924190,
+        "put_volume": 2520115,
+        "call_ltp": 65.65,
+        "put_ltp": 256.75
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8180185.0,
+        "put_oi": 3722745.0,
+        "call_volume": 17108585,
+        "put_volume": 1528020,
+        "call_ltp": 40.8,
+        "put_ltp": 331.85
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6877195.0,
+        "put_oi": 1467700.0,
+        "call_volume": 12133160,
+        "put_volume": 341965,
+        "call_ltp": 24.95,
+        "put_ltp": 414.95
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T09:56:06.648440",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2651975.0,
+        "put_oi": 9553395.0,
+        "call_volume": 644540,
+        "put_volume": 21815495,
+        "call_ltp": 482.0,
+        "put_ltp": 25.25
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 275470.0,
+        "put_oi": 3797105.0,
+        "call_volume": 389545,
+        "put_volume": 13375310,
+        "call_ltp": 394.1,
+        "put_ltp": 37.9
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 950885.0,
+        "put_oi": 5232760.0,
+        "call_volume": 2213120,
+        "put_volume": 22157980,
+        "call_ltp": 312.75,
+        "put_ltp": 56.9
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3057470.0,
+        "put_oi": 7679750.0,
+        "call_volume": 8976175,
+        "put_volume": 36623015,
+        "call_ltp": 239.0,
+        "put_ltp": 83.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8461765.0,
+        "put_oi": 11852230.0,
+        "call_volume": 45962865,
+        "put_volume": 71992050,
+        "call_ltp": 175.8,
+        "put_ltp": 120.4
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13437450.0,
+        "put_oi": 11832405.0,
+        "call_volume": 47336120,
+        "put_volume": 34867495,
+        "call_ltp": 123.0,
+        "put_ltp": 168.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8116875.0,
+        "put_oi": 3847415.0,
+        "call_volume": 29758105,
+        "put_volume": 9238255,
+        "call_ltp": 82.45,
+        "put_ltp": 227.05
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9950655.0,
+        "put_oi": 3421665.0,
+        "call_volume": 21777665,
+        "put_volume": 2701725,
+        "call_ltp": 52.3,
+        "put_ltp": 295.45
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8254675.0,
+        "put_oi": 3719170.0,
+        "call_volume": 18590195,
+        "put_volume": 1625520,
+        "call_ltp": 32.45,
+        "put_ltp": 375.45
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:01:06.810856",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2656590.0,
+        "put_oi": 9608385.0,
+        "call_volume": 679770,
+        "put_volume": 23237045,
+        "call_ltp": 475.95,
+        "put_ltp": 26.0
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 275600.0,
+        "put_oi": 3776175.0,
+        "call_volume": 409695,
+        "put_volume": 14262040,
+        "call_ltp": 389.85,
+        "put_ltp": 38.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 961285.0,
+        "put_oi": 5239845.0,
+        "call_volume": 2382770,
+        "put_volume": 23881910,
+        "call_ltp": 309.95,
+        "put_ltp": 58.35
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3071445.0,
+        "put_oi": 7617350.0,
+        "call_volume": 9447555,
+        "put_volume": 39224185,
+        "call_ltp": 236.7,
+        "put_ltp": 85.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8587800.0,
+        "put_oi": 12066340.0,
+        "call_volume": 48943895,
+        "put_volume": 77428390,
+        "call_ltp": 174.4,
+        "put_ltp": 122.75
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13524290.0,
+        "put_oi": 12042355.0,
+        "call_volume": 50158940,
+        "put_volume": 37796330,
+        "call_ltp": 122.2,
+        "put_ltp": 171.15
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8298875.0,
+        "put_oi": 3865745.0,
+        "call_volume": 31850455,
+        "put_volume": 9800050,
+        "call_ltp": 81.8,
+        "put_ltp": 230.45
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 10081435.0,
+        "put_oi": 3426800.0,
+        "call_volume": 23158525,
+        "put_volume": 2845765,
+        "call_ltp": 52.05,
+        "put_ltp": 300.5
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8351980.0,
+        "put_oi": 3716375.0,
+        "call_volume": 19644495,
+        "put_volume": 1698645,
+        "call_ltp": 32.2,
+        "put_ltp": 381.25
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:06:06.464402",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2663610.0,
+        "put_oi": 9574845.0,
+        "call_volume": 724360,
+        "put_volume": 24844235,
+        "call_ltp": 459.9,
+        "put_ltp": 27.85
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 278655.0,
+        "put_oi": 3799835.0,
+        "call_volume": 459810,
+        "put_volume": 15333045,
+        "call_ltp": 374.4,
+        "put_ltp": 41.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 995605.0,
+        "put_oi": 5277155.0,
+        "call_volume": 2532595,
+        "put_volume": 25478375,
+        "call_ltp": 294.6,
+        "put_ltp": 62.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3114735.0,
+        "put_oi": 7744555.0,
+        "call_volume": 10072205,
+        "put_volume": 42539055,
+        "call_ltp": 224.5,
+        "put_ltp": 92.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8592090.0,
+        "put_oi": 11966175.0,
+        "call_volume": 52048555,
+        "put_volume": 84305195,
+        "call_ltp": 163.6,
+        "put_ltp": 131.65
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13819390.0,
+        "put_oi": 12064650.0,
+        "call_volume": 53171495,
+        "put_volume": 40996865,
+        "call_ltp": 113.8,
+        "put_ltp": 181.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8361340.0,
+        "put_oi": 3823885.0,
+        "call_volume": 33655960,
+        "put_volume": 10445500,
+        "call_ltp": 75.9,
+        "put_ltp": 243.8
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 10327980.0,
+        "put_oi": 3424200.0,
+        "call_volume": 24906635,
+        "put_volume": 3003520,
+        "call_ltp": 48.3,
+        "put_ltp": 315.65
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8344765.0,
+        "put_oi": 3717545.0,
+        "call_volume": 21143980,
+        "put_volume": 1744795,
+        "call_ltp": 30.3,
+        "put_ltp": 396.8
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:11:06.754398",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2667835.0,
+        "put_oi": 9684410.0,
+        "call_volume": 777140,
+        "put_volume": 27161095,
+        "call_ltp": 432.15,
+        "put_ltp": 31.35
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 289510.0,
+        "put_oi": 3578705.0,
+        "call_volume": 503685,
+        "put_volume": 16977675,
+        "call_ltp": 349.8,
+        "put_ltp": 47.25
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1029080.0,
+        "put_oi": 5244395.0,
+        "call_volume": 2759640,
+        "put_volume": 27917695,
+        "call_ltp": 272.9,
+        "put_ltp": 70.35
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3138785.0,
+        "put_oi": 7615010.0,
+        "call_volume": 10816195,
+        "put_volume": 46870525,
+        "call_ltp": 205.1,
+        "put_ltp": 103.45
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8970910.0,
+        "put_oi": 11479195.0,
+        "call_volume": 55793530,
+        "put_volume": 92565005,
+        "call_ltp": 148.05,
+        "put_ltp": 145.45
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14127360.0,
+        "put_oi": 11805300.0,
+        "call_volume": 56361110,
+        "put_volume": 44797675,
+        "call_ltp": 102.2,
+        "put_ltp": 199.35
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8555300.0,
+        "put_oi": 3802175.0,
+        "call_volume": 35676810,
+        "put_volume": 11181300,
+        "call_ltp": 67.5,
+        "put_ltp": 264.25
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 10562110.0,
+        "put_oi": 3412240.0,
+        "call_volume": 26786500,
+        "put_volume": 3199430,
+        "call_ltp": 42.6,
+        "put_ltp": 340.05
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8431020.0,
+        "put_oi": 3714880.0,
+        "call_volume": 22624810,
+        "put_volume": 1843725,
+        "call_ltp": 26.95,
+        "put_ltp": 422.95
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:16:06.292956",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2679665.0,
+        "put_oi": 9681965.0,
+        "call_volume": 836160,
+        "put_volume": 29647020,
+        "call_ltp": 426.2,
+        "put_ltp": 32.85
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 304915.0,
+        "put_oi": 3491865.0,
+        "call_volume": 546455,
+        "put_volume": 18274815,
+        "call_ltp": 342.7,
+        "put_ltp": 49.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1085045.0,
+        "put_oi": 5165550.0,
+        "call_volume": 2970110,
+        "put_volume": 30170790,
+        "call_ltp": 266.8,
+        "put_ltp": 73.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3326180.0,
+        "put_oi": 7475585.0,
+        "call_volume": 11571755,
+        "put_volume": 50837800,
+        "call_ltp": 199.55,
+        "put_ltp": 106.7
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9193535.0,
+        "put_oi": 11293620.0,
+        "call_volume": 58808165,
+        "put_volume": 100444175,
+        "call_ltp": 143.3,
+        "put_ltp": 150.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14627795.0,
+        "put_oi": 12247625.0,
+        "call_volume": 58924515,
+        "put_volume": 47401315,
+        "call_ltp": 98.6,
+        "put_ltp": 205.4
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8722285.0,
+        "put_oi": 3797625.0,
+        "call_volume": 37282050,
+        "put_volume": 11802635,
+        "call_ltp": 64.9,
+        "put_ltp": 271.55
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 10470980.0,
+        "put_oi": 3409055.0,
+        "call_volume": 28736955,
+        "put_volume": 3352115,
+        "call_ltp": 41.3,
+        "put_ltp": 347.95
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8423870.0,
+        "put_oi": 3712215.0,
+        "call_volume": 23853245,
+        "put_volume": 1895465,
+        "call_ltp": 26.25,
+        "put_ltp": 432.5
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:21:07.129412",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2694420.0,
+        "put_oi": 9728895.0,
+        "call_volume": 876655,
+        "put_volume": 31257330,
+        "call_ltp": 430.0,
+        "put_ltp": 31.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 305695.0,
+        "put_oi": 3498105.0,
+        "call_volume": 574600,
+        "put_volume": 19249750,
+        "call_ltp": 345.2,
+        "put_ltp": 47.9
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1129895.0,
+        "put_oi": 5182580.0,
+        "call_volume": 3141320,
+        "put_volume": 31657015,
+        "call_ltp": 269.15,
+        "put_ltp": 71.55
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3451630.0,
+        "put_oi": 7610460.0,
+        "call_volume": 12365925,
+        "put_volume": 53474655,
+        "call_ltp": 202.0,
+        "put_ltp": 104.5
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9843080.0,
+        "put_oi": 11145615.0,
+        "call_volume": 62311405,
+        "put_volume": 105210235,
+        "call_ltp": 145.25,
+        "put_ltp": 147.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14923610.0,
+        "put_oi": 12065040.0,
+        "call_volume": 61016930,
+        "put_volume": 49034895,
+        "call_ltp": 99.9,
+        "put_ltp": 201.95
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8856380.0,
+        "put_oi": 3775135.0,
+        "call_volume": 38749945,
+        "put_volume": 12190815,
+        "call_ltp": 66.0,
+        "put_ltp": 268.3
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 10121345.0,
+        "put_oi": 3428295.0,
+        "call_volume": 30266665,
+        "put_volume": 3453060,
+        "call_ltp": 42.1,
+        "put_ltp": 342.3
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8460725.0,
+        "put_oi": 3712800.0,
+        "call_volume": 24661585,
+        "put_volume": 1946165,
+        "call_ltp": 26.65,
+        "put_ltp": 427.1
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:26:06.900649",
+    "quickdata": [
+      {
+        "strike_price": 24900.0,
+        "call_oi": 87360.0,
+        "put_oi": 2518815.0,
+        "call_volume": 41080,
+        "put_volume": 13010335,
+        "call_ltp": 483.95,
+        "put_ltp": 24.6
+      },
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2708655.0,
+        "put_oi": 9733470.0,
+        "call_volume": 963300,
+        "put_volume": 34974355,
+        "call_ltp": 396.6,
+        "put_ltp": 37.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 330265.0,
+        "put_oi": 3329235.0,
+        "call_volume": 652080,
+        "put_volume": 21249800,
+        "call_ltp": 316.45,
+        "put_ltp": 57.1
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1188850.0,
+        "put_oi": 5370300.0,
+        "call_volume": 3459430,
+        "put_volume": 35796215,
+        "call_ltp": 243.0,
+        "put_ltp": 85.0
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3801005.0,
+        "put_oi": 7588295.0,
+        "call_volume": 13691860,
+        "put_volume": 59692360,
+        "call_ltp": 180.85,
+        "put_ltp": 121.5
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9968010.0,
+        "put_oi": 10811320.0,
+        "call_volume": 66534325,
+        "put_volume": 115018280,
+        "call_ltp": 128.9,
+        "put_ltp": 170.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14981590.0,
+        "put_oi": 11653720.0,
+        "call_volume": 64120420,
+        "put_volume": 52379665,
+        "call_ltp": 88.05,
+        "put_ltp": 230.15
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9001785.0,
+        "put_oi": 3714750.0,
+        "call_volume": 40626625,
+        "put_volume": 12919205,
+        "call_ltp": 58.5,
+        "put_ltp": 298.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 10087220.0,
+        "put_oi": 3420690.0,
+        "call_volume": 31843435,
+        "put_volume": 3668145,
+        "call_ltp": 37.5,
+        "put_ltp": 377.4
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:31:06.727334",
+    "quickdata": [
+      {
+        "strike_price": 24900.0,
+        "call_oi": 89115.0,
+        "put_oi": 2468440.0,
+        "call_volume": 46085,
+        "put_volume": 14399970,
+        "call_ltp": 473.7,
+        "put_ltp": 24.4
+      },
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2737450.0,
+        "put_oi": 9755170.0,
+        "call_volume": 1102855,
+        "put_volume": 38463880,
+        "call_ltp": 390.05,
+        "put_ltp": 37.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 337870.0,
+        "put_oi": 3240120.0,
+        "call_volume": 795210,
+        "put_volume": 23326810,
+        "call_ltp": 309.5,
+        "put_ltp": 57.15
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1286285.0,
+        "put_oi": 5609760.0,
+        "call_volume": 3799900,
+        "put_volume": 40410305,
+        "call_ltp": 237.6,
+        "put_ltp": 84.75
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4581850.0,
+        "put_oi": 8059155.0,
+        "call_volume": 15655575,
+        "put_volume": 67033265,
+        "call_ltp": 175.5,
+        "put_ltp": 123.35
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10563930.0,
+        "put_oi": 10323755.0,
+        "call_volume": 69680520,
+        "put_volume": 121570085,
+        "call_ltp": 124.55,
+        "put_ltp": 171.5
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15428270.0,
+        "put_oi": 11189035.0,
+        "call_volume": 66838915,
+        "put_volume": 54696265,
+        "call_ltp": 84.95,
+        "put_ltp": 231.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9203155.0,
+        "put_oi": 3640975.0,
+        "call_volume": 42588065,
+        "put_volume": 13454740,
+        "call_ltp": 55.75,
+        "put_ltp": 304.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9947925.0,
+        "put_oi": 3423420.0,
+        "call_volume": 34067865,
+        "put_volume": 3797820,
+        "call_ltp": 35.9,
+        "put_ltp": 381.5
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:36:06.211951",
+    "quickdata": [
+      {
+        "strike_price": 24900.0,
+        "call_oi": 94120.0,
+        "put_oi": 2387645.0,
+        "call_volume": 57265,
+        "put_volume": 15223260,
+        "call_ltp": 484.65,
+        "put_ltp": 23.35
+      },
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2751230.0,
+        "put_oi": 9788850.0,
+        "call_volume": 1217645,
+        "put_volume": 40627015,
+        "call_ltp": 398.25,
+        "put_ltp": 36.0
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 333970.0,
+        "put_oi": 3269760.0,
+        "call_volume": 879775,
+        "put_volume": 24541790,
+        "call_ltp": 317.55,
+        "put_ltp": 54.55
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1305980.0,
+        "put_oi": 5723055.0,
+        "call_volume": 4082780,
+        "put_volume": 42471975,
+        "call_ltp": 243.95,
+        "put_ltp": 80.85
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4699045.0,
+        "put_oi": 8524685.0,
+        "call_volume": 17570735,
+        "put_volume": 71026995,
+        "call_ltp": 181.0,
+        "put_ltp": 117.35
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10665070.0,
+        "put_oi": 10115430.0,
+        "call_volume": 72514975,
+        "put_volume": 125040175,
+        "call_ltp": 128.15,
+        "put_ltp": 165.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15458495.0,
+        "put_oi": 11121565.0,
+        "call_volume": 69130815,
+        "put_volume": 55960060,
+        "call_ltp": 87.35,
+        "put_ltp": 224.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9322690.0,
+        "put_oi": 3646305.0,
+        "call_volume": 43877990,
+        "put_volume": 13711425,
+        "call_ltp": 57.45,
+        "put_ltp": 293.25
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9611615.0,
+        "put_oi": 3430700.0,
+        "call_volume": 35470175,
+        "put_volume": 3887455,
+        "call_ltp": 36.55,
+        "put_ltp": 372.9
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:41:07.168908",
+    "quickdata": [
+      {
+        "strike_price": 24900.0,
+        "call_oi": 105235.0,
+        "put_oi": 2384525.0,
+        "call_volume": 68120,
+        "put_volume": 15855580,
+        "call_ltp": 484.35,
+        "put_ltp": 23.35
+      },
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2745185.0,
+        "put_oi": 9849160.0,
+        "call_volume": 1295580,
+        "put_volume": 42234270,
+        "call_ltp": 398.1,
+        "put_ltp": 35.9
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 331500.0,
+        "put_oi": 3304405.0,
+        "call_volume": 933920,
+        "put_volume": 25643540,
+        "call_ltp": 317.55,
+        "put_ltp": 54.8
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1301755.0,
+        "put_oi": 5843435.0,
+        "call_volume": 4354480,
+        "put_volume": 44094570,
+        "call_ltp": 244.25,
+        "put_ltp": 81.25
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4616690.0,
+        "put_oi": 8872110.0,
+        "call_volume": 19045910,
+        "put_volume": 74585745,
+        "call_ltp": 180.85,
+        "put_ltp": 118.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10792470.0,
+        "put_oi": 10215660.0,
+        "call_volume": 75082085,
+        "put_volume": 127750155,
+        "call_ltp": 127.65,
+        "put_ltp": 166.3
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15478905.0,
+        "put_oi": 11190400.0,
+        "call_volume": 71222060,
+        "put_volume": 56899570,
+        "call_ltp": 87.3,
+        "put_ltp": 224.25
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9408945.0,
+        "put_oi": 3613285.0,
+        "call_volume": 44944640,
+        "put_volume": 13941005,
+        "call_ltp": 57.3,
+        "put_ltp": 294.25
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9359285.0,
+        "put_oi": 3432520.0,
+        "call_volume": 36661690,
+        "put_volume": 3969550,
+        "call_ltp": 36.4,
+        "put_ltp": 373.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:46:06.485317",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2748825.0,
+        "put_oi": 9858290.0,
+        "call_volume": 1356355,
+        "put_volume": 43592120,
+        "call_ltp": 405.5,
+        "put_ltp": 34.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 331955.0,
+        "put_oi": 3336710.0,
+        "call_volume": 977730,
+        "put_volume": 26573690,
+        "call_ltp": 324.55,
+        "put_ltp": 52.8
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1323140.0,
+        "put_oi": 5949060.0,
+        "call_volume": 4597905,
+        "put_volume": 45726265,
+        "call_ltp": 250.0,
+        "put_ltp": 78.75
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4748510.0,
+        "put_oi": 9131915.0,
+        "call_volume": 20232225,
+        "put_volume": 77838020,
+        "call_ltp": 185.5,
+        "put_ltp": 114.55
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10949380.0,
+        "put_oi": 10257585.0,
+        "call_volume": 77129780,
+        "put_volume": 130193635,
+        "call_ltp": 132.55,
+        "put_ltp": 160.95
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15570490.0,
+        "put_oi": 11229985.0,
+        "call_volume": 72867665,
+        "put_volume": 57767190,
+        "call_ltp": 90.05,
+        "put_ltp": 219.65
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9464715.0,
+        "put_oi": 3609450.0,
+        "call_volume": 45846905,
+        "put_volume": 14122420,
+        "call_ltp": 59.45,
+        "put_ltp": 288.55
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9334065.0,
+        "put_oi": 3425565.0,
+        "call_volume": 37442470,
+        "put_volume": 4049500,
+        "call_ltp": 37.85,
+        "put_ltp": 366.15
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8553415.0,
+        "put_oi": 3717805.0,
+        "call_volume": 30431050,
+        "put_volume": 2184455,
+        "call_ltp": 24.05,
+        "put_ltp": 449.5
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:51:05.783436",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2728675.0,
+        "put_oi": 9792350.0,
+        "call_volume": 1454635,
+        "put_volume": 45516575,
+        "call_ltp": 424.65,
+        "put_ltp": 30.9
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 334035.0,
+        "put_oi": 3256500.0,
+        "call_volume": 1060150,
+        "put_volume": 27719835,
+        "call_ltp": 340.75,
+        "put_ltp": 47.35
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1278550.0,
+        "put_oi": 5857930.0,
+        "call_volume": 4983550,
+        "put_volume": 47638630,
+        "call_ltp": 265.1,
+        "put_ltp": 71.25
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4469985.0,
+        "put_oi": 8730345.0,
+        "call_volume": 22425520,
+        "put_volume": 81632525,
+        "call_ltp": 198.65,
+        "put_ltp": 104.4
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10719930.0,
+        "put_oi": 10105355.0,
+        "call_volume": 81828110,
+        "put_volume": 133732625,
+        "call_ltp": 142.4,
+        "put_ltp": 148.3
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15725515.0,
+        "put_oi": 11274055.0,
+        "call_volume": 76321115,
+        "put_volume": 59001865,
+        "call_ltp": 97.9,
+        "put_ltp": 203.85
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9494810.0,
+        "put_oi": 3625765.0,
+        "call_volume": 47577790,
+        "put_volume": 14387295,
+        "call_ltp": 64.4,
+        "put_ltp": 270.4
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9287850.0,
+        "put_oi": 3422185.0,
+        "call_volume": 38953525,
+        "put_volume": 4149925,
+        "call_ltp": 41.05,
+        "put_ltp": 347.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8703695.0,
+        "put_oi": 3715400.0,
+        "call_volume": 31763875,
+        "put_volume": 2226835,
+        "call_ltp": 25.9,
+        "put_ltp": 430.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:56:05.952848",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2723800.0,
+        "put_oi": 9847665.0,
+        "call_volume": 1506700,
+        "put_volume": 46877415,
+        "call_ltp": 412.1,
+        "put_ltp": 32.9
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 333190.0,
+        "put_oi": 3324555.0,
+        "call_volume": 1110395,
+        "put_volume": 28552485,
+        "call_ltp": 330.55,
+        "put_ltp": 50.15
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1291420.0,
+        "put_oi": 6050265.0,
+        "call_volume": 5194930,
+        "put_volume": 49120110,
+        "call_ltp": 255.15,
+        "put_ltp": 75.35
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4460495.0,
+        "put_oi": 9098440.0,
+        "call_volume": 23673325,
+        "put_volume": 84400940,
+        "call_ltp": 190.05,
+        "put_ltp": 110.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10673455.0,
+        "put_oi": 10485215.0,
+        "call_volume": 85074405,
+        "put_volume": 136836440,
+        "call_ltp": 135.8,
+        "put_ltp": 155.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15779010.0,
+        "put_oi": 11461970.0,
+        "call_volume": 78636285,
+        "put_volume": 60063185,
+        "call_ltp": 92.7,
+        "put_ltp": 212.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9505535.0,
+        "put_oi": 3646955.0,
+        "call_volume": 48720620,
+        "put_volume": 14630330,
+        "call_ltp": 60.95,
+        "put_ltp": 280.8
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9336145.0,
+        "put_oi": 3420170.0,
+        "call_volume": 40020565,
+        "put_volume": 4247230,
+        "call_ltp": 38.9,
+        "put_ltp": 358.15
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8754200.0,
+        "put_oi": 3714035.0,
+        "call_volume": 32556485,
+        "put_volume": 2251925,
+        "call_ltp": 24.5,
+        "put_ltp": 442.65
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:01:06.465519",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2722565.0,
+        "put_oi": 9917540.0,
+        "call_volume": 1562470,
+        "put_volume": 48237345,
+        "call_ltp": 425.0,
+        "put_ltp": 30.55
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 331890.0,
+        "put_oi": 3363425.0,
+        "call_volume": 1157195,
+        "put_volume": 29370900,
+        "call_ltp": 341.0,
+        "put_ltp": 46.8
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1259115.0,
+        "put_oi": 6030310.0,
+        "call_volume": 5453890,
+        "put_volume": 50674910,
+        "call_ltp": 265.85,
+        "put_ltp": 70.45
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4503070.0,
+        "put_oi": 9039355.0,
+        "call_volume": 25030135,
+        "put_volume": 87433515,
+        "call_ltp": 198.45,
+        "put_ltp": 103.75
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10782070.0,
+        "put_oi": 10521160.0,
+        "call_volume": 88965890,
+        "put_volume": 140511475,
+        "call_ltp": 142.2,
+        "put_ltp": 146.8
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15882100.0,
+        "put_oi": 11578905.0,
+        "call_volume": 81396575,
+        "put_volume": 61297925,
+        "call_ltp": 97.85,
+        "put_ltp": 202.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9496500.0,
+        "put_oi": 3656770.0,
+        "call_volume": 50059620,
+        "put_volume": 14850095,
+        "call_ltp": 64.25,
+        "put_ltp": 269.3
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9402445.0,
+        "put_oi": 3418155.0,
+        "call_volume": 41229175,
+        "put_volume": 4329520,
+        "call_ltp": 40.7,
+        "put_ltp": 344.35
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8860280.0,
+        "put_oi": 3712800.0,
+        "call_volume": 33458750,
+        "put_volume": 2284815,
+        "call_ltp": 25.55,
+        "put_ltp": 429.9
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:06:06.875958",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2728090.0,
+        "put_oi": 9938275.0,
+        "call_volume": 1613040,
+        "put_volume": 49571275,
+        "call_ltp": 414.4,
+        "put_ltp": 32.05
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 329810.0,
+        "put_oi": 3400410.0,
+        "call_volume": 1201395,
+        "put_volume": 30295200,
+        "call_ltp": 332.45,
+        "put_ltp": 48.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1263730.0,
+        "put_oi": 6187610.0,
+        "call_volume": 5624060,
+        "put_volume": 52151970,
+        "call_ltp": 257.45,
+        "put_ltp": 73.65
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4570280.0,
+        "put_oi": 9255155.0,
+        "call_volume": 26077805,
+        "put_volume": 90284155,
+        "call_ltp": 191.3,
+        "put_ltp": 108.25
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10864555.0,
+        "put_oi": 10803975.0,
+        "call_volume": 91446550,
+        "put_volume": 144012180,
+        "call_ltp": 136.5,
+        "put_ltp": 153.3
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15850900.0,
+        "put_oi": 11673545.0,
+        "call_volume": 83317390,
+        "put_volume": 62430745,
+        "call_ltp": 93.15,
+        "put_ltp": 210.4
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9529390.0,
+        "put_oi": 3667820.0,
+        "call_volume": 51036115,
+        "put_volume": 15082405,
+        "call_ltp": 61.25,
+        "put_ltp": 278.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9400430.0,
+        "put_oi": 3422835.0,
+        "call_volume": 42069820,
+        "put_volume": 4412785,
+        "call_ltp": 39.0,
+        "put_ltp": 355.15
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8858005.0,
+        "put_oi": 3712670.0,
+        "call_volume": 34052395,
+        "put_volume": 2307175,
+        "call_ltp": 24.45,
+        "put_ltp": 441.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:11:06.707438",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2729195.0,
+        "put_oi": 9924690.0,
+        "call_volume": 1639170,
+        "put_volume": 50374740,
+        "call_ltp": 421.8,
+        "put_ltp": 30.7
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 334945.0,
+        "put_oi": 3420690.0,
+        "call_volume": 1227460,
+        "put_volume": 30910295,
+        "call_ltp": 336.4,
+        "put_ltp": 47.35
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1259440.0,
+        "put_oi": 6256705.0,
+        "call_volume": 5742555,
+        "put_volume": 53247935,
+        "call_ltp": 261.7,
+        "put_ltp": 71.2
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4580290.0,
+        "put_oi": 9295455.0,
+        "call_volume": 26697060,
+        "put_volume": 92288950,
+        "call_ltp": 195.55,
+        "put_ltp": 105.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10871315.0,
+        "put_oi": 10993840.0,
+        "call_volume": 93135510,
+        "put_volume": 146540030,
+        "call_ltp": 140.4,
+        "put_ltp": 148.75
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15837380.0,
+        "put_oi": 11675495.0,
+        "call_volume": 84590155,
+        "put_volume": 63202620,
+        "call_ltp": 96.25,
+        "put_ltp": 204.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9522565.0,
+        "put_oi": 3669380.0,
+        "call_volume": 51552670,
+        "put_volume": 15252120,
+        "call_ltp": 63.2,
+        "put_ltp": 271.65
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9437610.0,
+        "put_oi": 3429010.0,
+        "call_volume": 42688490,
+        "put_volume": 4458155,
+        "call_ltp": 40.15,
+        "put_ltp": 349.8
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8827910.0,
+        "put_oi": 3710200.0,
+        "call_volume": 34503820,
+        "put_volume": 2319330,
+        "call_ltp": 25.25,
+        "put_ltp": 435.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:16:06.206905",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2727440.0,
+        "put_oi": 9929045.0,
+        "call_volume": 1676870,
+        "put_volume": 51405900,
+        "call_ltp": 411.9,
+        "put_ltp": 32.6
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 334945.0,
+        "put_oi": 3411135.0,
+        "call_volume": 1266655,
+        "put_volume": 31551780,
+        "call_ltp": 328.75,
+        "put_ltp": 49.9
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1277380.0,
+        "put_oi": 6241430.0,
+        "call_volume": 5933850,
+        "put_volume": 54407145,
+        "call_ltp": 253.75,
+        "put_ltp": 74.75
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4550975.0,
+        "put_oi": 9339135.0,
+        "call_volume": 27510470,
+        "put_volume": 94308565,
+        "call_ltp": 188.5,
+        "put_ltp": 110.05
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10963225.0,
+        "put_oi": 10913500.0,
+        "call_volume": 95537650,
+        "put_volume": 149281405,
+        "call_ltp": 134.0,
+        "put_ltp": 155.75
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15926625.0,
+        "put_oi": 11648390.0,
+        "call_volume": 86245055,
+        "put_volume": 64053405,
+        "call_ltp": 91.1,
+        "put_ltp": 212.7
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9567675.0,
+        "put_oi": 3654625.0,
+        "call_volume": 52335205,
+        "put_volume": 15387970,
+        "call_ltp": 59.85,
+        "put_ltp": 281.4
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9494810.0,
+        "put_oi": 3424005.0,
+        "call_volume": 43478565,
+        "put_volume": 4520685,
+        "call_ltp": 37.85,
+        "put_ltp": 358.8
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8797425.0,
+        "put_oi": 3706105.0,
+        "call_volume": 35023365,
+        "put_volume": 2338700,
+        "call_ltp": 23.75,
+        "put_ltp": 442.8
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:21:06.370874",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2732900.0,
+        "put_oi": 9881075.0,
+        "call_volume": 1703390,
+        "put_volume": 52268060,
+        "call_ltp": 416.95,
+        "put_ltp": 30.85
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 333385.0,
+        "put_oi": 3406650.0,
+        "call_volume": 1294865,
+        "put_volume": 32032195,
+        "call_ltp": 336.65,
+        "put_ltp": 47.4
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1291550.0,
+        "put_oi": 6209580.0,
+        "call_volume": 6043570,
+        "put_volume": 55225430,
+        "call_ltp": 261.25,
+        "put_ltp": 71.45
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4588415.0,
+        "put_oi": 9336145.0,
+        "call_volume": 28169960,
+        "put_volume": 95921280,
+        "call_ltp": 194.85,
+        "put_ltp": 105.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11053900.0,
+        "put_oi": 10873070.0,
+        "call_volume": 97387615,
+        "put_volume": 151507590,
+        "call_ltp": 139.4,
+        "put_ltp": 149.25
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15994485.0,
+        "put_oi": 11629670.0,
+        "call_volume": 87481940,
+        "put_volume": 64699570,
+        "call_ltp": 95.2,
+        "put_ltp": 204.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9583210.0,
+        "put_oi": 3656575.0,
+        "call_volume": 52903110,
+        "put_volume": 15518490,
+        "call_ltp": 62.3,
+        "put_ltp": 271.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9554350.0,
+        "put_oi": 3425695.0,
+        "call_volume": 43987125,
+        "put_volume": 4565665,
+        "call_ltp": 39.3,
+        "put_ltp": 349.15
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8935550.0,
+        "put_oi": 3704155.0,
+        "call_volume": 35586720,
+        "put_volume": 2351960,
+        "call_ltp": 24.6,
+        "put_ltp": 435.2
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:26:06.849793",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2730495.0,
+        "put_oi": 9868010.0,
+        "call_volume": 1723540,
+        "put_volume": 53015950,
+        "call_ltp": 421.65,
+        "put_ltp": 30.6
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 343005.0,
+        "put_oi": 3426150.0,
+        "call_volume": 1336920,
+        "put_volume": 32597500,
+        "call_ltp": 337.5,
+        "put_ltp": 46.95
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1274325.0,
+        "put_oi": 6210815.0,
+        "call_volume": 6153680,
+        "put_volume": 56235075,
+        "call_ltp": 262.5,
+        "put_ltp": 70.55
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4589195.0,
+        "put_oi": 9297145.0,
+        "call_volume": 28801370,
+        "put_volume": 97534970,
+        "call_ltp": 195.8,
+        "put_ltp": 104.15
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11028810.0,
+        "put_oi": 10841545.0,
+        "call_volume": 99194030,
+        "put_volume": 153578750,
+        "call_ltp": 139.9,
+        "put_ltp": 148.3
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15952690.0,
+        "put_oi": 11676015.0,
+        "call_volume": 88757630,
+        "put_volume": 65345930,
+        "call_ltp": 95.9,
+        "put_ltp": 203.8
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9596860.0,
+        "put_oi": 3654170.0,
+        "call_volume": 53578720,
+        "put_volume": 15615210,
+        "call_ltp": 62.7,
+        "put_ltp": 271.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9562280.0,
+        "put_oi": 3427970.0,
+        "call_volume": 44559385,
+        "put_volume": 4618055,
+        "call_ltp": 39.55,
+        "put_ltp": 347.55
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8983195.0,
+        "put_oi": 3703830.0,
+        "call_volume": 36098725,
+        "put_volume": 2364115,
+        "call_ltp": 24.6,
+        "put_ltp": 433.6
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:31:06.245194",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2728090.0,
+        "put_oi": 9884390.0,
+        "call_volume": 1756755,
+        "put_volume": 53844180,
+        "call_ltp": 408.75,
+        "put_ltp": 33.25
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 348530.0,
+        "put_oi": 3440905.0,
+        "call_volume": 1371955,
+        "put_volume": 33220915,
+        "call_ltp": 325.1,
+        "put_ltp": 50.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1276145.0,
+        "put_oi": 6167005.0,
+        "call_volume": 6315985,
+        "put_volume": 57279430,
+        "call_ltp": 250.25,
+        "put_ltp": 76.05
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4579250.0,
+        "put_oi": 9301760.0,
+        "call_volume": 29549260,
+        "put_volume": 99653710,
+        "call_ltp": 185.9,
+        "put_ltp": 111.5
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10971480.0,
+        "put_oi": 10829260.0,
+        "call_volume": 101268050,
+        "put_volume": 156285220,
+        "call_ltp": 132.15,
+        "put_ltp": 157.65
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15985515.0,
+        "put_oi": 11716120.0,
+        "call_volume": 90266735,
+        "put_volume": 66250340,
+        "call_ltp": 89.95,
+        "put_ltp": 216.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9687405.0,
+        "put_oi": 3658395.0,
+        "call_volume": 54399540,
+        "put_volume": 15812875,
+        "call_ltp": 58.85,
+        "put_ltp": 283.45
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9546745.0,
+        "put_oi": 3427775.0,
+        "call_volume": 45211075,
+        "put_volume": 4666480,
+        "call_ltp": 37.2,
+        "put_ltp": 362.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9008155.0,
+        "put_oi": 3701815.0,
+        "call_volume": 36721945,
+        "put_volume": 2380885,
+        "call_ltp": 23.35,
+        "put_ltp": 446.4
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:36:06.637725",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2733225.0,
+        "put_oi": 9957620.0,
+        "call_volume": 1786525,
+        "put_volume": 55000010,
+        "call_ltp": 432.2,
+        "put_ltp": 28.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 348400.0,
+        "put_oi": 3470480.0,
+        "call_volume": 1418170,
+        "put_volume": 34007415,
+        "call_ltp": 347.65,
+        "put_ltp": 44.2
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1270165.0,
+        "put_oi": 6265415.0,
+        "call_volume": 6465420,
+        "put_volume": 58469450,
+        "call_ltp": 269.95,
+        "put_ltp": 66.8
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4690270.0,
+        "put_oi": 9663745.0,
+        "call_volume": 30653610,
+        "put_volume": 102113570,
+        "call_ltp": 202.35,
+        "put_ltp": 99.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11046880.0,
+        "put_oi": 10832965.0,
+        "call_volume": 103413050,
+        "put_volume": 158954510,
+        "call_ltp": 145.1,
+        "put_ltp": 141.5
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 16068000.0,
+        "put_oi": 11678940.0,
+        "call_volume": 91890305,
+        "put_volume": 67069340,
+        "call_ltp": 99.25,
+        "put_ltp": 196.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9606480.0,
+        "put_oi": 3655470.0,
+        "call_volume": 55221335,
+        "put_volume": 15942550,
+        "call_ltp": 65.3,
+        "put_ltp": 261.4
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9536475.0,
+        "put_oi": 3425890.0,
+        "call_volume": 45834360,
+        "put_volume": 4719130,
+        "call_ltp": 41.3,
+        "put_ltp": 337.05
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9062885.0,
+        "put_oi": 3712280.0,
+        "call_volume": 37325210,
+        "put_volume": 2408380,
+        "call_ltp": 25.45,
+        "put_ltp": 421.75
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:41:05.995681",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2742715.0,
+        "put_oi": 9973115.0,
+        "call_volume": 1846390,
+        "put_volume": 56508920,
+        "call_ltp": 411.6,
+        "put_ltp": 31.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 347555.0,
+        "put_oi": 3444350.0,
+        "call_volume": 1468025,
+        "put_volume": 34876985,
+        "call_ltp": 329.8,
+        "put_ltp": 48.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1270685.0,
+        "put_oi": 6163365.0,
+        "call_volume": 6705660,
+        "put_volume": 60198450,
+        "call_ltp": 254.6,
+        "put_ltp": 73.4
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4648540.0,
+        "put_oi": 9521200.0,
+        "call_volume": 32101615,
+        "put_volume": 105283750,
+        "call_ltp": 188.7,
+        "put_ltp": 108.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10934365.0,
+        "put_oi": 10902060.0,
+        "call_volume": 107717610,
+        "put_volume": 163660380,
+        "call_ltp": 134.7,
+        "put_ltp": 153.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15981550.0,
+        "put_oi": 11631035.0,
+        "call_volume": 94432650,
+        "put_volume": 68243825,
+        "call_ltp": 91.35,
+        "put_ltp": 210.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9589580.0,
+        "put_oi": 3631615.0,
+        "call_volume": 56676035,
+        "put_volume": 16205995,
+        "call_ltp": 59.95,
+        "put_ltp": 278.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9542715.0,
+        "put_oi": 3422055.0,
+        "call_volume": 46835555,
+        "put_volume": 4801615,
+        "call_ltp": 37.75,
+        "put_ltp": 356.3
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9059830.0,
+        "put_oi": 3711045.0,
+        "call_volume": 38235925,
+        "put_volume": 2431455,
+        "call_ltp": 23.45,
+        "put_ltp": 442.15
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:46:06.019106",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2734525.0,
+        "put_oi": 10007605.0,
+        "call_volume": 1917175,
+        "put_volume": 58502730,
+        "call_ltp": 437.7,
+        "put_ltp": 28.15
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 336830.0,
+        "put_oi": 3498300.0,
+        "call_volume": 1543165,
+        "put_volume": 36170095,
+        "call_ltp": 353.2,
+        "put_ltp": 43.1
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1253460.0,
+        "put_oi": 6124495.0,
+        "call_volume": 7017400,
+        "put_volume": 61814220,
+        "call_ltp": 275.8,
+        "put_ltp": 64.85
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4632615.0,
+        "put_oi": 9551425.0,
+        "call_volume": 34053890,
+        "put_volume": 108459065,
+        "call_ltp": 207.25,
+        "put_ltp": 96.6
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11050195.0,
+        "put_oi": 10912655.0,
+        "call_volume": 112955505,
+        "put_volume": 168093055,
+        "call_ltp": 148.55,
+        "put_ltp": 138.05
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15944240.0,
+        "put_oi": 11618165.0,
+        "call_volume": 97928350,
+        "put_volume": 69524390,
+        "call_ltp": 102.1,
+        "put_ltp": 191.15
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9508655.0,
+        "put_oi": 3655600.0,
+        "call_volume": 58611280,
+        "put_volume": 16499080,
+        "call_ltp": 67.0,
+        "put_ltp": 256.25
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9497670.0,
+        "put_oi": 3426280.0,
+        "call_volume": 48335495,
+        "put_volume": 4892680,
+        "call_ltp": 42.0,
+        "put_ltp": 329.95
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9097465.0,
+        "put_oi": 3713645.0,
+        "call_volume": 39323700,
+        "put_volume": 2481115,
+        "call_ltp": 25.95,
+        "put_ltp": 414.4
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:51:06.633915",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2739725.0,
+        "put_oi": 9788980.0,
+        "call_volume": 1958255,
+        "put_volume": 59577895,
+        "call_ltp": 422.7,
+        "put_ltp": 29.65
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 334620.0,
+        "put_oi": 3419195.0,
+        "call_volume": 1587625,
+        "put_volume": 37120200,
+        "call_ltp": 338.55,
+        "put_ltp": 45.8
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1288625.0,
+        "put_oi": 6112340.0,
+        "call_volume": 7249580,
+        "put_volume": 63007750,
+        "call_ltp": 262.9,
+        "put_ltp": 69.2
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4775225.0,
+        "put_oi": 9624030.0,
+        "call_volume": 35271080,
+        "put_volume": 110781905,
+        "call_ltp": 195.9,
+        "put_ltp": 102.25
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11199890.0,
+        "put_oi": 10894715.0,
+        "call_volume": 115937185,
+        "put_volume": 171633020,
+        "call_ltp": 139.7,
+        "put_ltp": 146.05
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15928250.0,
+        "put_oi": 11641955.0,
+        "call_volume": 100004450,
+        "put_volume": 70500365,
+        "call_ltp": 95.45,
+        "put_ltp": 201.85
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9643010.0,
+        "put_oi": 3644550.0,
+        "call_volume": 59821840,
+        "put_volume": 16686865,
+        "call_ltp": 62.5,
+        "put_ltp": 269.4
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9509825.0,
+        "put_oi": 3429075.0,
+        "call_volume": 49147345,
+        "put_volume": 4962945,
+        "call_ltp": 39.15,
+        "put_ltp": 345.6
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9110855.0,
+        "put_oi": 3703700.0,
+        "call_volume": 39973180,
+        "put_volume": 2519075,
+        "call_ltp": 24.4,
+        "put_ltp": 429.45
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T11:56:06.042176",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2739205.0,
+        "put_oi": 9807360.0,
+        "call_volume": 1983670,
+        "put_volume": 60257990,
+        "call_ltp": 424.85,
+        "put_ltp": 29.05
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 337350.0,
+        "put_oi": 3450525.0,
+        "call_volume": 1605370,
+        "put_volume": 37437985,
+        "call_ltp": 343.6,
+        "put_ltp": 44.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1281280.0,
+        "put_oi": 6149195.0,
+        "call_volume": 7382245,
+        "put_volume": 63678485,
+        "call_ltp": 266.55,
+        "put_ltp": 67.7
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4802525.0,
+        "put_oi": 9762285.0,
+        "call_volume": 35772620,
+        "put_volume": 112081450,
+        "call_ltp": 199.3,
+        "put_ltp": 100.55
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11225890.0,
+        "put_oi": 10941580.0,
+        "call_volume": 117755365,
+        "put_volume": 173027075,
+        "call_ltp": 142.45,
+        "put_ltp": 143.95
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15930265.0,
+        "put_oi": 11694930.0,
+        "call_volume": 101295285,
+        "put_volume": 70947435,
+        "call_ltp": 97.75,
+        "put_ltp": 198.85
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9675315.0,
+        "put_oi": 3648450.0,
+        "call_volume": 60535540,
+        "put_volume": 16769285,
+        "call_ltp": 63.9,
+        "put_ltp": 264.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9524125.0,
+        "put_oi": 3429075.0,
+        "call_volume": 49575500,
+        "put_volume": 5000255,
+        "call_ltp": 40.3,
+        "put_ltp": 342.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9149595.0,
+        "put_oi": 3703245.0,
+        "call_volume": 40360320,
+        "put_volume": 2526290,
+        "call_ltp": 25.0,
+        "put_ltp": 427.4
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:01:06.719930",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2732055.0,
+        "put_oi": 9932290.0,
+        "call_volume": 2010320,
+        "put_volume": 61291230,
+        "call_ltp": 428.3,
+        "put_ltp": 28.35
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 330915.0,
+        "put_oi": 3449745.0,
+        "call_volume": 1637155,
+        "put_volume": 37925680,
+        "call_ltp": 344.45,
+        "put_ltp": 43.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1244360.0,
+        "put_oi": 6149520.0,
+        "call_volume": 7540000,
+        "put_volume": 64538045,
+        "call_ltp": 266.9,
+        "put_ltp": 66.5
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4856150.0,
+        "put_oi": 9876295.0,
+        "call_volume": 36698350,
+        "put_volume": 113668685,
+        "call_ltp": 198.7,
+        "put_ltp": 98.55
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11145940.0,
+        "put_oi": 11043760.0,
+        "call_volume": 120489200,
+        "put_volume": 175192875,
+        "call_ltp": 141.7,
+        "put_ltp": 141.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15939300.0,
+        "put_oi": 11715925.0,
+        "call_volume": 103195820,
+        "put_volume": 71691425,
+        "call_ltp": 97.0,
+        "put_ltp": 196.7
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9640475.0,
+        "put_oi": 3648190.0,
+        "call_volume": 61701185,
+        "put_volume": 16909035,
+        "call_ltp": 63.45,
+        "put_ltp": 263.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9519250.0,
+        "put_oi": 3428750.0,
+        "call_volume": 50393980,
+        "put_volume": 5064605,
+        "call_ltp": 39.75,
+        "put_ltp": 339.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9143745.0,
+        "put_oi": 3702270.0,
+        "call_volume": 40886300,
+        "put_volume": 2557555,
+        "call_ltp": 24.7,
+        "put_ltp": 424.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:06:06.717070",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2725880.0,
+        "put_oi": 9943665.0,
+        "call_volume": 2029560,
+        "put_volume": 62082020,
+        "call_ltp": 416.85,
+        "put_ltp": 30.25
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 332475.0,
+        "put_oi": 3483480.0,
+        "call_volume": 1656395,
+        "put_volume": 38375480,
+        "call_ltp": 332.0,
+        "put_ltp": 46.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1259180.0,
+        "put_oi": 6145555.0,
+        "call_volume": 7670910,
+        "put_volume": 65326690,
+        "call_ltp": 256.95,
+        "put_ltp": 70.2
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4833660.0,
+        "put_oi": 9847110.0,
+        "call_volume": 37442015,
+        "put_volume": 115107850,
+        "call_ltp": 191.2,
+        "put_ltp": 104.35
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11317345.0,
+        "put_oi": 11116950.0,
+        "call_volume": 122534685,
+        "put_volume": 177408465,
+        "call_ltp": 135.15,
+        "put_ltp": 149.05
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 16039855.0,
+        "put_oi": 11723530.0,
+        "call_volume": 104762970,
+        "put_volume": 72390370,
+        "call_ltp": 91.85,
+        "put_ltp": 205.3
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9697610.0,
+        "put_oi": 3653780.0,
+        "call_volume": 62523240,
+        "put_volume": 17037410,
+        "call_ltp": 59.75,
+        "put_ltp": 273.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9531990.0,
+        "put_oi": 3430180.0,
+        "call_volume": 51121460,
+        "put_volume": 5111015,
+        "call_ltp": 37.6,
+        "put_ltp": 350.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9109490.0,
+        "put_oi": 3700840.0,
+        "call_volume": 41514005,
+        "put_volume": 2570425,
+        "call_ltp": 23.2,
+        "put_ltp": 435.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:11:06.453765",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2738490.0,
+        "put_oi": 9954625.0,
+        "call_volume": 2084615,
+        "put_volume": 63348155,
+        "call_ltp": 406.25,
+        "put_ltp": 32.0
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 339495.0,
+        "put_oi": 3554070.0,
+        "call_volume": 1700465,
+        "put_volume": 39229125,
+        "call_ltp": 324.55,
+        "put_ltp": 48.95
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1279265.0,
+        "put_oi": 6216860.0,
+        "call_volume": 7878260,
+        "put_volume": 66860105,
+        "call_ltp": 249.4,
+        "put_ltp": 74.1
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4820400.0,
+        "put_oi": 9820915.0,
+        "call_volume": 38584325,
+        "put_volume": 117697255,
+        "call_ltp": 184.4,
+        "put_ltp": 109.15
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11379290.0,
+        "put_oi": 11113830.0,
+        "call_volume": 125174920,
+        "put_volume": 181133420,
+        "call_ltp": 130.7,
+        "put_ltp": 154.55
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 16036410.0,
+        "put_oi": 11752000.0,
+        "call_volume": 106802995,
+        "put_volume": 73623875,
+        "call_ltp": 88.45,
+        "put_ltp": 212.95
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9737390.0,
+        "put_oi": 3658525.0,
+        "call_volume": 63682840,
+        "put_volume": 17235465,
+        "call_ltp": 57.5,
+        "put_ltp": 282.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9601670.0,
+        "put_oi": 3414190.0,
+        "call_volume": 52108875,
+        "put_volume": 5191680,
+        "call_ltp": 36.05,
+        "put_ltp": 360.35
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9084140.0,
+        "put_oi": 3699735.0,
+        "call_volume": 42243695,
+        "put_volume": 2598700,
+        "call_ltp": 22.4,
+        "put_ltp": 447.05
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:16:06.790562",
+    "quickdata": [
+      {
+        "strike_price": 24900.0,
+        "call_oi": 113815.0,
+        "put_oi": 2714790.0,
+        "call_volume": 118885,
+        "put_volume": 24337495,
+        "call_ltp": 490.6,
+        "put_ltp": 20.95
+      },
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2746225.0,
+        "put_oi": 9923100.0,
+        "call_volume": 2122770,
+        "put_volume": 64196860,
+        "call_ltp": 400.0,
+        "put_ltp": 32.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 343720.0,
+        "put_oi": 3521960.0,
+        "call_volume": 1740115,
+        "put_volume": 39874965,
+        "call_ltp": 317.55,
+        "put_ltp": 50.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1294930.0,
+        "put_oi": 6273345.0,
+        "call_volume": 8037640,
+        "put_volume": 68232710,
+        "call_ltp": 243.0,
+        "put_ltp": 76.45
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4964115.0,
+        "put_oi": 9912370.0,
+        "call_volume": 39446225,
+        "put_volume": 119688530,
+        "call_ltp": 178.7,
+        "put_ltp": 112.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11597560.0,
+        "put_oi": 11043240.0,
+        "call_volume": 127295415,
+        "put_volume": 184042885,
+        "call_ltp": 126.2,
+        "put_ltp": 159.2
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 16258645.0,
+        "put_oi": 11740365.0,
+        "call_volume": 108400045,
+        "put_volume": 74518990,
+        "call_ltp": 85.1,
+        "put_ltp": 218.4
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9734985.0,
+        "put_oi": 3668925.0,
+        "call_volume": 64399140,
+        "put_volume": 17399525,
+        "call_ltp": 55.35,
+        "put_ltp": 286.75
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9554545.0,
+        "put_oi": 3414645.0,
+        "call_volume": 52707005,
+        "put_volume": 5254600,
+        "call_ltp": 34.7,
+        "put_ltp": 366.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:21:06.362051",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2744015.0,
+        "put_oi": 9951375.0,
+        "call_volume": 2179125,
+        "put_volume": 65366210,
+        "call_ltp": 430.1,
+        "put_ltp": 27.55
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 342875.0,
+        "put_oi": 3510325.0,
+        "call_volume": 1779310,
+        "put_volume": 40529060,
+        "call_ltp": 347.6,
+        "put_ltp": 42.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1271855.0,
+        "put_oi": 6298500.0,
+        "call_volume": 8249410,
+        "put_volume": 69486430,
+        "call_ltp": 267.75,
+        "put_ltp": 65.0
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4965740.0,
+        "put_oi": 9922900.0,
+        "call_volume": 40463995,
+        "put_volume": 121539470,
+        "call_ltp": 200.65,
+        "put_ltp": 96.35
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 11838775.0,
+        "put_oi": 11076130.0,
+        "call_volume": 130208065,
+        "put_volume": 186663685,
+        "call_ltp": 142.75,
+        "put_ltp": 139.05
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 16346070.0,
+        "put_oi": 11705655.0,
+        "call_volume": 110148480,
+        "put_volume": 75321740,
+        "call_ltp": 97.3,
+        "put_ltp": 194.5
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9715485.0,
+        "put_oi": 3649555.0,
+        "call_volume": 65282100,
+        "put_volume": 17560270,
+        "call_ltp": 63.3,
+        "put_ltp": 259.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9516715.0,
+        "put_oi": 3412305.0,
+        "call_volume": 53698255,
+        "put_volume": 5311605,
+        "call_ltp": 39.9,
+        "put_ltp": 336.1
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9078810.0,
+        "put_oi": 3701620.0,
+        "call_volume": 43195490,
+        "put_volume": 2653755,
+        "call_ltp": 24.7,
+        "put_ltp": 420.25
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:26:06.781467",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2716260.0,
+        "put_oi": 10164670.0,
+        "call_volume": 2290990,
+        "put_volume": 67892435,
+        "call_ltp": 460.0,
+        "put_ltp": 24.4
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 327925.0,
+        "put_oi": 3527160.0,
+        "call_volume": 1874990,
+        "put_volume": 42362515,
+        "call_ltp": 373.2,
+        "put_ltp": 37.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1177605.0,
+        "put_oi": 6397950.0,
+        "call_volume": 8766550,
+        "put_volume": 71630715,
+        "call_ltp": 294.1,
+        "put_ltp": 57.05
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4606420.0,
+        "put_oi": 9954555.0,
+        "call_volume": 43094870,
+        "put_volume": 126176635,
+        "call_ltp": 222.3,
+        "put_ltp": 85.4
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10629970.0,
+        "put_oi": 11113570.0,
+        "call_volume": 138355360,
+        "put_volume": 192320700,
+        "call_ltp": 160.85,
+        "put_ltp": 123.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15389010.0,
+        "put_oi": 11732045.0,
+        "call_volume": 115757525,
+        "put_volume": 77274405,
+        "call_ltp": 111.25,
+        "put_ltp": 173.75
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9339265.0,
+        "put_oi": 3673800.0,
+        "call_volume": 68447210,
+        "put_volume": 17984265,
+        "call_ltp": 73.4,
+        "put_ltp": 235.75
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9075365.0,
+        "put_oi": 3411850.0,
+        "call_volume": 56113525,
+        "put_volume": 5430100,
+        "call_ltp": 46.3,
+        "put_ltp": 310.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9128340.0,
+        "put_oi": 3701295.0,
+        "call_volume": 45477445,
+        "put_volume": 2736825,
+        "call_ltp": 28.0,
+        "put_ltp": 392.1
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:31:06.729742",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2713920.0,
+        "put_oi": 10170260.0,
+        "call_volume": 2346695,
+        "put_volume": 69126720,
+        "call_ltp": 473.65,
+        "put_ltp": 22.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 327990.0,
+        "put_oi": 4000880.0,
+        "call_volume": 1923090,
+        "put_volume": 43228835,
+        "call_ltp": 385.3,
+        "put_ltp": 34.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1205685.0,
+        "put_oi": 6423300.0,
+        "call_volume": 9030580,
+        "put_volume": 72819305,
+        "call_ltp": 304.4,
+        "put_ltp": 52.65
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4630600.0,
+        "put_oi": 10280985.0,
+        "call_volume": 44290870,
+        "put_volume": 128549525,
+        "call_ltp": 230.7,
+        "put_ltp": 79.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10704330.0,
+        "put_oi": 11448125.0,
+        "call_volume": 142885145,
+        "put_volume": 195430430,
+        "call_ltp": 167.3,
+        "put_ltp": 116.25
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15403440.0,
+        "put_oi": 11845340.0,
+        "call_volume": 118922310,
+        "put_volume": 78281840,
+        "call_ltp": 116.0,
+        "put_ltp": 165.25
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9480965.0,
+        "put_oi": 3695770.0,
+        "call_volume": 70493410,
+        "put_volume": 18194475,
+        "call_ltp": 76.75,
+        "put_ltp": 224.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9172735.0,
+        "put_oi": 3415360.0,
+        "call_volume": 57628025,
+        "put_volume": 5500560,
+        "call_ltp": 48.15,
+        "put_ltp": 296.5
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9298965.0,
+        "put_oi": 3694210.0,
+        "call_volume": 46829250,
+        "put_volume": 2783560,
+        "call_ltp": 29.45,
+        "put_ltp": 377.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:36:06.741342",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2693640.0,
+        "put_oi": 10092165.0,
+        "call_volume": 2406755,
+        "put_volume": 70268900,
+        "call_ltp": 471.9,
+        "put_ltp": 22.3
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 323635.0,
+        "put_oi": 4047030.0,
+        "call_volume": 1970865,
+        "put_volume": 43983940,
+        "call_ltp": 384.9,
+        "put_ltp": 34.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1179425.0,
+        "put_oi": 6471725.0,
+        "call_volume": 9269390,
+        "put_volume": 73935355,
+        "call_ltp": 302.65,
+        "put_ltp": 52.7
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4547140.0,
+        "put_oi": 10646675.0,
+        "call_volume": 45353750,
+        "put_volume": 130573625,
+        "call_ltp": 229.35,
+        "put_ltp": 79.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10651355.0,
+        "put_oi": 11743160.0,
+        "call_volume": 147518085,
+        "put_volume": 198217370,
+        "call_ltp": 166.95,
+        "put_ltp": 116.55
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15360605.0,
+        "put_oi": 11899160.0,
+        "call_volume": 122197400,
+        "put_volume": 79263275,
+        "call_ltp": 115.2,
+        "put_ltp": 165.4
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9499685.0,
+        "put_oi": 3722355.0,
+        "call_volume": 72292740,
+        "put_volume": 18443880,
+        "call_ltp": 76.4,
+        "put_ltp": 226.1
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9183720.0,
+        "put_oi": 3412240.0,
+        "call_volume": 59346235,
+        "put_volume": 5590520,
+        "call_ltp": 47.8,
+        "put_ltp": 297.7
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9223695.0,
+        "put_oi": 3702400.0,
+        "call_volume": 48136660,
+        "put_volume": 2837510,
+        "call_ltp": 29.55,
+        "put_ltp": 377.7
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:41:06.609366",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2685450.0,
+        "put_oi": 10164940.0,
+        "call_volume": 2475200,
+        "put_volume": 71554340,
+        "call_ltp": 492.5,
+        "put_ltp": 20.7
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 312845.0,
+        "put_oi": 4151550.0,
+        "call_volume": 2036905,
+        "put_volume": 45004635,
+        "call_ltp": 404.3,
+        "put_ltp": 31.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1101100.0,
+        "put_oi": 6465485.0,
+        "call_volume": 9578465,
+        "put_volume": 75378615,
+        "call_ltp": 321.15,
+        "put_ltp": 48.4
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4267380.0,
+        "put_oi": 10776545.0,
+        "call_volume": 46702695,
+        "put_volume": 133069170,
+        "call_ltp": 245.8,
+        "put_ltp": 73.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 10006750.0,
+        "put_oi": 12213760.0,
+        "call_volume": 153137465,
+        "put_volume": 202175545,
+        "call_ltp": 180.1,
+        "put_ltp": 107.25
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15124980.0,
+        "put_oi": 12084215.0,
+        "call_volume": 126781785,
+        "put_volume": 80780505,
+        "call_ltp": 125.25,
+        "put_ltp": 152.85
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9387950.0,
+        "put_oi": 3762785.0,
+        "call_volume": 75322065,
+        "put_volume": 18828030,
+        "call_ltp": 83.5,
+        "put_ltp": 210.35
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9164740.0,
+        "put_oi": 3415685.0,
+        "call_volume": 61416745,
+        "put_volume": 5710965,
+        "call_ltp": 52.65,
+        "put_ltp": 279.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 9043125.0,
+        "put_oi": 3702075.0,
+        "call_volume": 50067810,
+        "put_volume": 2902965,
+        "call_ltp": 32.1,
+        "put_ltp": 358.65
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:46:06.372388",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2665045.0,
+        "put_oi": 10152815.0,
+        "call_volume": 2554890,
+        "put_volume": 73020610,
+        "call_ltp": 502.0,
+        "put_ltp": 19.65
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 306345.0,
+        "put_oi": 4213040.0,
+        "call_volume": 2098330,
+        "put_volume": 46015320,
+        "call_ltp": 413.0,
+        "put_ltp": 29.95
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1056380.0,
+        "put_oi": 6551740.0,
+        "call_volume": 9815975,
+        "put_volume": 76807185,
+        "call_ltp": 328.6,
+        "put_ltp": 45.8
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4092920.0,
+        "put_oi": 10703420.0,
+        "call_volume": 48030060,
+        "put_volume": 135672160,
+        "call_ltp": 252.4,
+        "put_ltp": 69.75
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9168705.0,
+        "put_oi": 12745590.0,
+        "call_volume": 158481700,
+        "put_volume": 206101805,
+        "call_ltp": 186.15,
+        "put_ltp": 102.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14892865.0,
+        "put_oi": 12406355.0,
+        "call_volume": 132266875,
+        "put_volume": 82935255,
+        "call_ltp": 130.1,
+        "put_ltp": 146.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9131980.0,
+        "put_oi": 3860545.0,
+        "call_volume": 78647205,
+        "put_volume": 19362265,
+        "call_ltp": 86.65,
+        "put_ltp": 203.85
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9093305.0,
+        "put_oi": 3412890.0,
+        "call_volume": 64021425,
+        "put_volume": 5862220,
+        "call_ltp": 54.9,
+        "put_ltp": 271.4
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8615555.0,
+        "put_oi": 3700255.0,
+        "call_volume": 52486070,
+        "put_volume": 2958800,
+        "call_ltp": 33.3,
+        "put_ltp": 350.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:51:07.308649",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2667060.0,
+        "put_oi": 10354445.0,
+        "call_volume": 2603315,
+        "put_volume": 73917610,
+        "call_ltp": 500.1,
+        "put_ltp": 20.25
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 305435.0,
+        "put_oi": 4250870.0,
+        "call_volume": 2116920,
+        "put_volume": 46635745,
+        "call_ltp": 412.15,
+        "put_ltp": 30.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1057550.0,
+        "put_oi": 6588920.0,
+        "call_volume": 9947015,
+        "put_volume": 77772500,
+        "call_ltp": 328.0,
+        "put_ltp": 46.9
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4062240.0,
+        "put_oi": 10968165.0,
+        "call_volume": 48550840,
+        "put_volume": 137348315,
+        "call_ltp": 250.9,
+        "put_ltp": 71.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9095970.0,
+        "put_oi": 13132535.0,
+        "call_volume": 160760275,
+        "put_volume": 208642590,
+        "call_ltp": 184.1,
+        "put_ltp": 104.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15004990.0,
+        "put_oi": 12575290.0,
+        "call_volume": 134620525,
+        "put_volume": 84305845,
+        "call_ltp": 128.5,
+        "put_ltp": 148.45
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9324120.0,
+        "put_oi": 3872895.0,
+        "call_volume": 80309970,
+        "put_volume": 19675565,
+        "call_ltp": 85.55,
+        "put_ltp": 204.8
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9184890.0,
+        "put_oi": 3413410.0,
+        "call_volume": 65268580,
+        "put_volume": 5958420,
+        "call_ltp": 53.55,
+        "put_ltp": 272.35
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8617310.0,
+        "put_oi": 3706625.0,
+        "call_volume": 53520480,
+        "put_volume": 3003325,
+        "call_ltp": 32.85,
+        "put_ltp": 350.95
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T12:56:06.712323",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 302445.0,
+        "put_oi": 4298710.0,
+        "call_volume": 2131285,
+        "put_volume": 47064875,
+        "call_ltp": 422.55,
+        "put_ltp": 28.45
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1061060.0,
+        "put_oi": 6565000.0,
+        "call_volume": 10039445,
+        "put_volume": 78508625,
+        "call_ltp": 338.45,
+        "put_ltp": 43.75
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4049825.0,
+        "put_oi": 10962315.0,
+        "call_volume": 48975420,
+        "put_volume": 138597290,
+        "call_ltp": 260.35,
+        "put_ltp": 66.3
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9036820.0,
+        "put_oi": 13263640.0,
+        "call_volume": 162433960,
+        "put_volume": 210381210,
+        "call_ltp": 192.45,
+        "put_ltp": 98.25
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15140190.0,
+        "put_oi": 12692290.0,
+        "call_volume": 136707805,
+        "put_volume": 85310290,
+        "call_ltp": 135.35,
+        "put_ltp": 140.85
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9467835.0,
+        "put_oi": 3899740.0,
+        "call_volume": 81817515,
+        "put_volume": 19891040,
+        "call_ltp": 90.4,
+        "put_ltp": 195.85
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9239425.0,
+        "put_oi": 3398395.0,
+        "call_volume": 66206595,
+        "put_volume": 6031155,
+        "call_ltp": 57.1,
+        "put_ltp": 262.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8690630.0,
+        "put_oi": 3684070.0,
+        "call_volume": 54357550,
+        "put_volume": 3034590,
+        "call_ltp": 34.9,
+        "put_ltp": 339.95
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7114120.0,
+        "put_oi": 1447745.0,
+        "call_volume": 33299825,
+        "put_volume": 700570,
+        "call_ltp": 21.0,
+        "put_ltp": 423.9
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:01:07.050084",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 314015.0,
+        "put_oi": 4275115.0,
+        "call_volume": 2165215,
+        "put_volume": 47498230,
+        "call_ltp": 425.65,
+        "put_ltp": 28.1
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1058850.0,
+        "put_oi": 6541990.0,
+        "call_volume": 10133695,
+        "put_volume": 79160250,
+        "call_ltp": 340.65,
+        "put_ltp": 42.8
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4039295.0,
+        "put_oi": 10869820.0,
+        "call_volume": 49339485,
+        "put_volume": 139823710,
+        "call_ltp": 261.0,
+        "put_ltp": 65.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8976955.0,
+        "put_oi": 13427245.0,
+        "call_volume": 164025875,
+        "put_volume": 211916640,
+        "call_ltp": 192.55,
+        "put_ltp": 96.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15422745.0,
+        "put_oi": 12842830.0,
+        "call_volume": 138878025,
+        "put_volume": 86291790,
+        "call_ltp": 134.85,
+        "put_ltp": 138.65
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9737780.0,
+        "put_oi": 3929185.0,
+        "call_volume": 83361135,
+        "put_volume": 20107230,
+        "call_ltp": 89.9,
+        "put_ltp": 193.1
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9247420.0,
+        "put_oi": 3407950.0,
+        "call_volume": 67132130,
+        "put_volume": 6100055,
+        "call_ltp": 56.5,
+        "put_ltp": 259.55
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8608600.0,
+        "put_oi": 3689790.0,
+        "call_volume": 55362385,
+        "put_volume": 3062215,
+        "call_ltp": 34.35,
+        "put_ltp": 337.0
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7235215.0,
+        "put_oi": 1434030.0,
+        "call_volume": 33960030,
+        "put_volume": 717340,
+        "call_ltp": 20.65,
+        "put_ltp": 422.85
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:06:06.852972",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 325585.0,
+        "put_oi": 4332510.0,
+        "call_volume": 2217475,
+        "put_volume": 48096880,
+        "call_ltp": 431.3,
+        "put_ltp": 27.0
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1071330.0,
+        "put_oi": 6602050.0,
+        "call_volume": 10261615,
+        "put_volume": 79996410,
+        "call_ltp": 346.85,
+        "put_ltp": 41.25
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 4051125.0,
+        "put_oi": 10737350.0,
+        "call_volume": 49915970,
+        "put_volume": 141164075,
+        "call_ltp": 267.85,
+        "put_ltp": 62.6
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8857225.0,
+        "put_oi": 13502385.0,
+        "call_volume": 166029435,
+        "put_volume": 214220435,
+        "call_ltp": 197.8,
+        "put_ltp": 92.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15439385.0,
+        "put_oi": 12959180.0,
+        "call_volume": 142304240,
+        "put_volume": 87922250,
+        "call_ltp": 139.2,
+        "put_ltp": 133.75
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9778275.0,
+        "put_oi": 3952650.0,
+        "call_volume": 85125690,
+        "put_volume": 20406425,
+        "call_ltp": 92.65,
+        "put_ltp": 186.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9213360.0,
+        "put_oi": 3416140.0,
+        "call_volume": 68261960,
+        "put_volume": 6192420,
+        "call_ltp": 58.0,
+        "put_ltp": 252.65
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8626670.0,
+        "put_oi": 3686605.0,
+        "call_volume": 56290065,
+        "put_volume": 3104985,
+        "call_ltp": 35.15,
+        "put_ltp": 330.95
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7242560.0,
+        "put_oi": 1434875.0,
+        "call_volume": 34556795,
+        "put_volume": 723450,
+        "call_ltp": 21.0,
+        "put_ltp": 417.7
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:11:06.543368",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 320905.0,
+        "put_oi": 4435795.0,
+        "call_volume": 2243865,
+        "put_volume": 48605440,
+        "call_ltp": 430.9,
+        "put_ltp": 26.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1070680.0,
+        "put_oi": 6651125.0,
+        "call_volume": 10373285,
+        "put_volume": 80774655,
+        "call_ltp": 345.45,
+        "put_ltp": 41.35
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3996850.0,
+        "put_oi": 10785320.0,
+        "call_volume": 50460735,
+        "put_volume": 142404925,
+        "call_ltp": 266.25,
+        "put_ltp": 62.95
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8795020.0,
+        "put_oi": 13556530.0,
+        "call_volume": 167846055,
+        "put_volume": 216060585,
+        "call_ltp": 196.4,
+        "put_ltp": 93.3
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15412865.0,
+        "put_oi": 13130195.0,
+        "call_volume": 145425735,
+        "put_volume": 89287705,
+        "call_ltp": 137.75,
+        "put_ltp": 134.45
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9860240.0,
+        "put_oi": 4001205.0,
+        "call_volume": 86786765,
+        "put_volume": 20780825,
+        "call_ltp": 91.55,
+        "put_ltp": 187.35
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9267375.0,
+        "put_oi": 3409965.0,
+        "call_volume": 69399330,
+        "put_volume": 6296290,
+        "call_ltp": 57.3,
+        "put_ltp": 252.9
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8635640.0,
+        "put_oi": 3685825.0,
+        "call_volume": 57078515,
+        "put_volume": 3150875,
+        "call_ltp": 34.85,
+        "put_ltp": 330.05
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7244315.0,
+        "put_oi": 1436110.0,
+        "call_volume": 35071205,
+        "put_volume": 731445,
+        "call_ltp": 20.75,
+        "put_ltp": 415.45
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:16:06.449264",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 318565.0,
+        "put_oi": 4079660.0,
+        "call_volume": 2265185,
+        "put_volume": 49584275,
+        "call_ltp": 431.55,
+        "put_ltp": 27.1
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1053845.0,
+        "put_oi": 6968065.0,
+        "call_volume": 10524345,
+        "put_volume": 82123145,
+        "call_ltp": 344.9,
+        "put_ltp": 41.1
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3957915.0,
+        "put_oi": 10799295.0,
+        "call_volume": 50959805,
+        "put_volume": 143467415,
+        "call_ltp": 267.0,
+        "put_ltp": 62.7
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8692385.0,
+        "put_oi": 13670540.0,
+        "call_volume": 169797160,
+        "put_volume": 218152480,
+        "call_ltp": 197.15,
+        "put_ltp": 92.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15422615.0,
+        "put_oi": 13316615.0,
+        "call_volume": 148667155,
+        "put_volume": 90861810,
+        "call_ltp": 137.8,
+        "put_ltp": 133.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9744280.0,
+        "put_oi": 4067895.0,
+        "call_volume": 88717720,
+        "put_volume": 21159840,
+        "call_ltp": 91.7,
+        "put_ltp": 186.85
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9211345.0,
+        "put_oi": 3415035.0,
+        "call_volume": 70670275,
+        "put_volume": 6405295,
+        "call_ltp": 57.25,
+        "put_ltp": 253.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8607170.0,
+        "put_oi": 3686930.0,
+        "call_volume": 58185465,
+        "put_volume": 3211325,
+        "call_ltp": 34.7,
+        "put_ltp": 330.65
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7269275.0,
+        "put_oi": 1438515.0,
+        "call_volume": 35683895,
+        "put_volume": 748150,
+        "call_ltp": 20.6,
+        "put_ltp": 415.4
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:21:07.426014",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 317330.0,
+        "put_oi": 4048135.0,
+        "call_volume": 2281500,
+        "put_volume": 49808460,
+        "call_ltp": 427.0,
+        "put_ltp": 27.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1040390.0,
+        "put_oi": 6963710.0,
+        "call_volume": 10611315,
+        "put_volume": 82629040,
+        "call_ltp": 341.05,
+        "put_ltp": 42.0
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3931720.0,
+        "put_oi": 10704005.0,
+        "call_volume": 51261925,
+        "put_volume": 144234545,
+        "call_ltp": 262.6,
+        "put_ltp": 63.75
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8772595.0,
+        "put_oi": 13836810.0,
+        "call_volume": 171082730,
+        "put_volume": 219499345,
+        "call_ltp": 193.25,
+        "put_ltp": 94.8
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15330120.0,
+        "put_oi": 13339950.0,
+        "call_volume": 151131110,
+        "put_volume": 91841490,
+        "call_ltp": 135.7,
+        "put_ltp": 136.05
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9725040.0,
+        "put_oi": 4066920.0,
+        "call_volume": 89986975,
+        "put_volume": 21356400,
+        "call_ltp": 89.7,
+        "put_ltp": 190.25
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9182745.0,
+        "put_oi": 3422185.0,
+        "call_volume": 71454370,
+        "put_volume": 6500715,
+        "call_ltp": 56.45,
+        "put_ltp": 256.5
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8475350.0,
+        "put_oi": 3686930.0,
+        "call_volume": 58869395,
+        "put_volume": 3251430,
+        "call_ltp": 34.05,
+        "put_ltp": 334.55
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7285590.0,
+        "put_oi": 1441115.0,
+        "call_volume": 36118485,
+        "put_volume": 753155,
+        "call_ltp": 20.4,
+        "put_ltp": 419.15
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:26:06.390095",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2641720.0,
+        "put_oi": 10342420.0,
+        "call_volume": 2797665,
+        "put_volume": 78717795,
+        "call_ltp": 497.9,
+        "put_ltp": 19.65
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 318500.0,
+        "put_oi": 4082845.0,
+        "call_volume": 2304965,
+        "put_volume": 50426025,
+        "call_ltp": 407.4,
+        "put_ltp": 29.75
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1046695.0,
+        "put_oi": 7104370.0,
+        "call_volume": 10730525,
+        "put_volume": 84097325,
+        "call_ltp": 323.0,
+        "put_ltp": 45.65
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3923335.0,
+        "put_oi": 10749570.0,
+        "call_volume": 51934090,
+        "put_volume": 145686385,
+        "call_ltp": 246.85,
+        "put_ltp": 68.95
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8796385.0,
+        "put_oi": 13962325.0,
+        "call_volume": 173245865,
+        "put_volume": 222452815,
+        "call_ltp": 179.4,
+        "put_ltp": 101.9
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15189915.0,
+        "put_oi": 13463905.0,
+        "call_volume": 154255920,
+        "put_volume": 94004495,
+        "call_ltp": 123.85,
+        "put_ltp": 146.2
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9849450.0,
+        "put_oi": 4111250.0,
+        "call_volume": 92116895,
+        "put_volume": 21873280,
+        "call_ltp": 80.9,
+        "put_ltp": 203.4
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9384830.0,
+        "put_oi": 3414970.0,
+        "call_volume": 73109725,
+        "put_volume": 6652620,
+        "call_ltp": 50.1,
+        "put_ltp": 272.2
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8468200.0,
+        "put_oi": 3697265.0,
+        "call_volume": 60058765,
+        "put_volume": 3373305,
+        "call_ltp": 30.5,
+        "put_ltp": 352.75
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:31:06.854325",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2627420.0,
+        "put_oi": 10452780.0,
+        "call_volume": 2843685,
+        "put_volume": 80022215,
+        "call_ltp": 493.1,
+        "put_ltp": 19.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 330525.0,
+        "put_oi": 4471480.0,
+        "call_volume": 2330120,
+        "put_volume": 51969905,
+        "call_ltp": 403.7,
+        "put_ltp": 30.1
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1041170.0,
+        "put_oi": 6870370.0,
+        "call_volume": 10866505,
+        "put_volume": 86148270,
+        "call_ltp": 319.5,
+        "put_ltp": 46.0
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3861455.0,
+        "put_oi": 10871185.0,
+        "call_volume": 52505895,
+        "put_volume": 148236400,
+        "call_ltp": 243.4,
+        "put_ltp": 69.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8661120.0,
+        "put_oi": 14049945.0,
+        "call_volume": 175418685,
+        "put_volume": 227275945,
+        "call_ltp": 176.9,
+        "put_ltp": 102.9
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14779570.0,
+        "put_oi": 13318110.0,
+        "call_volume": 156847080,
+        "put_volume": 96884255,
+        "call_ltp": 121.75,
+        "put_ltp": 147.75
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9500725.0,
+        "put_oi": 3994575.0,
+        "call_volume": 94138785,
+        "put_volume": 22504170,
+        "call_ltp": 79.55,
+        "put_ltp": 204.75
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9132565.0,
+        "put_oi": 3409055.0,
+        "call_volume": 74636835,
+        "put_volume": 6810830,
+        "call_ltp": 48.7,
+        "put_ltp": 276.25
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8482110.0,
+        "put_oi": 3692000.0,
+        "call_volume": 61460685,
+        "put_volume": 3504800,
+        "call_ltp": 29.25,
+        "put_ltp": 356.6
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:36:06.333706",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2627875.0,
+        "put_oi": 10322260.0,
+        "call_volume": 2919540,
+        "put_volume": 82271150,
+        "call_ltp": 457.15,
+        "put_ltp": 23.15
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 330850.0,
+        "put_oi": 4475445.0,
+        "call_volume": 2379065,
+        "put_volume": 53764880,
+        "call_ltp": 370.25,
+        "put_ltp": 35.6
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1034085.0,
+        "put_oi": 6769490.0,
+        "call_volume": 11083995,
+        "put_volume": 88619310,
+        "call_ltp": 288.95,
+        "put_ltp": 54.55
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3863535.0,
+        "put_oi": 10589020.0,
+        "call_volume": 53249105,
+        "put_volume": 153116535,
+        "call_ltp": 216.5,
+        "put_ltp": 82.65
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8757125.0,
+        "put_oi": 13122135.0,
+        "call_volume": 178615190,
+        "put_volume": 235785290,
+        "call_ltp": 154.85,
+        "put_ltp": 121.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14648920.0,
+        "put_oi": 12641785.0,
+        "call_volume": 160098315,
+        "put_volume": 100577880,
+        "call_ltp": 105.5,
+        "put_ltp": 170.05
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9427275.0,
+        "put_oi": 3863275.0,
+        "call_volume": 96414955,
+        "put_volume": 23480015,
+        "call_ltp": 67.5,
+        "put_ltp": 233.3
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9133345.0,
+        "put_oi": 3385590.0,
+        "call_volume": 76459630,
+        "put_volume": 7072130,
+        "call_ltp": 41.3,
+        "put_ltp": 307.15
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8510255.0,
+        "put_oi": 3695640.0,
+        "call_volume": 63468275,
+        "put_volume": 3637010,
+        "call_ltp": 24.9,
+        "put_ltp": 388.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:41:06.200729",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2628330.0,
+        "put_oi": 10228985.0,
+        "call_volume": 2960100,
+        "put_volume": 83708170,
+        "call_ltp": 466.75,
+        "put_ltp": 21.45
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 340600.0,
+        "put_oi": 4489940.0,
+        "call_volume": 2430025,
+        "put_volume": 54953080,
+        "call_ltp": 378.4,
+        "put_ltp": 33.2
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1038700.0,
+        "put_oi": 6707155.0,
+        "call_volume": 11240515,
+        "put_volume": 90141805,
+        "call_ltp": 296.2,
+        "put_ltp": 51.3
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3855930.0,
+        "put_oi": 10319400.0,
+        "call_volume": 54115880,
+        "put_volume": 155941695,
+        "call_ltp": 222.9,
+        "put_ltp": 77.25
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8949330.0,
+        "put_oi": 12839190.0,
+        "call_volume": 181685530,
+        "put_volume": 240380465,
+        "call_ltp": 159.85,
+        "put_ltp": 114.05
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14976780.0,
+        "put_oi": 12504375.0,
+        "call_volume": 163103395,
+        "put_volume": 102381045,
+        "call_ltp": 108.55,
+        "put_ltp": 162.4
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9626240.0,
+        "put_oi": 3828695.0,
+        "call_volume": 98165860,
+        "put_volume": 23920715,
+        "call_ltp": 69.55,
+        "put_ltp": 223.0
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9012185.0,
+        "put_oi": 3377075.0,
+        "call_volume": 77970555,
+        "put_volume": 7222865,
+        "call_ltp": 42.5,
+        "put_ltp": 296.6
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8651890.0,
+        "put_oi": 3677440.0,
+        "call_volume": 64877475,
+        "put_volume": 3709810,
+        "call_ltp": 25.5,
+        "put_ltp": 379.5
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:46:06.696872",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2630150.0,
+        "put_oi": 10231325.0,
+        "call_volume": 2987595,
+        "put_volume": 84550765,
+        "call_ltp": 471.1,
+        "put_ltp": 20.45
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 348465.0,
+        "put_oi": 4499690.0,
+        "call_volume": 2463890,
+        "put_volume": 55849690,
+        "call_ltp": 383.8,
+        "put_ltp": 31.65
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1039545.0,
+        "put_oi": 6717620.0,
+        "call_volume": 11350560,
+        "put_volume": 91080860,
+        "call_ltp": 301.0,
+        "put_ltp": 49.15
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3888820.0,
+        "put_oi": 10279880.0,
+        "call_volume": 54640170,
+        "put_volume": 157794130,
+        "call_ltp": 227.05,
+        "put_ltp": 74.95
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9093435.0,
+        "put_oi": 12843675.0,
+        "call_volume": 184001220,
+        "put_volume": 243488375,
+        "call_ltp": 162.9,
+        "put_ltp": 110.75
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15081625.0,
+        "put_oi": 12503465.0,
+        "call_volume": 165173450,
+        "put_volume": 103632815,
+        "call_ltp": 110.8,
+        "put_ltp": 158.55
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9785880.0,
+        "put_oi": 3838315.0,
+        "call_volume": 99452145,
+        "put_volume": 24212305,
+        "call_ltp": 71.55,
+        "put_ltp": 218.7
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9099025.0,
+        "put_oi": 3372460.0,
+        "call_volume": 78912795,
+        "put_volume": 7337720,
+        "call_ltp": 43.8,
+        "put_ltp": 291.35
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8652085.0,
+        "put_oi": 3678545.0,
+        "call_volume": 65596635,
+        "put_volume": 3747380,
+        "call_ltp": 26.05,
+        "put_ltp": 374.25
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:51:06.168892",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2618645.0,
+        "put_oi": 10227880.0,
+        "call_volume": 3022955,
+        "put_volume": 85423975,
+        "call_ltp": 482.5,
+        "put_ltp": 19.4
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 348270.0,
+        "put_oi": 4479540.0,
+        "call_volume": 2490605,
+        "put_volume": 56395755,
+        "call_ltp": 392.45,
+        "put_ltp": 29.75
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1056510.0,
+        "put_oi": 6679660.0,
+        "call_volume": 11507470,
+        "put_volume": 91865865,
+        "call_ltp": 310.85,
+        "put_ltp": 46.2
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3892915.0,
+        "put_oi": 10308805.0,
+        "call_volume": 55132350,
+        "put_volume": 159490305,
+        "call_ltp": 234.9,
+        "put_ltp": 71.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9022520.0,
+        "put_oi": 12756380.0,
+        "call_volume": 186359550,
+        "put_volume": 245954670,
+        "call_ltp": 168.85,
+        "put_ltp": 104.8
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15254070.0,
+        "put_oi": 12534535.0,
+        "call_volume": 167556285,
+        "put_volume": 104843375,
+        "call_ltp": 115.7,
+        "put_ltp": 151.2
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9819485.0,
+        "put_oi": 3861325.0,
+        "call_volume": 100836125,
+        "put_volume": 24516635,
+        "call_ltp": 74.85,
+        "put_ltp": 209.75
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9113975.0,
+        "put_oi": 3372655.0,
+        "call_volume": 80033070,
+        "put_volume": 7432750,
+        "call_ltp": 45.4,
+        "put_ltp": 281.55
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8702395.0,
+        "put_oi": 3681405.0,
+        "call_volume": 66440010,
+        "put_volume": 3838120,
+        "call_ltp": 27.2,
+        "put_ltp": 362.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T13:56:06.576965",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2621440.0,
+        "put_oi": 10241640.0,
+        "call_volume": 3037255,
+        "put_volume": 86406515,
+        "call_ltp": 465.7,
+        "put_ltp": 21.3
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 347425.0,
+        "put_oi": 4451070.0,
+        "call_volume": 2507375,
+        "put_volume": 57044650,
+        "call_ltp": 376.45,
+        "put_ltp": 32.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1039350.0,
+        "put_oi": 6691620.0,
+        "call_volume": 11621870,
+        "put_volume": 92736020,
+        "call_ltp": 295.3,
+        "put_ltp": 50.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3872635.0,
+        "put_oi": 10372700.0,
+        "call_volume": 55619330,
+        "put_volume": 161168150,
+        "call_ltp": 222.55,
+        "put_ltp": 77.3
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8891220.0,
+        "put_oi": 13087880.0,
+        "call_volume": 188228300,
+        "put_volume": 248952730,
+        "call_ltp": 159.25,
+        "put_ltp": 113.65
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15134015.0,
+        "put_oi": 12677990.0,
+        "call_volume": 169503620,
+        "put_volume": 106338960,
+        "call_ltp": 108.0,
+        "put_ltp": 162.95
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 10089625.0,
+        "put_oi": 3871660.0,
+        "call_volume": 102329955,
+        "put_volume": 24848460,
+        "call_ltp": 69.6,
+        "put_ltp": 223.65
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9173515.0,
+        "put_oi": 3360630.0,
+        "call_volume": 81445325,
+        "put_volume": 7543640,
+        "call_ltp": 42.5,
+        "put_ltp": 296.9
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8700445.0,
+        "put_oi": 3678415.0,
+        "call_volume": 67093520,
+        "put_volume": 3862820,
+        "call_ltp": 25.4,
+        "put_ltp": 378.35
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:01:06.908457",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2616110.0,
+        "put_oi": 10298515.0,
+        "call_volume": 3055455,
+        "put_volume": 87169875,
+        "call_ltp": 479.1,
+        "put_ltp": 19.3
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 349570.0,
+        "put_oi": 4480840.0,
+        "call_volume": 2522585,
+        "put_volume": 57645575,
+        "call_ltp": 390.0,
+        "put_ltp": 29.9
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1046175.0,
+        "put_oi": 6755450.0,
+        "call_volume": 11713585,
+        "put_volume": 93738645,
+        "call_ltp": 306.45,
+        "put_ltp": 46.45
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3923270.0,
+        "put_oi": 10275915.0,
+        "call_volume": 55988790,
+        "put_volume": 162853340,
+        "call_ltp": 230.65,
+        "put_ltp": 71.3
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8974420.0,
+        "put_oi": 12998765.0,
+        "call_volume": 189862270,
+        "put_volume": 251840420,
+        "call_ltp": 165.8,
+        "put_ltp": 106.85
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15152085.0,
+        "put_oi": 12532455.0,
+        "call_volume": 171049515,
+        "put_volume": 107614130,
+        "call_ltp": 113.7,
+        "put_ltp": 153.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9999340.0,
+        "put_oi": 3861910.0,
+        "call_volume": 103383475,
+        "put_volume": 25170405,
+        "call_ltp": 72.9,
+        "put_ltp": 212.9
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9109295.0,
+        "put_oi": 3360955.0,
+        "call_volume": 82137640,
+        "put_volume": 7623330,
+        "call_ltp": 45.05,
+        "put_ltp": 284.4
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8681985.0,
+        "put_oi": 3676075.0,
+        "call_volume": 67714920,
+        "put_volume": 3883100,
+        "call_ltp": 26.75,
+        "put_ltp": 366.75
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:06:05.974716",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2620660.0,
+        "put_oi": 10228770.0,
+        "call_volume": 3080610,
+        "put_volume": 87992515,
+        "call_ltp": 489.55,
+        "put_ltp": 18.15
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 349245.0,
+        "put_oi": 4481880.0,
+        "call_volume": 2542410,
+        "put_volume": 58258200,
+        "call_ltp": 404.1,
+        "put_ltp": 27.9
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1060345.0,
+        "put_oi": 6697015.0,
+        "call_volume": 11887070,
+        "put_volume": 94767335,
+        "call_ltp": 319.05,
+        "put_ltp": 43.5
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3863665.0,
+        "put_oi": 10108345.0,
+        "call_volume": 56569825,
+        "put_volume": 164413535,
+        "call_ltp": 242.0,
+        "put_ltp": 67.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9027265.0,
+        "put_oi": 12866620.0,
+        "call_volume": 192549370,
+        "put_volume": 254848620,
+        "call_ltp": 175.55,
+        "put_ltp": 100.1
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15420665.0,
+        "put_oi": 12540255.0,
+        "call_volume": 173747925,
+        "put_volume": 108815590,
+        "call_ltp": 121.0,
+        "put_ltp": 145.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9808240.0,
+        "put_oi": 3849235.0,
+        "call_volume": 105353170,
+        "put_volume": 25476555,
+        "call_ltp": 78.2,
+        "put_ltp": 203.2
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8990085.0,
+        "put_oi": 3361865.0,
+        "call_volume": 83647200,
+        "put_volume": 7701655,
+        "call_ltp": 48.1,
+        "put_ltp": 272.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8674770.0,
+        "put_oi": 3668665.0,
+        "call_volume": 68538210,
+        "put_volume": 3967080,
+        "call_ltp": 28.8,
+        "put_ltp": 353.3
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:11:05.972491",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2622350.0,
+        "put_oi": 10141765.0,
+        "call_volume": 3097055,
+        "put_volume": 88792275,
+        "call_ltp": 481.4,
+        "put_ltp": 18.8
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 347945.0,
+        "put_oi": 4656665.0,
+        "call_volume": 2562365,
+        "put_volume": 58916845,
+        "call_ltp": 393.55,
+        "put_ltp": 29.15
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1077180.0,
+        "put_oi": 6699095.0,
+        "call_volume": 11999975,
+        "put_volume": 95587310,
+        "call_ltp": 310.0,
+        "put_ltp": 45.5
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3794115.0,
+        "put_oi": 10096255.0,
+        "call_volume": 57007340,
+        "put_volume": 165682400,
+        "call_ltp": 234.4,
+        "put_ltp": 70.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 9078615.0,
+        "put_oi": 13016510.0,
+        "call_volume": 194595830,
+        "put_volume": 257135125,
+        "call_ltp": 168.55,
+        "put_ltp": 104.5
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15429180.0,
+        "put_oi": 12507885.0,
+        "call_volume": 175894095,
+        "put_volume": 110002620,
+        "call_ltp": 115.3,
+        "put_ltp": 150.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9760725.0,
+        "put_oi": 3856255.0,
+        "call_volume": 106735980,
+        "put_volume": 25793950,
+        "call_ltp": 74.8,
+        "put_ltp": 210.45
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8774805.0,
+        "put_oi": 3354000.0,
+        "call_volume": 85015320,
+        "put_volume": 7791485,
+        "call_ltp": 45.85,
+        "put_ltp": 282.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8767395.0,
+        "put_oi": 3668730.0,
+        "call_volume": 69973735,
+        "put_volume": 4007120,
+        "call_ltp": 27.35,
+        "put_ltp": 362.15
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:16:06.559779",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 342745.0,
+        "put_oi": 4537585.0,
+        "call_volume": 2616055,
+        "put_volume": 60244340,
+        "call_ltp": 430.0,
+        "put_ltp": 25.0
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 1053260.0,
+        "put_oi": 6621030.0,
+        "call_volume": 12236770,
+        "put_volume": 96911100,
+        "call_ltp": 344.9,
+        "put_ltp": 38.75
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3649360.0,
+        "put_oi": 10015525.0,
+        "call_volume": 58166875,
+        "put_volume": 168163125,
+        "call_ltp": 265.0,
+        "put_ltp": 59.95
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 8563880.0,
+        "put_oi": 12669865.0,
+        "call_volume": 199267510,
+        "put_volume": 261409785,
+        "call_ltp": 194.7,
+        "put_ltp": 89.5
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 15200380.0,
+        "put_oi": 12530700.0,
+        "call_volume": 182045890,
+        "put_volume": 112398780,
+        "call_ltp": 135.9,
+        "put_ltp": 130.5
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 9422920.0,
+        "put_oi": 3904030.0,
+        "call_volume": 110219460,
+        "put_volume": 26355095,
+        "call_ltp": 89.6,
+        "put_ltp": 183.75
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8665995.0,
+        "put_oi": 3359915.0,
+        "call_volume": 87387560,
+        "put_volume": 7965880,
+        "call_ltp": 55.7,
+        "put_ltp": 249.6
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8766355.0,
+        "put_oi": 3672695.0,
+        "call_volume": 71816420,
+        "put_volume": 4085315,
+        "call_ltp": 33.45,
+        "put_ltp": 328.0
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7174050.0,
+        "put_oi": 1436565.0,
+        "call_volume": 42545815,
+        "put_volume": 892710,
+        "call_ltp": 19.65,
+        "put_ltp": 413.6
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:21:07.202075",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 335465.0,
+        "put_oi": 4453345.0,
+        "call_volume": 2667015,
+        "put_volume": 61633845,
+        "call_ltp": 466.0,
+        "put_ltp": 20.5
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 999700.0,
+        "put_oi": 6771505.0,
+        "call_volume": 12636715,
+        "put_volume": 99214180,
+        "call_ltp": 377.95,
+        "put_ltp": 31.65
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3485885.0,
+        "put_oi": 9785880.0,
+        "call_volume": 59723040,
+        "put_volume": 171111980,
+        "call_ltp": 294.9,
+        "put_ltp": 48.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7959120.0,
+        "put_oi": 12972505.0,
+        "call_volume": 205352680,
+        "put_volume": 266300385,
+        "call_ltp": 220.1,
+        "put_ltp": 74.5
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14579045.0,
+        "put_oi": 13351130.0,
+        "call_volume": 192640695,
+        "put_volume": 116371320,
+        "call_ltp": 156.5,
+        "put_ltp": 110.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8740355.0,
+        "put_oi": 4071080.0,
+        "call_volume": 116773930,
+        "put_volume": 27422460,
+        "call_ltp": 105.15,
+        "put_ltp": 159.15
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8486270.0,
+        "put_oi": 3376035.0,
+        "call_volume": 91956085,
+        "put_volume": 8345675,
+        "call_ltp": 66.2,
+        "put_ltp": 220.3
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8656570.0,
+        "put_oi": 3656315.0,
+        "call_volume": 75921235,
+        "put_volume": 4237740,
+        "call_ltp": 39.85,
+        "put_ltp": 293.8
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7212075.0,
+        "put_oi": 1436500.0,
+        "call_volume": 45207305,
+        "put_volume": 927160,
+        "call_ltp": 23.4,
+        "put_ltp": 377.95
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:26:07.464481",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 330655.0,
+        "put_oi": 4136405.0,
+        "call_volume": 2705365,
+        "put_volume": 63110385,
+        "call_ltp": 494.7,
+        "put_ltp": 18.75
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 970385.0,
+        "put_oi": 6828315.0,
+        "call_volume": 12856935,
+        "put_volume": 101063235,
+        "call_ltp": 405.65,
+        "put_ltp": 28.45
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3445780.0,
+        "put_oi": 9815390.0,
+        "call_volume": 60431540,
+        "put_volume": 172896425,
+        "call_ltp": 320.25,
+        "put_ltp": 44.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7741370.0,
+        "put_oi": 13153335.0,
+        "call_volume": 208489710,
+        "put_volume": 269282845,
+        "call_ltp": 243.25,
+        "put_ltp": 67.55
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14350830.0,
+        "put_oi": 13872430.0,
+        "call_volume": 199138290,
+        "put_volume": 119961790,
+        "call_ltp": 177.8,
+        "put_ltp": 100.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8550425.0,
+        "put_oi": 4145635.0,
+        "call_volume": 121180020,
+        "put_volume": 28297165,
+        "call_ltp": 122.0,
+        "put_ltp": 144.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8361145.0,
+        "put_oi": 3419585.0,
+        "call_volume": 95689750,
+        "put_volume": 8604570,
+        "call_ltp": 79.5,
+        "put_ltp": 201.65
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8559330.0,
+        "put_oi": 3644745.0,
+        "call_volume": 78875160,
+        "put_volume": 4389710,
+        "call_ltp": 48.9,
+        "put_ltp": 271.15
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7472205.0,
+        "put_oi": 1427790.0,
+        "call_volume": 47107645,
+        "put_volume": 968630,
+        "call_ltp": 29.0,
+        "put_ltp": 351.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:31:06.989875",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 324675.0,
+        "put_oi": 3861845.0,
+        "call_volume": 2719665,
+        "put_volume": 63937900,
+        "call_ltp": 484.7,
+        "put_ltp": 20.1
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 959530.0,
+        "put_oi": 7085065.0,
+        "call_volume": 12966655,
+        "put_volume": 102091600,
+        "call_ltp": 394.55,
+        "put_ltp": 30.8
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3332290.0,
+        "put_oi": 9894235.0,
+        "call_volume": 61008025,
+        "put_volume": 174632705,
+        "call_ltp": 309.3,
+        "put_ltp": 47.65
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7538830.0,
+        "put_oi": 13504400.0,
+        "call_volume": 210601040,
+        "put_volume": 272094290,
+        "call_ltp": 234.15,
+        "put_ltp": 72.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14212510.0,
+        "put_oi": 14351025.0,
+        "call_volume": 204118590,
+        "put_volume": 123013800,
+        "call_ltp": 168.75,
+        "put_ltp": 106.7
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8302190.0,
+        "put_oi": 4304885.0,
+        "call_volume": 124611825,
+        "put_volume": 29158025,
+        "call_ltp": 115.7,
+        "put_ltp": 152.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8057725.0,
+        "put_oi": 3445715.0,
+        "call_volume": 98495670,
+        "put_volume": 8905260,
+        "call_ltp": 74.35,
+        "put_ltp": 211.05
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8635185.0,
+        "put_oi": 3646045.0,
+        "call_volume": 81209440,
+        "put_volume": 4496895,
+        "call_ltp": 45.25,
+        "put_ltp": 281.9
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7484490.0,
+        "put_oi": 1435395.0,
+        "call_volume": 48562540,
+        "put_volume": 1002235,
+        "call_ltp": 26.4,
+        "put_ltp": 361.95
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:36:06.518363",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 324935.0,
+        "put_oi": 4009720.0,
+        "call_volume": 2741245,
+        "put_volume": 65093925,
+        "call_ltp": 465.75,
+        "put_ltp": 21.35
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 953095.0,
+        "put_oi": 6855485.0,
+        "call_volume": 13070135,
+        "put_volume": 103641785,
+        "call_ltp": 377.0,
+        "put_ltp": 33.05
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3213990.0,
+        "put_oi": 9709115.0,
+        "call_volume": 61468225,
+        "put_volume": 176904780,
+        "call_ltp": 295.75,
+        "put_ltp": 50.8
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7348770.0,
+        "put_oi": 13207350.0,
+        "call_volume": 212257370,
+        "put_volume": 275398045,
+        "call_ltp": 221.45,
+        "put_ltp": 77.0
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14265485.0,
+        "put_oi": 14298310.0,
+        "call_volume": 208305045,
+        "put_volume": 127251605,
+        "call_ltp": 157.8,
+        "put_ltp": 114.15
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8195265.0,
+        "put_oi": 4215445.0,
+        "call_volume": 127006360,
+        "put_volume": 30107090,
+        "call_ltp": 107.05,
+        "put_ltp": 162.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 7996040.0,
+        "put_oi": 3420430.0,
+        "call_volume": 100454900,
+        "put_volume": 9223500,
+        "call_ltp": 68.15,
+        "put_ltp": 223.1
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8288280.0,
+        "put_oi": 3628170.0,
+        "call_volume": 83332275,
+        "put_volume": 4630210,
+        "call_ltp": 41.2,
+        "put_ltp": 295.6
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7904325.0,
+        "put_oi": 1427465.0,
+        "call_volume": 50259560,
+        "put_volume": 1024725,
+        "call_ltp": 23.9,
+        "put_ltp": 379.85
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:40:07.065526",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 326365.0,
+        "put_oi": 4046250.0,
+        "call_volume": 2753075,
+        "put_volume": 65493415,
+        "call_ltp": 464.25,
+        "put_ltp": 21.8
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 948870.0,
+        "put_oi": 6868225.0,
+        "call_volume": 13117520,
+        "put_volume": 104312065,
+        "call_ltp": 373.2,
+        "put_ltp": 33.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3203135.0,
+        "put_oi": 9653800.0,
+        "call_volume": 61705540,
+        "put_volume": 178160645,
+        "call_ltp": 291.15,
+        "put_ltp": 51.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7322315.0,
+        "put_oi": 13029185.0,
+        "call_volume": 213052320,
+        "put_volume": 277102345,
+        "call_ltp": 217.05,
+        "put_ltp": 78.05
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14340690.0,
+        "put_oi": 14402700.0,
+        "call_volume": 210353000,
+        "put_volume": 129409475,
+        "call_ltp": 154.7,
+        "put_ltp": 115.1
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8154315.0,
+        "put_oi": 4243525.0,
+        "call_volume": 128253190,
+        "put_volume": 30574505,
+        "call_ltp": 103.75,
+        "put_ltp": 164.6
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8048820.0,
+        "put_oi": 3415750.0,
+        "call_volume": 101491910,
+        "put_volume": 9373455,
+        "call_ltp": 65.5,
+        "put_ltp": 226.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8305180.0,
+        "put_oi": 3616860.0,
+        "call_volume": 84162585,
+        "put_volume": 4687280,
+        "call_ltp": 39.2,
+        "put_ltp": 299.6
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7929675.0,
+        "put_oi": 1426035.0,
+        "call_volume": 50862630,
+        "put_volume": 1043250,
+        "call_ltp": 22.55,
+        "put_ltp": 383.1
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:46:07.093103",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 326300.0,
+        "put_oi": 4140955.0,
+        "call_volume": 2767635,
+        "put_volume": 66494220,
+        "call_ltp": 450.35,
+        "put_ltp": 22.8
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 934375.0,
+        "put_oi": 6638255.0,
+        "call_volume": 13216970,
+        "put_volume": 106275130,
+        "call_ltp": 363.0,
+        "put_ltp": 35.5
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3182530.0,
+        "put_oi": 9636445.0,
+        "call_volume": 62100675,
+        "put_volume": 180166350,
+        "call_ltp": 282.55,
+        "put_ltp": 54.6
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7287800.0,
+        "put_oi": 12984465.0,
+        "call_volume": 214595225,
+        "put_volume": 280104435,
+        "call_ltp": 209.7,
+        "put_ltp": 82.1
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14318590.0,
+        "put_oi": 14161485.0,
+        "call_volume": 213877690,
+        "put_volume": 133106350,
+        "call_ltp": 147.8,
+        "put_ltp": 121.1
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8178300.0,
+        "put_oi": 4208035.0,
+        "call_volume": 130306605,
+        "put_volume": 31471765,
+        "call_ltp": 98.95,
+        "put_ltp": 170.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8561410.0,
+        "put_oi": 3380715.0,
+        "call_volume": 103659595,
+        "put_volume": 9637095,
+        "call_ltp": 61.9,
+        "put_ltp": 234.0
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8234915.0,
+        "put_oi": 3609840.0,
+        "call_volume": 85723170,
+        "put_volume": 4804670,
+        "call_ltp": 36.8,
+        "put_ltp": 308.05
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7862530.0,
+        "put_oi": 1426360.0,
+        "call_volume": 51895220,
+        "put_volume": 1056965,
+        "call_ltp": 21.15,
+        "put_ltp": 392.4
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:51:07.031249",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 341380.0,
+        "put_oi": 4385030.0,
+        "call_volume": 2801955,
+        "put_volume": 67752100,
+        "call_ltp": 433.05,
+        "put_ltp": 24.95
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 937365.0,
+        "put_oi": 6512480.0,
+        "call_volume": 13317330,
+        "put_volume": 107817060,
+        "call_ltp": 345.0,
+        "put_ltp": 38.85
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3193320.0,
+        "put_oi": 9372025.0,
+        "call_volume": 62464350,
+        "put_volume": 182498290,
+        "call_ltp": 266.6,
+        "put_ltp": 59.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7272915.0,
+        "put_oi": 12524135.0,
+        "call_volume": 215912060,
+        "put_volume": 283371790,
+        "call_ltp": 195.6,
+        "put_ltp": 89.95
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14387490.0,
+        "put_oi": 13915330.0,
+        "call_volume": 217065680,
+        "put_volume": 136483165,
+        "call_ltp": 137.85,
+        "put_ltp": 130.85
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8160230.0,
+        "put_oi": 4146350.0,
+        "call_volume": 132067130,
+        "put_volume": 32184100,
+        "call_ltp": 90.95,
+        "put_ltp": 183.9
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 8642335.0,
+        "put_oi": 3370250.0,
+        "call_volume": 105028430,
+        "put_volume": 9799595,
+        "call_ltp": 56.4,
+        "put_ltp": 249.95
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8208005.0,
+        "put_oi": 3604705.0,
+        "call_volume": 86812505,
+        "put_volume": 4888260,
+        "call_ltp": 33.3,
+        "put_ltp": 326.0
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 7843355.0,
+        "put_oi": 1426425.0,
+        "call_volume": 52530660,
+        "put_volume": 1068080,
+        "call_ltp": 19.15,
+        "put_ltp": 411.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T14:56:06.632250",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2641980.0,
+        "put_oi": 10337670.0,
+        "call_volume": 3579940,
+        "put_volume": 98986290,
+        "call_ltp": 515.0,
+        "put_ltp": 16.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 335465.0,
+        "put_oi": 4410380.0,
+        "call_volume": 2840110,
+        "put_volume": 68509415,
+        "call_ltp": 425.85,
+        "put_ltp": 25.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 944710.0,
+        "put_oi": 6410105.0,
+        "call_volume": 13399165,
+        "put_volume": 109184530,
+        "call_ltp": 338.0,
+        "put_ltp": 39.5
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3225105.0,
+        "put_oi": 9287590.0,
+        "call_volume": 62801830,
+        "put_volume": 184128815,
+        "call_ltp": 258.95,
+        "put_ltp": 61.15
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7283705.0,
+        "put_oi": 12451530.0,
+        "call_volume": 216906105,
+        "put_volume": 286192985,
+        "call_ltp": 189.15,
+        "put_ltp": 91.35
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14490255.0,
+        "put_oi": 13803465.0,
+        "call_volume": 219336715,
+        "put_volume": 139299160,
+        "call_ltp": 131.45,
+        "put_ltp": 133.55
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8182135.0,
+        "put_oi": 4117880.0,
+        "call_volume": 133556085,
+        "put_volume": 32713070,
+        "call_ltp": 86.05,
+        "put_ltp": 187.65
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9300720.0,
+        "put_oi": 3355950.0,
+        "call_volume": 106787785,
+        "put_volume": 9919845,
+        "call_ltp": 52.5,
+        "put_ltp": 253.95
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8207095.0,
+        "put_oi": 3589495.0,
+        "call_volume": 87838010,
+        "put_volume": 4938375,
+        "call_ltp": 30.8,
+        "put_ltp": 330.6
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:01:07.054377",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2647050.0,
+        "put_oi": 10374330.0,
+        "call_volume": 3618030,
+        "put_volume": 99854040,
+        "call_ltp": 518.55,
+        "put_ltp": 16.65
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 336570.0,
+        "put_oi": 4398225.0,
+        "call_volume": 2863055,
+        "put_volume": 69138030,
+        "call_ltp": 425.4,
+        "put_ltp": 25.45
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 946400.0,
+        "put_oi": 6339840.0,
+        "call_volume": 13482170,
+        "put_volume": 110319560,
+        "call_ltp": 339.5,
+        "put_ltp": 39.8
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3236155.0,
+        "put_oi": 9291035.0,
+        "call_volume": 63167260,
+        "put_volume": 185716440,
+        "call_ltp": 259.4,
+        "put_ltp": 61.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7360015.0,
+        "put_oi": 12553775.0,
+        "call_volume": 218196875,
+        "put_volume": 289150420,
+        "call_ltp": 189.75,
+        "put_ltp": 91.4
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14430260.0,
+        "put_oi": 13737815.0,
+        "call_volume": 221778960,
+        "put_volume": 141553230,
+        "call_ltp": 131.35,
+        "put_ltp": 133.25
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8200595.0,
+        "put_oi": 4124380.0,
+        "call_volume": 135020405,
+        "put_volume": 33310810,
+        "call_ltp": 86.2,
+        "put_ltp": 186.75
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9575540.0,
+        "put_oi": 3349190.0,
+        "call_volume": 108325490,
+        "put_volume": 10049780,
+        "call_ltp": 52.2,
+        "put_ltp": 253.55
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8500245.0,
+        "put_oi": 3571490.0,
+        "call_volume": 89187410,
+        "put_volume": 5015400,
+        "call_ltp": 30.5,
+        "put_ltp": 330.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:06:06.911248",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2653095.0,
+        "put_oi": 10350930.0,
+        "call_volume": 3667885,
+        "put_volume": 100912435,
+        "call_ltp": 510.7,
+        "put_ltp": 16.85
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 334620.0,
+        "put_oi": 4413890.0,
+        "call_volume": 2888015,
+        "put_volume": 70162885,
+        "call_ltp": 422.0,
+        "put_ltp": 25.85
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 954135.0,
+        "put_oi": 6327100.0,
+        "call_volume": 13633815,
+        "put_volume": 111624435,
+        "call_ltp": 334.7,
+        "put_ltp": 40.4
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3257800.0,
+        "put_oi": 9078680.0,
+        "call_volume": 63534185,
+        "put_volume": 187549050,
+        "call_ltp": 256.55,
+        "put_ltp": 62.15
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7422025.0,
+        "put_oi": 12366835.0,
+        "call_volume": 219866985,
+        "put_volume": 293109440,
+        "call_ltp": 187.5,
+        "put_ltp": 93.1
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 14261910.0,
+        "put_oi": 13335595.0,
+        "call_volume": 224388970,
+        "put_volume": 144308710,
+        "call_ltp": 129.8,
+        "put_ltp": 135.5
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8337485.0,
+        "put_oi": 4046250.0,
+        "call_volume": 136837220,
+        "put_volume": 34103030,
+        "call_ltp": 84.8,
+        "put_ltp": 189.6
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9725300.0,
+        "put_oi": 3349775.0,
+        "call_volume": 109914805,
+        "put_volume": 10245430,
+        "call_ltp": 51.55,
+        "put_ltp": 255.45
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8596250.0,
+        "put_oi": 3565185.0,
+        "call_volume": 90677015,
+        "put_volume": 5075785,
+        "call_ltp": 30.3,
+        "put_ltp": 333.45
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:11:10.747877",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2652120.0,
+        "put_oi": 10409105.0,
+        "call_volume": 3721640,
+        "put_volume": 102183835,
+        "call_ltp": 507.65,
+        "put_ltp": 17.1
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 331500.0,
+        "put_oi": 4354285.0,
+        "call_volume": 2903485,
+        "put_volume": 70876585,
+        "call_ltp": 416.0,
+        "put_ltp": 26.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 946205.0,
+        "put_oi": 6255860.0,
+        "call_volume": 13765700,
+        "put_volume": 112714355,
+        "call_ltp": 331.15,
+        "put_ltp": 41.05
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3268720.0,
+        "put_oi": 8944130.0,
+        "call_volume": 63950315,
+        "put_volume": 189065565,
+        "call_ltp": 252.9,
+        "put_ltp": 63.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7425600.0,
+        "put_oi": 12041965.0,
+        "call_volume": 221446485,
+        "put_volume": 296227360,
+        "call_ltp": 184.65,
+        "put_ltp": 94.35
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13961870.0,
+        "put_oi": 13050635.0,
+        "call_volume": 226594810,
+        "put_volume": 146502655,
+        "call_ltp": 127.35,
+        "put_ltp": 137.0
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8219640.0,
+        "put_oi": 4025775.0,
+        "call_volume": 138365435,
+        "put_volume": 34637135,
+        "call_ltp": 82.95,
+        "put_ltp": 191.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9636640.0,
+        "put_oi": 3343210.0,
+        "call_volume": 111089160,
+        "put_volume": 10364835,
+        "call_ltp": 50.3,
+        "put_ltp": 258.95
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8408140.0,
+        "put_oi": 3562065.0,
+        "call_volume": 91670150,
+        "put_volume": 5109195,
+        "call_ltp": 29.2,
+        "put_ltp": 337.55
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:16:06.759299",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2649455.0,
+        "put_oi": 10314110.0,
+        "call_volume": 3744520,
+        "put_volume": 103071865,
+        "call_ltp": 513.55,
+        "put_ltp": 16.5
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 327405.0,
+        "put_oi": 4292340.0,
+        "call_volume": 2922270,
+        "put_volume": 71536075,
+        "call_ltp": 424.9,
+        "put_ltp": 25.35
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 932880.0,
+        "put_oi": 6055985.0,
+        "call_volume": 13839215,
+        "put_volume": 113761700,
+        "call_ltp": 338.0,
+        "put_ltp": 39.65
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3239275.0,
+        "put_oi": 8685365.0,
+        "call_volume": 64247235,
+        "put_volume": 190196240,
+        "call_ltp": 260.55,
+        "put_ltp": 60.9
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7423065.0,
+        "put_oi": 11548680.0,
+        "call_volume": 222647165,
+        "put_volume": 298442885,
+        "call_ltp": 190.85,
+        "put_ltp": 91.5
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13802685.0,
+        "put_oi": 12642435.0,
+        "call_volume": 228222345,
+        "put_volume": 148114590,
+        "call_ltp": 132.5,
+        "put_ltp": 134.45
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8185645.0,
+        "put_oi": 3908775.0,
+        "call_volume": 139832225,
+        "put_volume": 34986120,
+        "call_ltp": 87.8,
+        "put_ltp": 186.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9691500.0,
+        "put_oi": 3342560.0,
+        "call_volume": 112079695,
+        "put_volume": 10593895,
+        "call_ltp": 53.55,
+        "put_ltp": 253.7
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8358285.0,
+        "put_oi": 3559725.0,
+        "call_volume": 92455350,
+        "put_volume": 5139420,
+        "call_ltp": 31.6,
+        "put_ltp": 331.8
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:21:06.579707",
+    "quickdata": [
+      {
+        "strike_price": 25000.0,
+        "call_oi": 2644515.0,
+        "put_oi": 10093760.0,
+        "call_volume": 3761680,
+        "put_volume": 104006370,
+        "call_ltp": 511.0,
+        "put_ltp": 16.65
+      },
+      {
+        "strike_price": 25100.0,
+        "call_oi": 323830.0,
+        "put_oi": 4234685.0,
+        "call_volume": 2933385,
+        "put_volume": 72129395,
+        "call_ltp": 419.75,
+        "put_ltp": 25.65
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 897390.0,
+        "put_oi": 6017635.0,
+        "call_volume": 13938015,
+        "put_volume": 114615800,
+        "call_ltp": 335.5,
+        "put_ltp": 40.2
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3167840.0,
+        "put_oi": 8539310.0,
+        "call_volume": 64596220,
+        "put_volume": 191260225,
+        "call_ltp": 256.95,
+        "put_ltp": 62.0
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7394075.0,
+        "put_oi": 11318320.0,
+        "call_volume": 224069105,
+        "put_volume": 300210170,
+        "call_ltp": 187.95,
+        "put_ltp": 92.95
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13712270.0,
+        "put_oi": 12544415.0,
+        "call_volume": 230354020,
+        "put_volume": 149496230,
+        "call_ltp": 131.2,
+        "put_ltp": 135.45
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 8055060.0,
+        "put_oi": 3872895.0,
+        "call_volume": 141289200,
+        "put_volume": 35332180,
+        "call_ltp": 86.0,
+        "put_ltp": 189.85
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9639500.0,
+        "put_oi": 3320915.0,
+        "call_volume": 113110985,
+        "put_volume": 10721425,
+        "call_ltp": 52.55,
+        "put_ltp": 256.6
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8330140.0,
+        "put_oi": 3542955.0,
+        "call_volume": 93326285,
+        "put_volume": 5175950,
+        "call_ltp": 31.15,
+        "put_ltp": 334.65
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:26:06.422754",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 322205.0,
+        "put_oi": 4230980.0,
+        "call_volume": 2941510,
+        "put_volume": 72536620,
+        "call_ltp": 425.85,
+        "put_ltp": 24.15
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 885950.0,
+        "put_oi": 5911750.0,
+        "call_volume": 13993655,
+        "put_volume": 115319360,
+        "call_ltp": 339.45,
+        "put_ltp": 38.0
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 3159520.0,
+        "put_oi": 8303295.0,
+        "call_volume": 64789270,
+        "put_volume": 192103340,
+        "call_ltp": 260.65,
+        "put_ltp": 59.35
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7367685.0,
+        "put_oi": 11071840.0,
+        "call_volume": 225033705,
+        "put_volume": 301528435,
+        "call_ltp": 191.35,
+        "put_ltp": 89.75
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13635765.0,
+        "put_oi": 12430080.0,
+        "call_volume": 232143795,
+        "put_volume": 150508085,
+        "call_ltp": 133.4,
+        "put_ltp": 131.1
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7941570.0,
+        "put_oi": 3825055.0,
+        "call_volume": 142325170,
+        "put_volume": 35539075,
+        "call_ltp": 87.6,
+        "put_ltp": 184.95
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9574760.0,
+        "put_oi": 3291015.0,
+        "call_volume": 114083320,
+        "put_volume": 10835760,
+        "call_ltp": 53.6,
+        "put_ltp": 251.4
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8286135.0,
+        "put_oi": 3540420.0,
+        "call_volume": 93960100,
+        "put_volume": 5199090,
+        "call_ltp": 31.7,
+        "put_ltp": 327.65
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6907680.0,
+        "put_oi": 1405170.0,
+        "call_volume": 57236530,
+        "put_volume": 1133470,
+        "call_ltp": 18.35,
+        "put_ltp": 413.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:31:06.101520",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 316875.0,
+        "put_oi": 4147260.0,
+        "call_volume": 2955680,
+        "put_volume": 73040955,
+        "call_ltp": 423.75,
+        "put_ltp": 25.2
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 866515.0,
+        "put_oi": 5700175.0,
+        "call_volume": 14043705,
+        "put_volume": 116041250,
+        "call_ltp": 337.2,
+        "put_ltp": 39.15
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2981745.0,
+        "put_oi": 7865390.0,
+        "call_volume": 65183365,
+        "put_volume": 193209380,
+        "call_ltp": 259.2,
+        "put_ltp": 60.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 7004400.0,
+        "put_oi": 10542610.0,
+        "call_volume": 226277220,
+        "put_volume": 303318210,
+        "call_ltp": 188.4,
+        "put_ltp": 90.7
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13270530.0,
+        "put_oi": 12269010.0,
+        "call_volume": 234127010,
+        "put_volume": 151593975,
+        "call_ltp": 131.15,
+        "put_ltp": 132.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7723950.0,
+        "put_oi": 3774095.0,
+        "call_volume": 143417495,
+        "put_volume": 35727315,
+        "call_ltp": 85.85,
+        "put_ltp": 186.15
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9365200.0,
+        "put_oi": 3266705.0,
+        "call_volume": 114943920,
+        "put_volume": 10904985,
+        "call_ltp": 52.5,
+        "put_ltp": 252.85
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8237320.0,
+        "put_oi": 3537170.0,
+        "call_volume": 94567525,
+        "put_volume": 5218785,
+        "call_ltp": 30.9,
+        "put_ltp": 331.85
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6606405.0,
+        "put_oi": 1403740.0,
+        "call_volume": 58272305,
+        "put_volume": 1138605,
+        "call_ltp": 18.05,
+        "put_ltp": 417.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:36:06.518117",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 315575.0,
+        "put_oi": 4087850.0,
+        "call_volume": 2962570,
+        "put_volume": 73408205,
+        "call_ltp": 430.35,
+        "put_ltp": 24.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 860405.0,
+        "put_oi": 5700955.0,
+        "call_volume": 14079975,
+        "put_volume": 116419940,
+        "call_ltp": 343.65,
+        "put_ltp": 37.5
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2832570.0,
+        "put_oi": 7569640.0,
+        "call_volume": 65485810,
+        "put_volume": 194051455,
+        "call_ltp": 265.0,
+        "put_ltp": 58.1
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 6914375.0,
+        "put_oi": 10324015.0,
+        "call_volume": 226945160,
+        "put_volume": 304296655,
+        "call_ltp": 194.1,
+        "put_ltp": 87.75
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13152425.0,
+        "put_oi": 12224485.0,
+        "call_volume": 235859260,
+        "put_volume": 152312160,
+        "call_ltp": 135.05,
+        "put_ltp": 128.65
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7560410.0,
+        "put_oi": 3742635.0,
+        "call_volume": 144283750,
+        "put_volume": 35911720,
+        "call_ltp": 89.05,
+        "put_ltp": 181.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9331335.0,
+        "put_oi": 3260725.0,
+        "call_volume": 115825320,
+        "put_volume": 10972195,
+        "call_ltp": 54.5,
+        "put_ltp": 247.4
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 8208135.0,
+        "put_oi": 3533660.0,
+        "call_volume": 95218890,
+        "put_volume": 5245435,
+        "call_ltp": 32.25,
+        "put_ltp": 323.85
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6623110.0,
+        "put_oi": 1403415.0,
+        "call_volume": 59042620,
+        "put_volume": 1140165,
+        "call_ltp": 18.6,
+        "put_ltp": 410.75
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:41:06.166224",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 315380.0,
+        "put_oi": 4069195.0,
+        "call_volume": 2969980,
+        "put_volume": 74017515,
+        "call_ltp": 439.0,
+        "put_ltp": 23.3
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 853775.0,
+        "put_oi": 5640440.0,
+        "call_volume": 14133210,
+        "put_volume": 117005330,
+        "call_ltp": 350.6,
+        "put_ltp": 36.25
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2605070.0,
+        "put_oi": 7301255.0,
+        "call_volume": 65932360,
+        "put_volume": 195135785,
+        "call_ltp": 270.25,
+        "put_ltp": 56.2
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 6870760.0,
+        "put_oi": 10059465.0,
+        "call_volume": 227767085,
+        "put_volume": 305396195,
+        "call_ltp": 198.85,
+        "put_ltp": 84.65
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 13079365.0,
+        "put_oi": 12147785.0,
+        "call_volume": 237716050,
+        "put_volume": 153221770,
+        "call_ltp": 139.2,
+        "put_ltp": 124.6
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7438080.0,
+        "put_oi": 3719235.0,
+        "call_volume": 145277600,
+        "put_volume": 36066225,
+        "call_ltp": 91.6,
+        "put_ltp": 176.5
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9264840.0,
+        "put_oi": 3242265.0,
+        "call_volume": 116691055,
+        "put_volume": 11044735,
+        "call_ltp": 56.65,
+        "put_ltp": 241.6
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7944690.0,
+        "put_oi": 3530280.0,
+        "call_volume": 96041920,
+        "put_volume": 5278455,
+        "call_ltp": 33.5,
+        "put_ltp": 318.45
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6645730.0,
+        "put_oi": 1400945.0,
+        "call_volume": 59503990,
+        "put_volume": 1148290,
+        "call_ltp": 19.4,
+        "put_ltp": 403.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T16:15:06.547212",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 310180.0,
+        "put_oi": 3985865.0,
+        "call_volume": 2984475,
+        "put_volume": 74499360,
+        "call_ltp": 437.95,
+        "put_ltp": 22.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 847665.0,
+        "put_oi": 5512780.0,
+        "call_volume": 14200290,
+        "put_volume": 117599170,
+        "call_ltp": 347.0,
+        "put_ltp": 35.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2542995.0,
+        "put_oi": 7169110.0,
+        "call_volume": 66050465,
+        "put_volume": 195750815,
+        "call_ltp": 270.0,
+        "put_ltp": 54.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 6740825.0,
+        "put_oi": 9660300.0,
+        "call_volume": 228216105,
+        "put_volume": 306101445,
+        "call_ltp": 197.5,
+        "put_ltp": 82.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 12926225.0,
+        "put_oi": 11958700.0,
+        "call_volume": 238846790,
+        "put_volume": 153862345,
+        "call_ltp": 137.3,
+        "put_ltp": 122.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7196410.0,
+        "put_oi": 3653910.0,
+        "call_volume": 146019510,
+        "put_volume": 36300940,
+        "call_ltp": 90.15,
+        "put_ltp": 173.45
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9415055.0,
+        "put_oi": 3222505.0,
+        "call_volume": 117773630,
+        "put_volume": 11109995,
+        "call_ltp": 55.4,
+        "put_ltp": 240.85
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7682545.0,
+        "put_oi": 3532360.0,
+        "call_volume": 97020755,
+        "put_volume": 5323500,
+        "call_ltp": 32.25,
+        "put_ltp": 317.95
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6675695.0,
+        "put_oi": 1401660.0,
+        "call_volume": 59825155,
+        "put_volume": 1156415,
+        "call_ltp": 18.25,
+        "put_ltp": 397.7
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T16:20:06.185899",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 310180.0,
+        "put_oi": 3985865.0,
+        "call_volume": 2984475,
+        "put_volume": 74499360,
+        "call_ltp": 437.95,
+        "put_ltp": 22.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 847665.0,
+        "put_oi": 5512780.0,
+        "call_volume": 14200290,
+        "put_volume": 117599170,
+        "call_ltp": 347.0,
+        "put_ltp": 35.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2542995.0,
+        "put_oi": 7169110.0,
+        "call_volume": 66050465,
+        "put_volume": 195750815,
+        "call_ltp": 270.0,
+        "put_ltp": 54.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 6740825.0,
+        "put_oi": 9660300.0,
+        "call_volume": 228216105,
+        "put_volume": 306101445,
+        "call_ltp": 197.5,
+        "put_ltp": 82.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 12926225.0,
+        "put_oi": 11958700.0,
+        "call_volume": 238846790,
+        "put_volume": 153862345,
+        "call_ltp": 137.3,
+        "put_ltp": 122.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7196410.0,
+        "put_oi": 3653910.0,
+        "call_volume": 146019510,
+        "put_volume": 36300940,
+        "call_ltp": 90.15,
+        "put_ltp": 173.45
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9415055.0,
+        "put_oi": 3222505.0,
+        "call_volume": 117773630,
+        "put_volume": 11109995,
+        "call_ltp": 55.4,
+        "put_ltp": 240.85
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7682545.0,
+        "put_oi": 3532360.0,
+        "call_volume": 97020755,
+        "put_volume": 5323500,
+        "call_ltp": 32.25,
+        "put_ltp": 317.95
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6675695.0,
+        "put_oi": 1401660.0,
+        "call_volume": 59825155,
+        "put_volume": 1156415,
+        "call_ltp": 18.25,
+        "put_ltp": 397.7
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T16:36:07.061177",
+    "quickdata": [
+      {
+        "strike_price": 25100.0,
+        "call_oi": 310180.0,
+        "put_oi": 3985865.0,
+        "call_volume": 2984475,
+        "put_volume": 74499360,
+        "call_ltp": 437.95,
+        "put_ltp": 22.7
+      },
+      {
+        "strike_price": 25200.0,
+        "call_oi": 847665.0,
+        "put_oi": 5512780.0,
+        "call_volume": 14200290,
+        "put_volume": 117599170,
+        "call_ltp": 347.0,
+        "put_ltp": 35.6
+      },
+      {
+        "strike_price": 25300.0,
+        "call_oi": 2542995.0,
+        "put_oi": 7169110.0,
+        "call_volume": 66050465,
+        "put_volume": 195750815,
+        "call_ltp": 270.0,
+        "put_ltp": 54.85
+      },
+      {
+        "strike_price": 25400.0,
+        "call_oi": 6740825.0,
+        "put_oi": 9660300.0,
+        "call_volume": 228216105,
+        "put_volume": 306101445,
+        "call_ltp": 197.5,
+        "put_ltp": 82.6
+      },
+      {
+        "strike_price": 25500.0,
+        "call_oi": 12926225.0,
+        "put_oi": 11958700.0,
+        "call_volume": 238846790,
+        "put_volume": 153862345,
+        "call_ltp": 137.3,
+        "put_ltp": 122.9
+      },
+      {
+        "strike_price": 25600.0,
+        "call_oi": 7196410.0,
+        "put_oi": 3653910.0,
+        "call_volume": 146019510,
+        "put_volume": 36300940,
+        "call_ltp": 90.15,
+        "put_ltp": 173.45
+      },
+      {
+        "strike_price": 25700.0,
+        "call_oi": 9415055.0,
+        "put_oi": 3222505.0,
+        "call_volume": 117773630,
+        "put_volume": 11109995,
+        "call_ltp": 55.4,
+        "put_ltp": 240.85
+      },
+      {
+        "strike_price": 25800.0,
+        "call_oi": 7682545.0,
+        "put_oi": 3532360.0,
+        "call_volume": 97020755,
+        "put_volume": 5323500,
+        "call_ltp": 32.25,
+        "put_ltp": 317.95
+      },
+      {
+        "strike_price": 25900.0,
+        "call_oi": 6675695.0,
+        "put_oi": 1401660.0,
+        "call_volume": 59825155,
+        "put_volume": 1156415,
+        "call_ltp": 18.25,
+        "put_ltp": 397.7
+      }
+    ]
+  }
+]
