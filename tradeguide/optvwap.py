@@ -177,9 +177,9 @@ def build_snapshot(chain, spot, quotes, nifty_q, todays, cfg, ts, hhmm):
     elif rev is not None and rev['state'] == 'active':
         verdict = f"REVERSAL {rev['dir'].upper()} - confirmed (since {rev['since']})"
     elif day_score <= -3 and anchor['dir'] == 1 and anc_score > 0:
-        verdict = 'Bounce - NOT confirmed'
+        verdict = 'Bounce - NOT confirmed (Direction Uncertain)'
     elif day_score >= 3 and anchor['dir'] == -1 and anc_score < 0:
-        verdict = 'Pullback - NOT confirmed'
+        verdict = 'Pullback - NOT confirmed (Direction Uncertain)'
     elif day_score <= -3:
         verdict = 'Downtrend continues'
     elif day_score >= 3:

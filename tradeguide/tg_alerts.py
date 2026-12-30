@@ -432,7 +432,7 @@ def evaluate_day(day):
             o = open_side.get(sd, {})
             if t <= CFG['WARN_TO'] and v_now2.startswith(lbl) and not v_prev2.startswith(lbl) and o.get('state') == 'open' and not o.get('cancelled'):
                 emit(kind, 'WARN', [('%s alert open' % sd, True)], None, None,
-                     extra='%s alert still open (stop Nifty %s %s). OptVWAP: %s. Watch the stop; no new %s entry until the trend resumes.'
+                     extra='%s alert still open (stop Nifty %s %s). OptVWAP: %s (Direction Uncertain). Watch the stop; no new %s entry until the trend resumes.'
                      % (sd, '<' if sd == 'CE' else '>', o.get('stop'), lbl, sd))
         # ---- 26 Oct 2026: previous-day high / low nearby or broken ----
         if phl and '09:16' <= t <= CFG['WARN_TO']:

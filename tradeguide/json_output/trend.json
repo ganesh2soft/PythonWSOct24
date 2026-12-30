@@ -17,6 +17,138 @@
             "ivix": 13.1,
             "nifty50": 25275,
             "nifty_futures": 25427
+        },
+        {
+            "vixts": "2026-12-30 09:11:01",
+            "ivix": 13.1,
+            "nifty50": 25322,
+            "nifty_futures": 25460
+        },
+        {
+            "vixts": "2026-12-30 09:16:01",
+            "ivix": 13.03,
+            "nifty50": 25359,
+            "nifty_futures": 25535
+        },
+        {
+            "vixts": "2026-12-30 09:21:01",
+            "ivix": 12.64,
+            "nifty50": 25432,
+            "nifty_futures": 25616
+        },
+        {
+            "vixts": "2026-12-30 09:26:01",
+            "ivix": 12.64,
+            "nifty50": 25464,
+            "nifty_futures": 25649
+        },
+        {
+            "vixts": "2026-12-30 09:31:01",
+            "ivix": 12.6,
+            "nifty50": 25426,
+            "nifty_futures": 25610
+        },
+        {
+            "vixts": "2026-12-30 09:36:00",
+            "ivix": 12.7,
+            "nifty50": 25476,
+            "nifty_futures": 25670
+        },
+        {
+            "vixts": "2026-12-30 09:41:01",
+            "ivix": 12.68,
+            "nifty50": 25472,
+            "nifty_futures": 25668
+        },
+        {
+            "vixts": "2026-12-30 09:46:01",
+            "ivix": 12.71,
+            "nifty50": 25492,
+            "nifty_futures": 25688
+        },
+        {
+            "vixts": "2026-12-30 09:51:01",
+            "ivix": 12.72,
+            "nifty50": 25457,
+            "nifty_futures": 25645
+        },
+        {
+            "vixts": "2026-12-30 09:56:01",
+            "ivix": 12.72,
+            "nifty50": 25466,
+            "nifty_futures": 25641
+        },
+        {
+            "vixts": "2026-12-30 10:01:00",
+            "ivix": 12.71,
+            "nifty50": 25453,
+            "nifty_futures": 25640
+        },
+        {
+            "vixts": "2026-12-30 10:06:00",
+            "ivix": 12.69,
+            "nifty50": 25447,
+            "nifty_futures": 25631
+        },
+        {
+            "vixts": "2026-12-30 10:11:00",
+            "ivix": 12.62,
+            "nifty50": 25456,
+            "nifty_futures": 25638
+        },
+        {
+            "vixts": "2026-12-30 10:16:00",
+            "ivix": 12.62,
+            "nifty50": 25426,
+            "nifty_futures": 25615
+        },
+        {
+            "vixts": "2026-12-30 10:21:01",
+            "ivix": 12.63,
+            "nifty50": 25418,
+            "nifty_futures": 25610
+        },
+        {
+            "vixts": "2026-12-30 10:26:00",
+            "ivix": 12.65,
+            "nifty50": 25410,
+            "nifty_futures": 25602
+        },
+        {
+            "vixts": "2026-12-30 10:31:01",
+            "ivix": 12.67,
+            "nifty50": 25406,
+            "nifty_futures": 25600
+        },
+        {
+            "vixts": "2026-12-30 10:36:01",
+            "ivix": 12.65,
+            "nifty50": 25389,
+            "nifty_futures": 25585
+        },
+        {
+            "vixts": "2026-12-30 10:41:01",
+            "ivix": 12.65,
+            "nifty50": 25389,
+            "nifty_futures": 25580
+        },
+        {
+            "vixts": "2026-12-30 10:46:01",
+            "ivix": 12.68,
+            "nifty50": 25364,
+            "nifty_futures": 25558
+        },
+        {
+            "vixts": "2026-12-30 10:51:00",
+            "ivix": 12.72,
+            "nifty50": 25355,
+            "nifty_futures": 25542
+        },
+        {
+            "vixts": "2026-12-30 10:56:01",
+            "ivix": 12.69,
+            "nifty50": 25350,
+            "nifty_futures": 25540
         }
     ],
     "pcr_set": [
@@ -72,6 +204,402 @@
             "expiry": "2027-01-19",
             "recdate": "2026-12-29 16:36:10",
             "tpcr": 0.8723,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:11:07",
+            "tpcr": 0.7054,
+            "pcrtrend": "Bearish"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:11:08",
+            "tpcr": 0.8572,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:11:08",
+            "tpcr": 0.8723,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:16:09",
+            "tpcr": 0.7286,
+            "pcrtrend": "Bearish"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:16:09",
+            "tpcr": 0.8562,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:16:10",
+            "tpcr": 0.8712,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:21:08",
+            "tpcr": 0.8424,
+            "pcrtrend": "Bearish"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:21:08",
+            "tpcr": 0.9059,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:21:08",
+            "tpcr": 0.9096,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:26:09",
+            "tpcr": 0.9209,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:26:09",
+            "tpcr": 0.9302,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:26:09",
+            "tpcr": 0.9186,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:31:07",
+            "tpcr": 0.9698,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:31:07",
+            "tpcr": 0.9333,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:31:08",
+            "tpcr": 0.9429,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:36:06",
+            "tpcr": 0.9688,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:36:07",
+            "tpcr": 0.9322,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:36:07",
+            "tpcr": 0.9601,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:41:07",
+            "tpcr": 1.0078,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:41:08",
+            "tpcr": 0.9536,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:41:08",
+            "tpcr": 0.9815,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:46:08",
+            "tpcr": 1.0166,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:46:08",
+            "tpcr": 0.9487,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:46:08",
+            "tpcr": 0.9946,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:51:07",
+            "tpcr": 1.0478,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:51:07",
+            "tpcr": 0.96,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:51:08",
+            "tpcr": 0.9738,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 09:56:07",
+            "tpcr": 1.0501,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 09:56:08",
+            "tpcr": 0.9441,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 09:56:08",
+            "tpcr": 0.9695,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:01:07",
+            "tpcr": 1.0395,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:01:07",
+            "tpcr": 0.9071,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:01:08",
+            "tpcr": 0.9843,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:06:07",
+            "tpcr": 1.0331,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:06:08",
+            "tpcr": 0.9039,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:06:08",
+            "tpcr": 1.0081,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:11:07",
+            "tpcr": 1.0149,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:11:07",
+            "tpcr": 0.8977,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:11:08",
+            "tpcr": 0.98,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:16:08",
+            "tpcr": 1.0039,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:16:09",
+            "tpcr": 0.8913,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:16:09",
+            "tpcr": 0.9746,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:21:08",
+            "tpcr": 0.9959,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:21:08",
+            "tpcr": 0.8907,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:21:09",
+            "tpcr": 0.9876,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:26:07",
+            "tpcr": 0.9966,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:26:07",
+            "tpcr": 0.8866,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:26:07",
+            "tpcr": 0.9836,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:31:08",
+            "tpcr": 0.9792,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:31:08",
+            "tpcr": 0.8901,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:31:09",
+            "tpcr": 0.9917,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:36:08",
+            "tpcr": 0.9455,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:36:08",
+            "tpcr": 0.8882,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:36:08",
+            "tpcr": 0.986,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:41:08",
+            "tpcr": 0.9304,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:41:08",
+            "tpcr": 0.89,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:41:08",
+            "tpcr": 0.9909,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:46:08",
+            "tpcr": 0.9016,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:46:08",
+            "tpcr": 0.8829,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:46:09",
+            "tpcr": 1.0,
+            "pcrtrend": "SW-to-Bull"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:51:07",
+            "tpcr": 0.8822,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:51:07",
+            "tpcr": 0.8847,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:51:07",
+            "tpcr": 0.9999,
+            "pcrtrend": "Check again"
+        },
+        {
+            "expiry": "2027-01-05",
+            "recdate": "2026-12-30 10:56:07",
+            "tpcr": 0.8466,
+            "pcrtrend": "Bearish"
+        },
+        {
+            "expiry": "2027-01-12",
+            "recdate": "2026-12-30 10:56:08",
+            "tpcr": 0.874,
+            "pcrtrend": "Bear-to-SW"
+        },
+        {
+            "expiry": "2027-01-19",
+            "recdate": "2026-12-30 10:56:08",
+            "tpcr": 0.9908,
             "pcrtrend": "Bear-to-SW"
         }
     ]
