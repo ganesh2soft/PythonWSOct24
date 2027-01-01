@@ -72,6 +72,7 @@ CFG = {'MIN_WRITE': 40.0, 'WALL_NEAR': 15, 'COOLDOWN': 30, 'ENTRY_FROM': '09:21'
        'TODAY_NEAR': 25,          # 28 Oct 2026 (user): no fresh CE within 25 pts of today's high / PE within 25 pts of today's low (15 tested, user kept 25)
        'TODAY_REARM': 40,         # re-arm the CAUTION once Nifty is 40+ pts away from today's high / low again
        'TODAY_HL_AGE': 15,        # today's high / low counts as 'nearby' only if it was made 15+ min ago (a fresh breakout to a new high is not blocked); 0 = always
+       'VIX_WAIT_MSG': True,      # 30 Dec 2026 (user): tell the trader when only VIX is missing for a PE SETUP; False = off
        'CANCEL_MIN': 15,          # 23 Dec 2026: send SETUP CANCELLED only if CALL ok / PUT ok goes off within 15 min of the setup; 0 = off
        'CHOP_AT': '10:16',        # 23 Dec 2026 (user): choppy-day check on the first run at / after this time; '' = off
        'CHOP_SWAPS': 2,           # ... warn if OptVWAP swapped between the CE and PE side at least this many times since 09:21
@@ -239,6 +240,7 @@ def evaluate_day(day):
     pending_lvl = {'CE': None, 'PE': None}   # 26 Oct 2026: setup blocked only by yesterday's high / low
     hl_t = {'H': [None, None], 'L': [None, None]}   # 28 Oct 2026: [level, time it was made]
     tcau = {'CE': True, 'PE': True}       # 28 Oct 2026: CAUTION near today's high / low armed per side
+    vix_told = False                     # 30 Dec 2026: 'waiting for VIX' message already sent for this PUT ok
     pending = {'CE': None, 'PE': None}   # 12 Oct 2026: side ok confirmed but VIX blocked -> wait for VIX >= 09:16
     for x in OV:
         t = hm(x['timestamp'])
@@ -395,6 +397,16 @@ def evaluate_day(day):
                 pending[sd] = None
                 if a['sent']:
                     active = a
+        # ---- 30 Dec 2026 (user): PUT ok is on and every other PE check passes, only VIX is missing -> inform once; it never blocks or changes another alert ----
+        if not pending['PE']:
+            vix_told = False
+        elif CFG['VIX_WAIT_MSG'] and CFG['VIX_FILTER_PE'] and not vix_told and in_window and vix is not None and vix0 is not None and vix < vix0 \
+                and bn is not None and bn0 is not None and bn <= bn0 * (1 + CFG['BN_TOL_PE'] / 100) and dcall >= CFG['MIN_WRITE'] \
+                and not lvl_block['PE'] and not today_block['PE'] and open_side.get('PE', {}).get('state') != 'open':
+            a = emit('PE WAITING FOR VIX', 'WARN', [('only VIX missing', True)], None, None,
+                     extra='All other PE checks passed. VIX %.2f is below its 09:16 value %.2f.\nNot an entry yet: wait for the PE SETUP message. No message will follow if PUT ok goes off.' % (vix, vix0))
+            a['shown'] = 'WAITING FOR VIX CONFIRM (PE)'
+            vix_told = a['sent']
         # reversal confirmations (sent whenever they first appear; conditions shown for information)
         v_now, v_prev = sg.get('verdict', ''), p_sg.get('verdict', '')
         if in_window and v_now.startswith('REVERSAL') and 'confirmed' in v_now and not v_prev.startswith(v_now[:14]):

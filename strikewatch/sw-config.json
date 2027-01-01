@@ -1,0 +1,27 @@
+{
+  "index_key": "NSE_INDEX|Nifty 50",
+  "strike_step": 50,
+  "atm_buffer_points": 40,
+  "strikes_shown_each_side": 2,
+  "strikes_subscribed_each_side": 4,
+  "max_days_to_expiry": 8,
+
+  "market_open": "09:15",
+  "index_close": "15:30",
+  "options_close": "15:45",
+  "expiring_options_close": "15:30",
+
+  "screen_refresh_seconds": 0.25,
+  "csv_every_seconds": 5,
+  "heartbeat_seconds": 60,
+
+  "slow_after_seconds": 3,
+  "down_after_seconds": 10,
+  "unstable_drops": 3,
+  "unstable_window_seconds": 600,
+  "unstable_clean_seconds": 120,
+
+  "token_warn_days": 15,
+  "loki_ready_url": "http://127.0.0.1:3100/ready",
+  "alloy_ready_url": "http://127.0.0.1:12346/-/ready"
+}

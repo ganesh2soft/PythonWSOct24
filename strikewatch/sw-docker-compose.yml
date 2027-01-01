@@ -1,0 +1,21 @@
+# strikewatch log collector only. Uses the Loki and Grafana that already run (tradeguide-sre).
+# Start: docker compose -f sw-docker-compose.yml up -d
+name: strikewatch
+services:
+  sw-alloy:
+    image: grafana/alloy:v1.4.2
+    container_name: sw-alloy
+    restart: unless-stopped
+    command: run --server.http.listen-addr=0.0.0.0:12345 --storage.path=/var/lib/alloy/data /etc/alloy/config.alloy
+    environment:
+      SW_LOKI_URL: http://host.docker.internal:3100/loki/api/v1/push
+    ports:
+      - "127.0.0.1:12346:12345"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./sw-config.alloy:/etc/alloy/config.alloy:ro
+      - ./logs:/strikewatch-logs:ro
+      - sw-alloy-data:/var/lib/alloy/data
+volumes:
+  sw-alloy-data:
