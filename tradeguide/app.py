@@ -75,6 +75,7 @@ import json
 import traceback
 from datetime import datetime
 import os
+import re
 from flask import current_app
 from datetime import timedelta
 from flask_cors import CORS
@@ -109,6 +110,18 @@ bootstrap=Bootstrap5(app)
 # Define a route for the home page
 logging.basicConfig(filename='tradelogger.log', level=logging.DEBUG,  # Set log level to DEBUG (you can change it)
                     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+
+# 2 Jan 2027: never write Upstox tokens to tradelogger.log (Loki reads it too). The `schedule`
+# library logs each 5-min job together with its access token. Everything else stays as it was.
+class HideTokens(logging.Formatter):
+    TOKEN = re.compile(r'eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}(?:\.[A-Za-z0-9_-]+)?')
+    CODE = re.compile(r'(/callback\?(?:[^ "]*&)?code=)[^& "]+')
+    def format(self, record):
+        text = self.TOKEN.sub('<token hidden>', super().format(record))
+        return self.CODE.sub(r'\1<code hidden>', text)
+
+for _handler in logging.getLogger().handlers:
+    _handler.setFormatter(HideTokens('%(asctime)s - %(name)s - %(levelname)s - %(message)s'))
 
 # You can also log to a file by adding a filename argument:
 # logging.basicConfig(filename='app.log', level=logging.DEBUG, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')

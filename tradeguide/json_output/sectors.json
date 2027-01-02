@@ -49774,5 +49774,2045 @@
                 "nifty_pts_prev": -1.3
             }
         ]
+    },
+    {
+        "timestamp": "2027-01-02 15:01:05",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:06:05",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:11:04",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:16:04",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:21:04",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:26:04",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:31:05",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:36:04",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:41:04",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
+    },
+    {
+        "timestamp": "2027-01-02 15:46:05",
+        "nifty": {
+            "ltp": 25275.5,
+            "base_ref": "open",
+            "base": 25206.3,
+            "chg_base_pct": 0.27,
+            "chg_prev_pct": -0.14
+        },
+        "summary": {
+            "since_base": {
+                "weight_up_pct": 86,
+                "weight_with_nifty_pct": 86,
+                "pts_total": 66.9
+            },
+            "since_prev_close": {
+                "weight_up_pct": 24,
+                "weight_with_nifty_pct": 76,
+                "pts_total": -27.3
+            }
+        },
+        "items": [
+            {
+                "sector": "Financial Services",
+                "name": "NIFTY FIN SERVICE",
+                "type": "index",
+                "weight": 37.45,
+                "ltp": 28169.05,
+                "base": 28064.2,
+                "chg_base_pct": 0.37,
+                "chg_prev_pct": -0.17,
+                "nifty_pts_base": 35.0,
+                "nifty_pts_prev": -16.1
+            },
+            {
+                "sector": "Information Technology",
+                "name": "NIFTY IT",
+                "type": "index",
+                "weight": 7.52,
+                "ltp": 31888.05,
+                "base": 32073.1,
+                "chg_base_pct": -0.58,
+                "chg_prev_pct": -0.65,
+                "nifty_pts_base": -11.0,
+                "nifty_pts_prev": -12.4
+            },
+            {
+                "sector": "Automobile",
+                "name": "NIFTY AUTO",
+                "type": "index",
+                "weight": 6.65,
+                "ltp": 28273.25,
+                "base": 28026.4,
+                "chg_base_pct": 0.88,
+                "chg_prev_pct": 0.51,
+                "nifty_pts_base": 14.8,
+                "nifty_pts_prev": 8.6
+            },
+            {
+                "sector": "Oil, Gas & Fuels",
+                "name": "Reliance",
+                "type": "stock",
+                "weight": 7.58,
+                "ltp": 1230.7,
+                "base": 1225.0,
+                "chg_base_pct": 0.47,
+                "chg_prev_pct": -0.02,
+                "nifty_pts_base": 9.0,
+                "nifty_pts_prev": -0.4
+            },
+            {
+                "sector": "FMCG",
+                "name": "ITC",
+                "type": "stock",
+                "weight": 2.34,
+                "ltp": 297.25,
+                "base": 295.0,
+                "chg_base_pct": 0.76,
+                "chg_prev_pct": 0.32,
+                "nifty_pts_base": 4.5,
+                "nifty_pts_prev": 1.9
+            },
+            {
+                "sector": "Telecommunication",
+                "name": "Bharti Airtel",
+                "type": "stock",
+                "weight": 5.1,
+                "ltp": 1963.1,
+                "base": 1955.0,
+                "chg_base_pct": 0.41,
+                "chg_prev_pct": 0.06,
+                "nifty_pts_base": 5.3,
+                "nifty_pts_prev": 0.8
+            },
+            {
+                "sector": "Metals & Mining",
+                "name": "Tata Steel",
+                "type": "stock",
+                "weight": 1.38,
+                "ltp": 155.2,
+                "base": 156.0,
+                "chg_base_pct": -0.51,
+                "chg_prev_pct": -1.02,
+                "nifty_pts_base": -1.8,
+                "nifty_pts_prev": -3.6
+            },
+            {
+                "sector": "Healthcare",
+                "name": "Sun Pharma",
+                "type": "stock",
+                "weight": 1.83,
+                "ltp": 2139.0,
+                "base": 2137.0,
+                "chg_base_pct": 0.09,
+                "chg_prev_pct": 0.14,
+                "nifty_pts_base": 0.4,
+                "nifty_pts_prev": 0.6
+            },
+            {
+                "sector": "Construction",
+                "name": "L&T",
+                "type": "stock",
+                "weight": 4.2,
+                "ltp": 4193.5,
+                "base": 4175.0,
+                "chg_base_pct": 0.44,
+                "chg_prev_pct": -0.15,
+                "nifty_pts_base": 4.7,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Consumer Services",
+                "name": "Eternal",
+                "type": "stock",
+                "weight": 2.1,
+                "ltp": 417.95,
+                "base": 414.0,
+                "chg_base_pct": 0.95,
+                "chg_prev_pct": 0.23,
+                "nifty_pts_base": 5.0,
+                "nifty_pts_prev": 1.2
+            },
+            {
+                "sector": "Consumer Durables",
+                "name": "Titan",
+                "type": "stock",
+                "weight": 1.9,
+                "ltp": 4750.0,
+                "base": 4730.0,
+                "chg_base_pct": 0.42,
+                "chg_prev_pct": 0.61,
+                "nifty_pts_base": 2.0,
+                "nifty_pts_prev": 2.9
+            },
+            {
+                "sector": "Power",
+                "name": "NTPC",
+                "type": "stock",
+                "weight": 1.45,
+                "ltp": 315.9,
+                "base": 314.0,
+                "chg_base_pct": 0.61,
+                "chg_prev_pct": -0.03,
+                "nifty_pts_base": 2.2,
+                "nifty_pts_prev": -0.1
+            },
+            {
+                "sector": "Services",
+                "name": "Adani Ports",
+                "type": "stock",
+                "weight": 1.13,
+                "ltp": 1817.9,
+                "base": 1841.7,
+                "chg_base_pct": -1.29,
+                "chg_prev_pct": -2.16,
+                "nifty_pts_base": -3.7,
+                "nifty_pts_prev": -6.2
+            },
+            {
+                "sector": "Construction Materials",
+                "name": "UltraTech Cement",
+                "type": "stock",
+                "weight": 1.23,
+                "ltp": 11529.0,
+                "base": 11550.0,
+                "chg_base_pct": -0.18,
+                "chg_prev_pct": -0.53,
+                "nifty_pts_base": -0.6,
+                "nifty_pts_prev": -1.6
+            },
+            {
+                "sector": "Capital Goods",
+                "name": "BEL",
+                "type": "stock",
+                "weight": 1.33,
+                "ltp": 404.75,
+                "base": 403.4,
+                "chg_base_pct": 0.33,
+                "chg_prev_pct": -0.38,
+                "nifty_pts_base": 1.1,
+                "nifty_pts_prev": -1.3
+            }
+        ]
     }
 ]
